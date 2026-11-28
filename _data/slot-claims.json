@@ -887,6 +887,13 @@
       "by": "github-actions",
       "attempts": 1,
       "tried": []
+    },
+    "2026-11-28:2": {
+      "status": "claimed",
+      "at": "2026-11-28T22:04:52.378Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
     }
   }
 }
