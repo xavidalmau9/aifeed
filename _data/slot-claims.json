@@ -878,8 +878,12 @@
     "2026-11-28:1": {
       "slug": "chinas-factories-are-growing-profits-again",
       "image": "aifeed_chinas-factories-are-growing-profits-again_20261128_am.png",
+      "reelTemplate": "v2",
+      "hookStyle": "C",
+      "igReelId": "18022052480952756",
+      "igPermalink": "https://www.instagram.com/reel/DgSWc9CyZi1/",
       "status": "posted",
-      "at": "2026-11-28T13:18:13.570Z",
+      "at": "2026-11-28T13:22:23.923Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
