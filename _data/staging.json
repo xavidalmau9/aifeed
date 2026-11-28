@@ -1,107 +1,37 @@
 [
   {
     "rank": 1,
-    "headline": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-    "link": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-    "score": 94,
-    "reason": "Major lawsuit between two tech giants, concrete legal action, significant IP controversy"
+    "headline": "A New Breed of Chip Runs AI Models Using Waves of Light",
+    "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+    "score": 92,
+    "reason": "Major hardware innovation for AI; photonic computing is significant technical breakthrough with commercial implications"
   },
   {
     "rank": 2,
-    "headline": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
-    "link": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
-    "score": 92,
-    "reason": "Export control violation, geopolitical implications, breach of restrictions"
+    "headline": "LA school district blocks Google's AI search features",
+    "link": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
+    "score": 88,
+    "reason": "Major AI controversy/adoption barrier; large public institution rejection of Google product; policy impact"
   },
   {
     "rank": 3,
-    "headline": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
-    "link": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-    "score": 88,
-    "reason": "Major layoffs (10k+ employees), concrete business impact from AI strategy"
+    "headline": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
+    "link": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+    "score": 85,
+    "reason": "Major AI supply chain controversy; Nvidia enforcement action; geopolitical/regulatory significance"
   },
   {
     "rank": 4,
-    "headline": "Man sentenced to 47 months in prison after using AI to impersonate streamer N3on",
-    "link": "https://www.engadget.com/2329150/man-sentenced-to-47-month-prison-sentence-after-using-ai-impersonate-streamer/",
-    "score": 85,
-    "reason": "Concrete criminal case, AI-enabled fraud, significant prison sentence"
+    "headline": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
+    "link": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
+    "score": 72,
+    "reason": "Leadership change at major AI company (Nvidia); market sentiment indicator; but somewhat speculative framing"
   },
   {
     "rank": 5,
-    "headline": "S&P warns Nvidia credit rating could be cut over &apos;rising&apos; management and governance risk",
-    "link": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html",
-    "score": 83,
-    "reason": "Rating agency warning, governance controversy, financial impact potential"
-  },
-  {
-    "rank": 6,
-    "headline": "Jensen Huang was gone for 11 days. That was Nvidia’s succession test, and the board failed it",
-    "link": "https://fortune.com/2026/11/27/nvidia-jensen-huang-succession-test-board-failed-andrea-petrone/",
-    "score": 82,
-    "reason": "Corporate governance failure, CEO succession crisis, major AI company leadership issue"
-  },
-  {
-    "rank": 7,
-    "headline": "Hackers reportedly infiltrated the Air Force's cloud systems",
-    "link": "https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/",
-    "score": 81,
-    "reason": "Major security breach, government systems compromised, national security implication"
-  },
-  {
-    "rank": 8,
-    "headline": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-    "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-    "score": 72,
-    "reason": "AI deployment in healthcare, tangible role creation, clinical application"
-  },
-  {
-    "rank": 9,
-    "headline": "I have a front-row seat to Norway’s cutting-edge AI newsroom experiment. Even with AI on more than 200 stories a day, a human still checks every one",
-    "link": "https://fortune.com/2026/11/27/checking-ai-work-human-in-the-loop-newsrooms/",
-    "score": 70,
-    "reason": "Real-world AI implementation at scale (200+ stories), AI in journalism, verification practices"
-  },
-  {
-    "rank": 10,
-    "headline": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-    "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+    "headline": "Siemens’ automation chief on Silicon Valley’s 'toxic and self-serving' AI jobs story and the exciting 'greenfield' era of data centers and factories",
+    "link": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/",
     "score": 68,
-    "reason": "Major AI robotics milestone claim, specific timeline, household automation"
-  },
-  {
-    "rank": 11,
-    "headline": "Workers at GTA 6 studio Rockstar Games vote overwhelmingly against union recognition",
-    "link": "https://www.engadget.com/2329177/workers-gta-6-studio-rockstar-games-vote-against-union-recognition/",
-    "score": 66,
-    "reason": "Major gaming studio labor dispute, union vote result, gaming industry impact"
-  },
-  {
-    "rank": 12,
-    "headline": "Google says it has fixed Gemini’s RAM usage error in Chrome",
-    "link": "https://9to5google.com/2026/11/27/google-gemini-chrome-ram-usage-error/",
-    "score": 61,
-    "reason": "Major AI product bug fix, performance issue in Gemini, concrete technical issue"
-  },
-  {
-    "rank": 13,
-    "headline": "How cutting-edge prosthetics can help probe the human mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    "score": 59,
-    "reason": "AI-enabled prosthetics research, neuroscience application, tangible innovation"
-  },
-  {
-    "rank": 14,
-    "headline": "China’s factories are growing profits again, but the AI boom is picking the winners",
-    "link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
-    "score": 57,
-    "reason": "AI market consolidation, economic impact in manufacturing, competitive dynamics"
-  },
-  {
-    "rank": 15,
-    "headline": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
-    "link": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
-    "score": 55,
-    "reason": "AI infrastructure buildout, resource requirements, geopolitical implications"
+    "reason": "Major AI industry criticism from established industrial player; real-world AI deployment angle; editorial substance"
   }
 ]
