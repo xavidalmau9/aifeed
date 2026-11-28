@@ -1,37 +1,51 @@
 [
   {
     "rank": 1,
-    "headline": "A New Breed of Chip Runs AI Models Using Waves of Light",
-    "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+    "headline": "Inside Anthropic's culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it",
+    "link": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
     "score": 92,
-    "reason": "Major hardware innovation for AI; photonic computing is significant technical breakthrough with commercial implications"
+    "reason": "Major AI company internal conflict and strategic shift; significant controversy with concrete details"
   },
   {
     "rank": 2,
-    "headline": "LA school district blocks Google's AI search features",
-    "link": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
+    "headline": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
+    "link": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
     "score": 88,
-    "reason": "Major AI controversy/adoption barrier; large public institution rejection of Google product; policy impact"
+    "reason": "Major workforce reduction (10K+ jobs); big numbers; strategic pivot to AI"
   },
   {
     "rank": 3,
-    "headline": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-    "link": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+    "headline": "AI data center boom strains construction labor across the U.S.",
+    "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
     "score": 85,
-    "reason": "Major AI supply chain controversy; Nvidia enforcement action; geopolitical/regulatory significance"
+    "reason": "Major infrastructure trend; broad economic impact; concrete effects on labor market"
   },
   {
     "rank": 4,
-    "headline": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
-    "link": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
-    "score": 72,
-    "reason": "Leadership change at major AI company (Nvidia); market sentiment indicator; but somewhat speculative framing"
+    "headline": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
+    "link": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+    "score": 83,
+    "reason": "NVIDIA: Major controversy; $25M figure; political involvement; real governance issue"
   },
   {
     "rank": 5,
-    "headline": "Siemens’ automation chief on Silicon Valley’s 'toxic and self-serving' AI jobs story and the exciting 'greenfield' era of data centers and factories",
-    "link": "https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/",
-    "score": 68,
-    "reason": "Major AI industry criticism from established industrial player; real-world AI deployment angle; editorial substance"
+    "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "score": 78,
+    "reason": "Samsung: New AI feature launch with concrete capability; privacy implications"
+  },
+  {
+    "rank": 6,
+    "headline": "Google says it has fixed Gemini’s RAM usage error in Chrome",
+    "link": "https://9to5google.com/2026/11/27/google-gemini-chrome-ram-usage-error/",
+    "score": 75,
+    "reason": "Google: Product bug fix; real performance issue affecting users"
+  },
+  {
+    "rank": 7,
+    "headline": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
+    "link": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
+    "score": 65,
+    "reason": "AI capability controversy; safety implications; but speculation-heavy"
   }
 ]
