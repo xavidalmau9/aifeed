@@ -917,8 +917,12 @@
     "2026-11-29:2": {
       "slug": "ai-data-center-boom-strains-construction",
       "image": "aifeed_ai-data-center-boom-strains-construction_20261129_pm.png",
+      "reelTemplate": "v2",
+      "hookStyle": "C",
+      "igReelId": "18458082154122596",
+      "igPermalink": "https://www.instagram.com/reel/DgV4NN3JZ6u/",
       "status": "posted",
-      "at": "2026-11-29T22:11:07.413Z",
+      "at": "2026-11-29T22:15:06.609Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
