@@ -1,37 +1,51 @@
 [
   {
     "rank": 1,
-    "headline": "'Godmother of AI' Fei-Fei Li once said weaponizing AI went against her principles. Now she says war will use it",
-    "link": "https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/",
+    "headline": "Jensen Huang scheduled to testify before Congress this week",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
     "score": 92,
-    "reason": "Major controversy: prominent AI ethics figure reverses position on AI weaponization"
+    "reason": "Major regulatory action against leading AI executive; concrete event with policy implications"
   },
   {
     "rank": 2,
-    "headline": "The AI jobs crisis is a retirement crisis arriving decades early",
-    "link": "https://fortune.com/2026/11/29/the-ai-jobs-crisis-is-a-retirement-crisis-arriving-decades-early/",
+    "headline": "Samsung will reportedly reveal its first humanoid robot at CES",
+    "link": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
     "score": 88,
-    "reason": "Big numbers + major societal impact: AI displacement affecting retirement timelines"
+    "reason": "Major product launch from top tech company; humanoid robotics is significant AI frontier"
   },
   {
     "rank": 3,
-    "headline": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-    "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
-    "score": 78,
-    "reason": "Real-world AI application launch in healthcare operations"
+    "headline": "Google paused data centers in Belgium and Virginia in the same week, exposing a transatlantic AI policy split",
+    "link": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/",
+    "score": 85,
+    "reason": "Major AI infrastructure decision; concrete impact on data center expansion; regulatory controversy between regions"
   },
   {
     "rank": 4,
-    "headline": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-    "link": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-    "score": 72,
-    "reason": "Healthcare AI role creation; demonstrates job market shift"
+    "headline": "AI data center boom strains construction labor across the U.S.",
+    "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+    "score": 78,
+    "reason": "Quantifiable economic impact; demonstrates scale of AI infrastructure buildout affecting real sectors"
   },
   {
     "rank": 5,
-    "headline": "Poetry for Engineers: Prompt Engineering for Odysseus",
-    "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+    "headline": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "score": 76,
+    "reason": "Major controversy; SpaceX statement with geopolitical implications; involves factual dispute"
+  },
+  {
+    "rank": 6,
+    "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "score": 72,
+    "reason": "Major AI capability launch from Samsung; consumer-facing generative AI feature with significant implications"
+  },
+  {
+    "rank": 7,
+    "headline": "A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics",
+    "link": "https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/",
     "score": 65,
-    "reason": "AI education/skill development in prompt engineering"
+    "reason": "Big number ($30B loss); concrete cautionary tale about AI investment speculation"
   }
 ]
