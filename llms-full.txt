@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [AI is tackling one of healthcare’s least glamorous problems: The staff rota](https://aifeed.run/news/ai-is-tackling-one-of-healthcares/) — Health-tech firms are using AI to build flexible staff schedules and cut paperwork, helping NHS organizations save on temporary staffing costs.
 - [German software firm SAP is reportedly cutting at least 10,000 jobs in AI push](https://aifeed.run/news/german-software-firm-sap-is-reportedly/) — SAP reportedly planning to cut at least 10,000 jobs as it reshapes operations around artificial intelligence.
 - [China’s factories are growing profits again, but the AI boom is picking the winners](https://aifeed.run/news/chinas-factories-are-growing-profits-again/) — China's industrial profits grew 20.1% in October, led by AI electronics demand while consumer sectors lagged.
 - [Man sentenced to 47 months in prison after using AI to impersonate streamer N3on](https://aifeed.run/news/man-sentenced-to-47-months-in/) — Florida man sentenced to 47 months for using AI to clone streamer's voice and steal $260,000 in cryptocurrency.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [Top Democrats call to rein in AI buildout after midterms sweep: 'National data center moratorium now'](https://aifeed.run/news/top-democrats-call-to-rein-in/) — Democrats are calling for a national data center moratorium after midterm victories, citing voter opposition.
 - [Finding New Drugs Is Laborious. This AI Startup Is Skipping The Lab Work](https://aifeed.run/news/finding-new-drugs-is-laborious-this/) — Potential Sciences raises tens of millions to train AI models on simulated chemistry data for faster drug discovery.
 - [Researchers asked people to use AI chatbots for election info – results were mixed](https://aifeed.run/news/researchers-asked-people-to-use-ai/) — Yale researchers found a third of users asked chatbots for election advice; chatbots varied widely in recommending candidates.
-- [Binance co-CEO Richard Teng says hackers used fake job interviews, AI tool to steal $6.3 billion in crypto](https://aifeed.run/news/binance-coceo-richard-teng-says-hackers/) — Hackers used fake job interviews and compromised AI tools to steal over $6 billion from Binance.
