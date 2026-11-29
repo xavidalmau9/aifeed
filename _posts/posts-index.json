@@ -1,5 +1,26 @@
 [
   {
+    "id": "ai-is-tackling-one-of-healthcares-20261129",
+    "slug": "ai-is-tackling-one-of-healthcares",
+    "headline": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+    "summary": "Health-tech firms are using AI to build flexible staff schedules and cut paperwork, helping NHS organizations save on temporary staffing costs.",
+    "body": "<p>AI-powered scheduling and documentation tools are tackling healthcare's administrative burden across the NHS.</p>\n<p>Health-tech companies like Patchwork Health, Beam, and Tandem Health are deploying AI to handle hospital staff scheduling and clinical paperwork. Patchwork's AI-assisted scheduling considers clinicians' working patterns and preferences alongside hospital staffing needs to generate more flexible rotas, while documentation AI tools draft clinical notes during consultations for clinician review.</p>\n<p>Almost 60% of NHS organizations now use Patchwork's products, with potential savings of around £250,000 ($335,000) in temporary staffing costs per specialty per year. In pilot programs, Beam's AI helped clinicians complete assessments 55% faster, saving an average of 112 minutes per assessment. At another NHS trust, the share of clinicians reporting that administration negatively affected their wellbeing fell from 65% to 19% after using documentation support.</p>\n<p>These tools address a structural problem: fewer than 8% of UK general practitioners aged 30-34 work full-time, and a quarter of junior doctors work part-time, making traditional scheduling nearly impossible. Poor rotas contribute to burnout — 72% of resident doctors cited poor staffing levels and rota gaps as the biggest negative impact on their working environment in a 2025 survey.</p>\n<p>AI scheduling could help the NHS retain clinicians by giving them more control over their hours and enabling flexible, portfolio-style careers. Clinicians currently spend evenings on paperwork; documentation AI redirects that time back to patient care, home time, and clearing administrative bottlenecks that slow everything else down.</p>\n<p>The potential is significant: better shift planning and reduced admin burden could meaningfully improve job satisfaction, work-life balance, and retention across the NHS, while also lowering spending on temporary agency workers.</p>\n<p>AI is tackling healthcare's unglamorous admin and scheduling problems to improve clinician retention and patient care.</p>",
+    "category": "Tools",
+    "imageUrl": "https://aifeed.run/images/aifeed_ai-is-tackling-one-of-healthcares_20261129_am.png",
+    "image": "images/aifeed_ai-is-tackling-one-of-healthcares_20261129_am.png",
+    "sourceUrl": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+    "publishedAt": "2026-11-29T13:05:28.641Z",
+    "hashtags": [
+      "Healthcare",
+      "AI",
+      "NHS",
+      "AdminAutomation",
+      "ClinicalAI"
+    ],
+    "igQuestion": "Would better scheduling help you stay in healthcare?",
+    "isVideo": false
+  },
+  {
     "id": "german-software-firm-sap-is-reportedly-20261128",
     "slug": "german-software-firm-sap-is-reportedly",
     "headline": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",

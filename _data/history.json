@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-11-29T13:05:28.641Z",
+      "date": "2026-11-29",
+      "slot": 1,
+      "headline": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "canonUrl": "cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "slug": "ai-is-tackling-one-of-healthcares",
+      "image": "aifeed_ai-is-tackling-one-of-healthcares_20261129_am.png",
+      "photo": {
+        "dhash": "8f2c399838bcbc9d",
+        "phash": "4ba49b4956558bab",
+        "hist": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          9,
+          11,
+          0,
+          0,
+          14,
+          52,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13,
+          7,
+          0,
+          0,
+          0,
+          8,
+          23,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          40,
+          35,
+          0,
+          0,
+          0,
+          63,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          712
+        ],
+        "url": "https://image.cnbcfm.com/api/v1/image/108560115-1795787470816-gettyimages-1178748290-f0268869.jpeg?v=1795787490&w=1920&h=1080",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-11-28T22:06:29.583Z",
       "date": "2026-11-28",
       "slot": 2,
@@ -7862,68 +7944,6 @@
     }
   ],
   "rankings": {
-    "2026-11-11": [
-      {
-        "rank": 1,
-        "title": "A 13-Year-Old Asked AI About Suicide on Her School Laptop. It Didn’t Get Flagged for Weeks",
-        "canonUrl": "wired.com/story/teen-girl-asked-gemini-about-suicide-for-months-until-it-was-flagged"
-      },
-      {
-        "rank": 2,
-        "title": "How AI security failures are endangering your supply chain – and what you can do",
-        "canonUrl": "zdnet.com/tech/ai-security-failures-supply-chain-risks-black-kite-research"
-      },
-      {
-        "rank": 3,
-        "title": "France blames Iran for supermarket refrigerator cyberattacks, weighs sanctions",
-        "canonUrl": "cnbc.com/2026/11/10/iran-fridge-cyberattacks-france.html"
-      },
-      {
-        "rank": 4,
-        "title": "A New AI Tool From Google DeepMind Proved the Signal Protocol Is Secure",
-        "canonUrl": "wired.com/story/a-new-ai-tool-from-google-deepmind-formally-verified-the-signal-protocol"
-      },
-      {
-        "rank": 5,
-        "title": "Tear Down Those Guardrails! Meet the Renegades Freeing Chatbots From Corporate Enslavers",
-        "canonUrl": "wired.com/story/tear-down-those-guardrails-meet-the-renegades-freeing-chatbots-from-corporate-enslavers"
-      },
-      {
-        "rank": 6,
-        "title": "The AI Safety Debate Has Lost the Plot. We Asked 10 Experts What the Real Nightmares Are",
-        "canonUrl": "wired.com/story/the-ai-safety-debate-has-lost-the-plot-we-asked-10-experts-what-the-real-nightmares-are"
-      },
-      {
-        "rank": 7,
-        "title": "The US is winning the AI race. Jensen Huang could have blown it",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy"
-      },
-      {
-        "rank": 8,
-        "title": "The Download: Pelosi’s successor targets AI and data centers face power woes",
-        "canonUrl": "technologyreview.com/2026/11/10/1148150/the-download-pelosi-successor-ai-regulation-data-center-backlash"
-      },
-      {
-        "rank": 9,
-        "title": "eBay appears to have shut the door on third-party AI agents",
-        "canonUrl": "theverge.com/tech/1030838/ebay-ai-agents-meta-muse-agentic-shopping"
-      },
-      {
-        "rank": 10,
-        "title": "ChatGPT is getting verified AI ‘Business Agents’",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub"
-      },
-      {
-        "rank": 11,
-        "title": "The indie game community is in disarray over AI and Big Walk",
-        "canonUrl": "theverge.com/games/1030994/big-walk-independent-games-festival-igf-ai"
-      },
-      {
-        "rank": 12,
-        "title": "Photoshop, Lightroom, and Premiere are making it easier to remove things",
-        "canonUrl": "theverge.com/tech/1030653/adobe-max-2026-photoshop-premiere-removal-updates"
-      }
-    ],
     "2026-11-13": [
       {
         "rank": 1,
@@ -8638,6 +8658,18 @@
         "rank": 7,
         "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
         "canonUrl": "engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets"
+      }
+    ],
+    "2026-11-29": [
+      {
+        "rank": 1,
+        "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+        "canonUrl": "cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+      },
+      {
+        "rank": 2,
+        "title": "AI data center boom strains construction labor across the U.S.",
+        "canonUrl": "cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
       }
     ]
   }
