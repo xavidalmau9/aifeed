@@ -904,8 +904,12 @@
     "2026-11-29:1": {
       "slug": "ai-is-tackling-one-of-healthcares",
       "image": "aifeed_ai-is-tackling-one-of-healthcares_20261129_am.png",
+      "reelTemplate": "v2",
+      "hookStyle": "A",
+      "igReelId": "18114973541336316",
+      "igPermalink": "https://www.instagram.com/reel/DgU6UtGTj3W/",
       "status": "posted",
-      "at": "2026-11-29T13:10:20.286Z",
+      "at": "2026-11-29T13:14:21.512Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
