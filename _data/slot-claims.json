@@ -915,8 +915,10 @@
       "tried": []
     },
     "2026-11-29:2": {
-      "status": "claimed",
-      "at": "2026-11-29T22:05:02.786Z",
+      "slug": "ai-data-center-boom-strains-construction",
+      "image": "aifeed_ai-data-center-boom-strains-construction_20261129_pm.png",
+      "status": "posted",
+      "at": "2026-11-29T22:11:07.413Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
