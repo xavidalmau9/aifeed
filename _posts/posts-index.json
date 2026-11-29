@@ -1,5 +1,26 @@
 [
   {
+    "id": "ai-data-center-boom-strains-construction-20261129",
+    "slug": "ai-data-center-boom-strains-construction",
+    "headline": "AI data center boom strains construction labor across the U.S.",
+    "summary": "The construction industry needs 349,000 net new workers in 2026 to keep pace with AI data center demand.",
+    "body": "<p>Thousands of skilled construction workers are flooding into regions like Abilene, Texas to build massive AI data center facilities including the $500 billion Stargate Project for OpenAI, Oracle and SoftBank. The influx is straining local labor markets and housing, with RV parks and temporary housing expanding rapidly.</p>\n<p>Local homebuilders and contractors are losing experienced workers to data center jobs offering substantially higher pay — electricians report earning triple their previous wages plus on-the-job training sponsored by tech companies. One local electrician said a commercial firm lost 42 workers in a single day to data center positions.</p>\n<p>Tech giants Meta, Google and Amazon are investing millions in workforce training programs to address the shortage. Meta's $115 million American Workforce Academy is pitched as a nationwide fast-track to careers in skilled trades, having attracted thousands of workers seeking data center construction experience.</p>\n<p>The industry faces uncertainty ahead. Associated Builders and Contractors estimates needing 349,000 net new construction workers in 2026 to meet demand. Some states, including Texas, are considering data center restrictions following voter support for limitations, which could accelerate existing projects but constrain new development.</p>\n<p>The long-term impact on boom towns like Abilene remains unclear. If data center construction slows, the labor force may migrate to other states or projects, potentially leaving communities that grew around the construction boom in uncertain positions.</p>",
+    "category": "Business",
+    "imageUrl": "https://aifeed.run/images/aifeed_ai-data-center-boom-strains-construction_20261129_pm.png",
+    "image": "images/aifeed_ai-data-center-boom-strains-construction_20261129_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+    "publishedAt": "2026-11-29T22:06:15.602Z",
+    "hashtags": [
+      "AIdatacenter",
+      "constructionworkers",
+      "laborshortage",
+      "Texas",
+      "Stargate"
+    ],
+    "igQuestion": "Smart move or hype?",
+    "isVideo": false
+  },
+  {
     "id": "ai-is-tackling-one-of-healthcares-20261129",
     "slug": "ai-is-tackling-one-of-healthcares",
     "headline": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
