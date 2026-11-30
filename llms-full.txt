@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [Jensen Huang scheduled to testify before Congress this week](https://aifeed.run/news/jensen-huang-scheduled-to-testify-before/) — Nvidia CEO Jensen Huang scheduled to testify before Congress this week on alleged China ties and chip smuggling.
 - [AI data center boom strains construction labor across the U.S.](https://aifeed.run/news/ai-data-center-boom-strains-construction/) — The construction industry needs 349,000 net new workers in 2026 to keep pace with AI data center demand.
 - [AI is tackling one of healthcare’s least glamorous problems: The staff rota](https://aifeed.run/news/ai-is-tackling-one-of-healthcares/) — Health-tech firms are using AI to build flexible staff schedules and cut paperwork, helping NHS organizations save on temporary staffing costs.
 - [German software firm SAP is reportedly cutting at least 10,000 jobs in AI push](https://aifeed.run/news/german-software-firm-sap-is-reportedly/) — SAP reportedly planning to cut at least 10,000 jobs as it reshapes operations around artificial intelligence.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [China reportedly recruited AI exec to spy on Jensen Huang](https://aifeed.run/news/china-reportedly-recruited-ai-exec-to/) — China's intelligence agency reportedly recruited a tech executive to spy on Nvidia CEO Jensen Huang for AI chip intelligence.
 - [Protesters break into Microsoft data center site in Amsterdam](https://aifeed.run/news/protesters-break-into-microsoft-data-center/) — Approximately 100 protesters breached a Microsoft data center construction site in Amsterdam, scaling cranes and unfurling banners.
 - [Top Democrats call to rein in AI buildout after midterms sweep: 'National data center moratorium now'](https://aifeed.run/news/top-democrats-call-to-rein-in/) — Democrats are calling for a national data center moratorium after midterm victories, citing voter opposition.
-- [Finding New Drugs Is Laborious. This AI Startup Is Skipping The Lab Work](https://aifeed.run/news/finding-new-drugs-is-laborious-this/) — Potential Sciences raises tens of millions to train AI models on simulated chemistry data for faster drug discovery.
