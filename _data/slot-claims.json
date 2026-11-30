@@ -930,8 +930,12 @@
     "2026-11-30:1": {
       "slug": "jensen-huang-scheduled-to-testify-before",
       "image": "aifeed_jensen-huang-scheduled-to-testify-before_20261130_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "B",
+      "igReelId": "18135383986701629",
+      "igPermalink": "https://www.instagram.com/reel/DgXf_rHNATn/",
       "status": "posted",
-      "at": "2026-11-30T13:17:38.481Z",
+      "at": "2026-11-30T13:22:00.173Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
