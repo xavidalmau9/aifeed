@@ -1,5 +1,26 @@
 [
   {
+    "id": "jensen-huang-scheduled-to-testify-before-20261130",
+    "slug": "jensen-huang-scheduled-to-testify-before",
+    "headline": "Jensen Huang scheduled to testify before Congress this week",
+    "summary": "Nvidia CEO Jensen Huang scheduled to testify before Congress this week on alleged China ties and chip smuggling.",
+    "body": "<p>Nvidia CEO Jensen Huang scheduled for congressional hearings on alleged China ties and chip smuggling concerns.</p>\n<p>Nvidia CEO Jensen Huang is scheduled to testify before Congress this week in both closed-door and public sessions. He will face a private hearing Tuesday before House committees including intelligence and foreign affairs, followed by a public Senate Banking Committee hearing Thursday. Nvidia General Counsel Tim Teter will also be questioned by House committees Wednesday.</p>\n<p>Lawmakers from both parties plan to grill Huang about his relationship with a suspected Chinese spy and Nvidia's sales of chips to intermediaries who may have smuggled them to China.</p>\n<p>The hearings represent significant political pressure on Huang, with House Democrats and Senate Minority Leader Chuck Schumer signaling they won't drop the matter. Even Republicans have expressed skepticism about Huang's return as Nvidia CEO and Trump's alleged campaign to reinstate him.</p>\n<p>Both parties have indicated they intend to pursue the matter beyond this week's testimony.</p>\n<p>Huang faces congressional scrutiny over alleged Chinese spy ties and potential chip smuggling to China.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_jensen-huang-scheduled-to-testify-before_20261130_am.png",
+    "image": "images/aifeed_jensen-huang-scheduled-to-testify-before_20261130_am.png",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "publishedAt": "2026-11-30T13:10:17.055Z",
+    "hashtags": [
+      "Nvidia",
+      "Congress",
+      "JensenHuang",
+      "China",
+      "Chips"
+    ],
+    "igQuestion": "Should Congress investigate this further?",
+    "isVideo": false
+  },
+  {
     "id": "ai-data-center-boom-strains-construction-20261129",
     "slug": "ai-data-center-boom-strains-construction",
     "headline": "AI data center boom strains construction labor across the U.S.",

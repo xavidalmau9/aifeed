@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-11-30T13:10:17.055Z",
+      "date": "2026-11-30",
+      "slot": 1,
+      "headline": "Jensen Huang scheduled to testify before Congress this week",
+      "canonUrl": "theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "slug": "jensen-huang-scheduled-to-testify-before",
+      "image": "aifeed_jensen-huang-scheduled-to-testify-before_20261130_am.png",
+      "photo": {
+        "dhash": "d3b3c3c3c1c111b2",
+        "phash": "6cb2839f79a0a45b",
+        "hist": [
+          359,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          40,
+          0,
+          0,
+          0,
+          3,
+          24,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          20,
+          38,
+          2,
+          0,
+          0,
+          30,
+          108,
+          6,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          165,
+          3,
+          0,
+          0,
+          51,
+          106
+        ],
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-11-29T22:06:15.602Z",
       "date": "2026-11-29",
       "slot": 2,
@@ -8026,58 +8108,6 @@
     }
   ],
   "rankings": {
-    "2026-11-13": [
-      {
-        "rank": 1,
-        "title": "AI chatbots are recommending fake retail websites, study finds",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations"
-      },
-      {
-        "rank": 2,
-        "title": "I’m Begging You, Don’t Let AI Bots Manage Your Money",
-        "canonUrl": "cnet.com/tech/services-and-software/please-dont-let-an-ai-bot-log-into-your-bank-account"
-      },
-      {
-        "rank": 3,
-        "title": "What to Learn About Meta’s Muse AI Before It Learns Too Much About You",
-        "canonUrl": "cnet.com/tech/services-and-software/metas-muse-mascot-agentic-ai-privacy-violations-security-data"
-      },
-      {
-        "rank": 4,
-        "title": "AI Layoffs Risk Triggering 1.6 Million More US Job Losses",
-        "canonUrl": "cnet.com/tech/services-and-software/ai-tech-layoffs-2026-trigger-recession"
-      },
-      {
-        "rank": 5,
-        "title": "More autonomy, fewer NDAs: Volunteers have new requests for brain implant trials",
-        "canonUrl": "technologyreview.com/2026/11/13/1148474/more-autonomy-fewer-ndas-volunteers-have-new-requests-for-brain-implant-trials"
-      },
-      {
-        "rank": 6,
-        "title": "You can force Gemini to forget about you now – how to edit its Memory",
-        "canonUrl": "zdnet.com/innovation/google-gemini-memory-summary-user-control"
-      },
-      {
-        "rank": 7,
-        "title": "How You Collaborate With AI on Creative Work Makes All the Difference",
-        "canonUrl": "cnet.com/tech/services-and-software/ai-collaboration-creative-work-research-findings"
-      },
-      {
-        "rank": 8,
-        "title": "Google DeepMind Staff Tap the UK Government to Escalate Their Unionization Fight",
-        "canonUrl": "wired.com/story/google-deepmind-staff-escalate-their-union-fight"
-      },
-      {
-        "rank": 9,
-        "title": "Nvidia scandal draws in Commerce Secretary Lutnick, who reportedly agrees to testify about China chip sales",
-        "canonUrl": "cnbc.com/2026/11/13/nvidia-scandal-lutnick-chip-sales.html"
-      },
-      {
-        "rank": 10,
-        "title": "Hasbro Is Using AI to Bring Characters to Life — With Limits",
-        "canonUrl": "cnet.com/tech/services-and-software/hasbro-sixth-wall-studio-ai-characters"
-      }
-    ],
     "2026-11-14": [
       {
         "rank": 1,
@@ -8752,6 +8782,53 @@
         "rank": 2,
         "title": "AI data center boom strains construction labor across the U.S.",
         "canonUrl": "cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+      }
+    ],
+    "2026-11-30": [
+      {
+        "rank": 1,
+        "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+        "canonUrl": "cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+      },
+      {
+        "rank": 2,
+        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+      },
+      {
+        "rank": 3,
+        "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+        "canonUrl": "cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html"
+      },
+      {
+        "rank": 4,
+        "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+        "canonUrl": "wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview"
+      },
+      {
+        "rank": 5,
+        "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+        "canonUrl": "cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+      },
+      {
+        "rank": 6,
+        "title": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
+        "canonUrl": "zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel"
+      },
+      {
+        "rank": 7,
+        "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+        "canonUrl": "wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai"
+      },
+      {
+        "rank": 8,
+        "title": "AI learns from us. How can we learn from AI?",
+        "canonUrl": "technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai"
+      },
+      {
+        "rank": 9,
+        "title": "Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions",
+        "canonUrl": "9to5google.com/2026/11/29/google-account-suspensions-sms"
       }
     ]
   }
