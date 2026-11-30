@@ -1,51 +1,72 @@
 [
   {
     "rank": 1,
-    "headline": "Jensen Huang scheduled to testify before Congress this week",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "score": 92,
-    "reason": "Major regulatory action against leading AI executive; concrete event with policy implications"
+    "headline": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+    "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+    "score": 94,
+    "reason": "Major product launch by Big Tech company directly competing with Microsoft Office; concrete business impact"
   },
   {
     "rank": 2,
-    "headline": "Samsung will reportedly reveal its first humanoid robot at CES",
-    "link": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+    "headline": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery",
+    "link": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/",
     "score": 88,
-    "reason": "Major product launch from top tech company; humanoid robotics is significant AI frontier"
+    "reason": "Big funding number ($500M), major AI application area; concrete capital deployment"
   },
   {
     "rank": 3,
-    "headline": "Google paused data centers in Belgium and Virginia in the same week, exposing a transatlantic AI policy split",
-    "link": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/",
+    "headline": "Zendesk CEO says AI is already doing up to 90% of its customer service and a second IPO lurks in its future",
+    "link": "https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future/",
     "score": 85,
-    "reason": "Major AI infrastructure decision; concrete impact on data center expansion; regulatory controversy between regions"
+    "reason": "Significant big number (90%); major corporate impact claim from actual executive"
   },
   {
     "rank": 4,
-    "headline": "AI data center boom strains construction labor across the U.S.",
-    "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-    "score": 78,
-    "reason": "Quantifiable economic impact; demonstrates scale of AI infrastructure buildout affecting real sectors"
+    "headline": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+    "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+    "score": 82,
+    "reason": "Controversial thesis from industry insider; challenges AI market narrative"
   },
   {
     "rank": 5,
-    "headline": "Musk&apos;s SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-    "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-    "score": 76,
-    "reason": "Major controversy; SpaceX statement with geopolitical implications; involves factual dispute"
+    "headline": "'Borderline espionage'? Nvidia CEO and corporate counsel will be interrogated by multiple congressional committees this week",
+    "link": "https://fortune.com/2026/11/30/borderline-espionage-nvidia-jensen-huang-tim-teter-congress-committees/",
+    "score": 81,
+    "reason": "Major controversy; regulatory pressure on AI industry leader; congressional testimony"
   },
   {
     "rank": 6,
-    "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "score": 72,
-    "reason": "Major AI capability launch from Samsung; consumer-facing generative AI feature with significant implications"
+    "headline": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+    "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "score": 79,
+    "reason": "Regulatory action with geopolitical AI implications; concrete policy move"
   },
   {
     "rank": 7,
-    "headline": "A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics",
-    "link": "https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/",
+    "headline": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+    "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "score": 76,
+    "reason": "Product launch addressing privacy/security; qualifies as actual launch despite caveat"
+  },
+  {
+    "rank": 8,
+    "headline": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
+    "link": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
+    "score": 72,
+    "reason": "Big number (41K lines); controversy in infrastructure; impacts AI tooling ecosystem"
+  },
+  {
+    "rank": 9,
+    "headline": "Why China's AI bench is harder to beat than any single lab",
+    "link": "https://fortune.com/2026/11/28/china-ai-deep-bench/",
+    "score": 68,
+    "reason": "Strategic analysis of competitive AI landscape; geopolitical significance"
+  },
+  {
+    "rank": 10,
+    "headline": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+    "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
     "score": 65,
-    "reason": "Big number ($30B loss); concrete cautionary tale about AI investment speculation"
+    "reason": "Controversy/cultural impact story; emerging social issue around AI dependency"
   }
 ]
