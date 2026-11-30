@@ -1,72 +1,72 @@
 [
   {
     "rank": 1,
-    "headline": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-    "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-    "score": 94,
-    "reason": "Major product launch by Big Tech company directly competing with Microsoft Office; concrete business impact"
+    "headline": "The College Board says SAT test taker data was breached with help from AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "score": 92,
+    "reason": "Major breach affecting millions of students; AI used in attack; concrete incident with real impact"
   },
   {
     "rank": 2,
-    "headline": "Chemistry raises $500 million second fund to back physical AI, robotics, and drug discovery",
-    "link": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/",
+    "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
     "score": 88,
-    "reason": "Big funding number ($500M), major AI application area; concrete capital deployment"
+    "reason": "Major AI company vs tech giant litigation; significant legal controversy; concrete action"
   },
   {
     "rank": 3,
-    "headline": "Zendesk CEO says AI is already doing up to 90% of its customer service and a second IPO lurks in its future",
-    "link": "https://fortune.com/2026/11/30/zendesk-ceo-says-ai-is-already-doing-up-to-90-of-its-customer-service-and-a-second-ipo-lurks-in-its-future/",
+    "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
     "score": 85,
-    "reason": "Significant big number (90%); major corporate impact claim from actual executive"
+    "reason": "Major product launch by big tech company; direct market competition; concrete new offering"
   },
   {
     "rank": 4,
-    "headline": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-    "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-    "score": 82,
-    "reason": "Controversial thesis from industry insider; challenges AI market narrative"
+    "headline": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+    "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+    "score": 83,
+    "reason": "Major valuation milestone ($100B+); significant business event; notable CEO statement"
   },
   {
     "rank": 5,
-    "headline": "'Borderline espionage'? Nvidia CEO and corporate counsel will be interrogated by multiple congressional committees this week",
-    "link": "https://fortune.com/2026/11/30/borderline-espionage-nvidia-jensen-huang-tim-teter-congress-committees/",
-    "score": 81,
-    "reason": "Major controversy; regulatory pressure on AI industry leader; congressional testimony"
+    "headline": "Character.AI will auction chats from 2.1 million minors' accounts Tuesday, and 42 attorneys general are trying to stop it",
+    "link": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+    "score": 82,
+    "reason": "Major controversy; 2.1 million minors affected; legal action by 42 state AGs; concrete crisis"
   },
   {
     "rank": 6,
-    "headline": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-    "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-    "score": 79,
-    "reason": "Regulatory action with geopolitical AI implications; concrete policy move"
+    "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "score": 78,
+    "reason": "Major AI chip company policy announcement; geopolitical implications; executive statement from industry leader"
   },
   {
     "rank": 7,
-    "headline": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-    "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "headline": "Google Search may become the world’s first mainstream AI agent in 2027",
+    "link": "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
     "score": 76,
-    "reason": "Product launch addressing privacy/security; qualifies as actual launch despite caveat"
+    "reason": "Major product evolution; billion-user scale; concrete timeline and use case"
   },
   {
     "rank": 8,
-    "headline": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
-    "link": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
-    "score": 72,
-    "reason": "Big number (41K lines); controversy in infrastructure; impacts AI tooling ecosystem"
+    "headline": "AI has helped crack the No. 1 problem in math. What now?",
+    "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "score": 74,
+    "reason": "Major scientific breakthrough; concrete AI achievement; significant research impact"
   },
   {
     "rank": 9,
-    "headline": "Why China's AI bench is harder to beat than any single lab",
-    "link": "https://fortune.com/2026/11/28/china-ai-deep-bench/",
-    "score": 68,
-    "reason": "Strategic analysis of competitive AI landscape; geopolitical significance"
+    "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "score": 72,
+    "reason": "Major tech company product enhancement; significant licensing deals; concrete business arrangement"
   },
   {
     "rank": 10,
-    "headline": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-    "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-    "score": 65,
-    "reason": "Controversy/cultural impact story; emerging social issue around AI dependency"
+    "headline": "NVIDIA's new chief compliance officer will report directly to Jensen Huang",
+    "link": "https://www.engadget.com/2330953/nvidias-new-chief-compliance-officer-will-report-directly-to-jensen-huang/",
+    "score": 68,
+    "reason": "Major AI chip leader governance change; reflects increasing regulatory scrutiny; executive action"
   }
 ]
