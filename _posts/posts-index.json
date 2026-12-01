@@ -1,5 +1,26 @@
 [
   {
+    "id": "the-college-board-says-sat-test-20261201",
+    "slug": "the-college-board-says-sat-test",
+    "headline": "The College Board says SAT test taker data was breached with help from AI",
+    "summary": "College Board suffered a data breach that may have used sophisticated AI tools, exposing student and professional data.",
+    "body": "<p>College Board breach reportedly used sophisticated AI tools to access student data.</p>\n<p>The College Board disclosed a data breach exposing names and email addresses of students and professionals connected to its SAT and Advanced Placement tests. The attacker may have used sophisticated AI tools to access account creation systems and may have submitted password reset requests in some cases.</p>\n<p>The incident has markings of facilitation by ARTEX, an open-source AI platform becoming popular for cyberattacks. Microsoft and Amazon have issued warnings about ARTEX, and the FBI recently stated the tool enables hackers to escalate from initial targeting to privileged access in under three hours.</p>\n<p>Cybersecurity firms reported 30 to 100 percent increases in incidents in October due to AI, with some firms turning away customers amid incident surges.</p>\n<p>The College Board paused new account creation and disabled affected accounts while investigating. It suspended its CSS Profile, used by students to apply for financial aid, forcing existing users to create new passwords to regain access.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_the-college-board-says-sat-test_20261201_am.png",
+    "image": "images/aifeed_the-college-board-says-sat-test_20261201_am.png",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "publishedAt": "2026-12-01T13:07:14.299Z",
+    "hashtags": [
+      "Cybersecurity",
+      "DataBreach",
+      "AI",
+      "CollegeBoard",
+      "ARTEX"
+    ],
+    "igQuestion": "Should companies invest more in AI-focused cybersecurity?",
+    "isVideo": false
+  },
+  {
     "id": "amazon-unveils-aipowered-word-processor-spreadsheet-20261130",
     "slug": "amazon-unveils-aipowered-word-processor-spreadsheet",
     "headline": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",

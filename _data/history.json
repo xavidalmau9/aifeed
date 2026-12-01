@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-01T13:07:14.299Z",
+      "date": "2026-12-01",
+      "slot": 1,
+      "headline": "The College Board says SAT test taker data was breached with help from AI",
+      "canonUrl": "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "slug": "the-college-board-says-sat-test",
+      "image": "aifeed_the-college-board-says-sat-test_20261201_am.png",
+      "photo": {
+        "dhash": "3058717172321212",
+        "phash": "d8d8a241cad66ed3",
+        "hist": [
+          68,
+          6,
+          0,
+          0,
+          29,
+          21,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          14,
+          182,
+          23,
+          0,
+          0,
+          3,
+          221,
+          233,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2,
+          141,
+          26,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          11,
+          4
+        ],
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/College_Board_%28Reston%2C_VA%29_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "via": "Wikimedia Commons photo"
+      }
+    },
+    {
       "postedAt": "2026-11-30T22:06:35.096Z",
       "date": "2026-11-30",
       "slot": 2,
@@ -8190,68 +8272,6 @@
     }
   ],
   "rankings": {
-    "2026-11-14": [
-      {
-        "rank": 1,
-        "title": "Beware the New AI-Fueled Ransomware Boom",
-        "canonUrl": "wired.com/story/beware-the-new-ai-fueled-ransomware-boom"
-      },
-      {
-        "rank": 2,
-        "title": "OpenAI board member worries an AI \"takeover\" of society could be months away",
-        "canonUrl": "arstechnica.com/ai/2026/11/ai-is-the-most-likely-reason-youll-die-openai-board-member-warns"
-      },
-      {
-        "rank": 3,
-        "title": "AI risks are the biggest threat to the financial system, Fed survey finds",
-        "canonUrl": "cnbc.com/2026/11/13/ai-risks-financial-system-federal-reserve.html"
-      },
-      {
-        "rank": 4,
-        "title": "No Pilots. Few Air Traffic Controllers. What Could Go Wrong?",
-        "canonUrl": "wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong"
-      },
-      {
-        "rank": 5,
-        "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet"
-      },
-      {
-        "rank": 6,
-        "title": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
-        "canonUrl": "arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace"
-      },
-      {
-        "rank": 7,
-        "title": "Amazon has a plan to index the world’s online shopping data",
-        "canonUrl": "theverge.com/tech/1033697/amazon-world-product-graph-ai-search"
-      },
-      {
-        "rank": 8,
-        "title": "Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang",
-        "canonUrl": "engadget.com/2315710/bloomberg-details-web-of-chinese-ai-companies-with-smuggled-nvidia-chips-linked-to-alice-huang"
-      },
-      {
-        "rank": 9,
-        "title": "You can now tempt fate and give your banking information to ChatGPT",
-        "canonUrl": "engadget.com/2316137/you-can-now-tempt-fate-and-give-your-banking-information-to-chatgpt"
-      },
-      {
-        "rank": 10,
-        "title": "Google now lets people connect Gemini to their bank accounts",
-        "canonUrl": "engadget.com/2316384/google-now-lets-people-connect-gemini-to-their-bank-accounts"
-      },
-      {
-        "rank": 11,
-        "title": "More autonomy, fewer NDAs: Volunteers have new requests for brain implant trials",
-        "canonUrl": "technologyreview.com/2026/11/13/1148474/more-autonomy-fewer-ndas-volunteers-have-new-requests-for-brain-implant-trials"
-      },
-      {
-        "rank": 12,
-        "title": "Apple, Alphabet and Uber survived major founder transitions. Nvidia will be a harder test",
-        "canonUrl": "cnbc.com/2026/11/13/nvidia-jensen-huang-founder-ceo-transition.html"
-      }
-    ],
     "2026-11-15": [
       {
         "rank": 1,
@@ -8911,6 +8931,68 @@
         "rank": 9,
         "title": "Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions",
         "canonUrl": "9to5google.com/2026/11/29/google-account-suspensions-sms"
+      }
+    ],
+    "2026-12-01": [
+      {
+        "rank": 1,
+        "title": "The College Board says SAT test taker data was breached with help from AI",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+      },
+      {
+        "rank": 2,
+        "title": "China restricts exports of humanoid robots — and underlying tech",
+        "canonUrl": "cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+      },
+      {
+        "rank": 3,
+        "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+        "canonUrl": "cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+      },
+      {
+        "rank": 4,
+        "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+      },
+      {
+        "rank": 5,
+        "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+        "canonUrl": "cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html"
+      },
+      {
+        "rank": 6,
+        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+      },
+      {
+        "rank": 7,
+        "title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+      },
+      {
+        "rank": 8,
+        "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+        "canonUrl": "cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html"
+      },
+      {
+        "rank": 9,
+        "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
+        "canonUrl": "9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving"
+      },
+      {
+        "rank": 10,
+        "title": "Why You Shouldn’t Let Meta’s Muse AI Agent Do Your Holiday Shopping",
+        "canonUrl": "cnet.com/tech/services-and-software/metas-muse-mascot-agentic-ai-privacy-violations-security-data"
+      },
+      {
+        "rank": 11,
+        "title": "Google Search may become the world’s first mainstream AI agent in 2027",
+        "canonUrl": "zdnet.com/innovation/google-search-to-become-ai-agent"
+      },
+      {
+        "rank": 12,
+        "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+        "canonUrl": "theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
       }
     ]
   }
