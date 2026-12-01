@@ -956,8 +956,12 @@
     "2026-12-01:1": {
       "slug": "the-college-board-says-sat-test",
       "image": "aifeed_the-college-board-says-sat-test_20261201_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "C",
+      "igReelId": "18204502276384136",
+      "igPermalink": "https://www.instagram.com/reel/DgaEGSrFw5y/",
       "status": "posted",
-      "at": "2026-12-01T13:12:36.207Z",
+      "at": "2026-12-01T13:16:01.078Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
