@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [China restricts exports of humanoid robots — and underlying tech](https://aifeed.run/news/china-restricts-exports-of-humanoid-robots/) — China plans to restrict exports of powerful humanoid robots and tech starting December 29, citing national security concerns.
 - [The College Board says SAT test taker data was breached with help from AI](https://aifeed.run/news/the-college-board-says-sat-test/) — College Board suffered a data breach that may have used sophisticated AI tools, exposing student and professional data.
 - [Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft](https://aifeed.run/news/amazon-unveils-aipowered-word-processor-spreadsheet/) — Amazon announces Quick Docs, Sheets, and Slides alternatives to Microsoft Office with previews beginning December and January 2027.
 - [Jensen Huang scheduled to testify before Congress this week](https://aifeed.run/news/jensen-huang-scheduled-to-testify-before/) — Nvidia CEO Jensen Huang scheduled to testify before Congress this week on alleged China ties and chip smuggling.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [World Models Will Soon Be Inescapable. Here’s What You Need to Know](https://aifeed.run/news/world-models-will-soon-be-inescapable/) — World models that simulate physics in 3D space are being adopted by robotics and autonomous vehicle companies.
 - [The US let Nvidia sell chips to an empty office in China](https://aifeed.run/news/the-us-let-nvidia-sell-chips/) — US approved Nvidia AI chip sales to Chinese firm with empty office and blacklisted ties.
 - [AI debt concerns grow as ING reportedly seeks buyers for $500 million of data center loans](https://aifeed.run/news/ai-debt-concerns-grow-as-ing/) — ING reportedly seeks buyers for $500 million portfolio of AI data center loans amid debt concerns.
-- [China reportedly recruited AI exec to spy on Jensen Huang](https://aifeed.run/news/china-reportedly-recruited-ai-exec-to/) — China's intelligence agency reportedly recruited a tech executive to spy on Nvidia CEO Jensen Huang for AI chip intelligence.
