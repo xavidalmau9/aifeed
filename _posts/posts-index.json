@@ -1,5 +1,26 @@
 [
   {
+    "id": "china-restricts-exports-of-humanoid-robots-20261201",
+    "slug": "china-restricts-exports-of-humanoid-robots",
+    "headline": "China restricts exports of humanoid robots — and underlying tech",
+    "summary": "China plans to restrict exports of powerful humanoid robots and tech starting December 29, citing national security concerns.",
+    "body": "<p>China plans to restrict exports of powerful humanoid robots and underlying tech starting December 29, citing national security.</p>\n<p>China's Commerce Ministry and Customs Agency announced joint restrictions on exporting very large and powerful humanoid robots and specialized tech knowledge, effective December 29. The notice cited national security concerns for items that could be used by both civilians and the military. Companies will need to apply for export licenses with the Commerce Ministry.</p>\n<p>The restrictions cover robots with legs or wheels weighing at least 80 kilograms with battery or 65 kilograms without. Additional controls apply to robots operating in extreme temperatures (131°F or above, or negative 22°F or below) or moving at specified speeds. Specific robotic joints are also covered.</p>\n<p>Beyond hardware, the rules extend to robot software and technology including data acquisition and model training systems, operating systems for legged robots, and dexterous hand capabilities.</p>\n<p>The measure reflects China's broader tech regulation strategy, following September rules restricting people from leaving the country if they violate tech export controls. The U.S. FCC announced similar restrictions in July on imports of humanoids and advanced robotic devices. China has warned its burgeoning humanoid robot industry has over 150 companies.</p>\n<p>Market reaction was immediate: Unitree's stock fell over 8% and UBTech shares dropped over 3% in early Tuesday trading amid the announcement and broader market declines.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_china-restricts-exports-of-humanoid-robots_20261201_pm.png",
+    "image": "images/aifeed_china-restricts-exports-of-humanoid-robots_20261201_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "publishedAt": "2026-12-01T22:07:18.805Z",
+    "hashtags": [
+      "Robotics",
+      "ChinaTech",
+      "ExportControls",
+      "HumanoidRobots",
+      "TechPolicy"
+    ],
+    "igQuestion": "Should countries restrict robot exports?",
+    "isVideo": false
+  },
+  {
     "id": "the-college-board-says-sat-test-20261201",
     "slug": "the-college-board-says-sat-test",
     "headline": "The College Board says SAT test taker data was breached with help from AI",
