@@ -1,5 +1,26 @@
 [
   {
+    "id": "google-will-allow-you-to-opt-20261202",
+    "slug": "google-will-allow-you-to-opt",
+    "headline": "Google will allow you to opt out of AI training without losing your search history",
+    "summary": "Google now lets users block AI training while keeping search history, reversing its earlier all-or-nothing policy.",
+    "body": "<p>Google reverses AI-training policy, now lets users block model training while keeping search history.</p>\n<p>Google is rolling out a new setting allowing users to block AI models from training on their activity without disabling search history.</p>\n<p>Users can maintain autocomplete features and review past searches while preventing their future activity from being used to train generative AI models. The setting will be available from Google's Search Services History page within coming months.</p>\n<p>Google now lets users opt out of AI training without sacrificing search history personalization.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_google-will-allow-you-to-opt_20261202_pm.png",
+    "image": "images/aifeed_google-will-allow-you-to-opt_20261202_pm.png",
+    "sourceUrl": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "publishedAt": "2026-12-02T22:06:43.189Z",
+    "hashtags": [
+      "Google",
+      "Privacy",
+      "AITraining",
+      "SearchHistory",
+      "DataControl"
+    ],
+    "igQuestion": "Would you use this setting?",
+    "isVideo": false
+  },
+  {
     "id": "anthropic-seemed-poised-to-end-privacy-20261202",
     "slug": "anthropic-seemed-poised-to-end-privacy",
     "headline": "Anthropic seemed poised to end privacy — then its research dropped",
