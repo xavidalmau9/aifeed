@@ -1,5 +1,26 @@
 [
   {
+    "id": "anthropic-seemed-poised-to-end-privacy-20261202",
+    "slug": "anthropic-seemed-poised-to-end-privacy",
+    "headline": "Anthropic seemed poised to end privacy — then its research dropped",
+    "summary": "Anthropic's cryptography papers address rumors of RSA breaks; company says findings show no practical threat today.",
+    "body": "<p>Anthropic's cryptography papers address RSA rumors; company says findings pose no practical threat today.</p>\n<p>Anthropic released four cryptography papers Monday, addressing rumors that its AI models had cracked 2048-bit RSA encryption. The company stated its findings have no practical consequences for today's security systems. The papers revealed theoretical vulnerabilities in structured lattices, a mathematical branch used in post-quantum cryptography.</p>\n<p>High-profile commentators and sources including Nature and Elon Musk had reported fears of a serious RSA vulnerability. Anthropic's announcement clarified that RSA remains secure for now.</p>\n<p>The research shows post-quantum cryptography may be less resilient to quantum attacks than previously expected. However, any viable attack would require a cryptographically relevant quantum computer operating at a scale vastly larger than current systems — with energy costs experts describe as 'galactic.' Christopher Peikert noted such a computer is 'difficult to conceive.'</p>\n<p>Nadim Kobeissi, an applied cryptographer, acknowledged Anthropic's results as 'remarkable from a theoretical perspective' while emphasizing minimal practical impact on RSA or cryptocurrency security today. He noted that while some cryptography attacks have been refined through research, he does not believe there is a high likelihood of that happening here.</p>\n<p>The cryptography field continues its preemptive shift toward post-quantum standards. NIST's international competition and President Trump's executive order on post-quantum cryptography remain relevant, though experts disagree on when a powerful-enough quantum computer will be built.</p>\n<p>Anthropic's research addresses theoretical post-quantum concerns; company says RSA encryption remains secure today.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_anthropic-seemed-poised-to-end-privacy_20261202_am.png",
+    "image": "images/aifeed_anthropic-seemed-poised-to-end-privacy_20261202_am.png",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "publishedAt": "2026-12-02T13:07:23.945Z",
+    "hashtags": [
+      "Anthropic",
+      "Cryptography",
+      "RSA",
+      "PostQuantum",
+      "AI"
+    ],
+    "igQuestion": "Does this change how you think about AI safety?",
+    "isVideo": false
+  },
+  {
     "id": "china-restricts-exports-of-humanoid-robots-20261201",
     "slug": "china-restricts-exports-of-humanoid-robots",
     "headline": "China restricts exports of humanoid robots — and underlying tech",

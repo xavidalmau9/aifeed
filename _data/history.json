@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-02T13:07:23.945Z",
+      "date": "2026-12-02",
+      "slot": 1,
+      "headline": "Anthropic seemed poised to end privacy — then its research dropped",
+      "canonUrl": "theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "slug": "anthropic-seemed-poised-to-end-privacy",
+      "image": "aifeed_anthropic-seemed-poised-to-end-privacy_20261202_am.png",
+      "photo": {
+        "dhash": "b178f29051c1434c",
+        "phash": "d6a69d39c306fe01",
+        "hist": [
+          23,
+          522,
+          0,
+          0,
+          0,
+          158,
+          71,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          137,
+          0,
+          0,
+          0,
+          38,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          34,
+          10,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "url": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1080&h=1350&fit=crop&q=85&fm=jpg",
+        "via": "branded fallback"
+      }
+    },
+    {
       "postedAt": "2026-12-01T22:07:18.805Z",
       "date": "2026-12-01",
       "slot": 2,
@@ -8354,53 +8436,6 @@
     }
   ],
   "rankings": {
-    "2026-11-15": [
-      {
-        "rank": 1,
-        "title": "I checked Gemini’s new Memory summary to see what it knew about me – how to see and edit yours",
-        "canonUrl": "zdnet.com/innovation/google-gemini-memory-summary-user-control"
-      },
-      {
-        "rank": 2,
-        "title": "No Pilots. Few Air Traffic Controllers. What Could Go Wrong?",
-        "canonUrl": "wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong"
-      },
-      {
-        "rank": 3,
-        "title": "Microsoft apologizes for massive outage that took down Outlook and other 365 services",
-        "canonUrl": "cnbc.com/2026/11/12/microsoft-outage-outlook-aws-google.html"
-      },
-      {
-        "rank": 4,
-        "title": "Eric Trump-backed robot soldier startup can't pay staff after founder borrowed $4.6 million from company to buy home",
-        "canonUrl": "cnbc.com/2026/11/14/foundation-payroll-ceo-loan.html"
-      },
-      {
-        "rank": 5,
-        "title": "‘We need more reviewers’: Finding Linux bugs is easy now – fixing them is another story",
-        "canonUrl": "zdnet.com/innovation/ai-bug-reports-linux-windows"
-      },
-      {
-        "rank": 6,
-        "title": "Megaspeed says Alice Huang left in 2025 as it launches internal probe into reports about its business",
-        "canonUrl": "cnbc.com/2026/11/15/megaspeed-alice-huang-probe-nvidia-scandal.html"
-      },
-      {
-        "rank": 7,
-        "title": "How Nvidia turmoil and a Democratic Congress could reshape the AI trade, according to ETF experts",
-        "canonUrl": "cnbc.com/2026/11/14/nvidia-ai-trade-data-centers-congress.html"
-      },
-      {
-        "rank": 8,
-        "title": "Nationwide ground stop followed contractor upgrade to L3Harris telecommunication system: DOT’s Duffy",
-        "canonUrl": "cnbc.com/2026/11/14/faa-ground-stop-flights-resume-delays.html"
-      },
-      {
-        "rank": 9,
-        "title": "Anthropic’s IPO lands as the embattled AI trade looks for a much-needed bright spot",
-        "canonUrl": "cnbc.com/2026/11/15/anthropic-ipo-is-make-or-break-for-the-technology-industry.html"
-      }
-    ],
     "2026-11-16": [
       {
         "rank": 1,
@@ -9075,6 +9110,68 @@
         "rank": 12,
         "title": "Valve cancels indie game showcase amid a deluge of AI slop",
         "canonUrl": "theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
+      }
+    ],
+    "2026-12-02": [
+      {
+        "rank": 1,
+        "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+        "canonUrl": "cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+      },
+      {
+        "rank": 2,
+        "title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+      },
+      {
+        "rank": 3,
+        "title": "Google will allow you to opt out of AI training without losing your search history",
+        "canonUrl": "theverge.com/tech/1048416/google-ai-training-settings-search-history"
+      },
+      {
+        "rank": 4,
+        "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+        "canonUrl": "cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
+      },
+      {
+        "rank": 5,
+        "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+        "canonUrl": "spectrum.ieee.org/aws-greenlight-formal-logic-agents"
+      },
+      {
+        "rank": 6,
+        "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+        "canonUrl": "cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html"
+      },
+      {
+        "rank": 7,
+        "title": "Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits",
+        "canonUrl": "9to5google.com/2026/12/01/google-family-link-chatbot"
+      },
+      {
+        "rank": 8,
+        "title": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
+        "canonUrl": "zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit"
+      },
+      {
+        "rank": 9,
+        "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+        "canonUrl": "theverge.com/tech/1048395/google-ai-search-roadmap-report"
+      },
+      {
+        "rank": 10,
+        "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+        "canonUrl": "wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all"
+      },
+      {
+        "rank": 11,
+        "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+        "canonUrl": "wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai"
+      },
+      {
+        "rank": 12,
+        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "canonUrl": "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
       }
     ]
   }
