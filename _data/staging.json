@@ -1,72 +1,142 @@
 [
   {
     "rank": 1,
-    "headline": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-    "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-    "score": 95,
-    "reason": "Nvidia CEO congressional testimony on major controversy"
+    "headline": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+    "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+    "score": 94,
+    "reason": "Major controversy with big numbers/stakes: Congressional hearing on illegal China chip exports, national security breach"
   },
   {
     "rank": 2,
-    "headline": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-    "score": 92,
-    "reason": "Major product pivot for world's largest search engine"
+    "headline": "Google will allow you to opt out of AI training without losing your search history",
+    "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "score": 88,
+    "reason": "Major privacy launch affecting millions of Google Search users, real policy change"
   },
   {
     "rank": 3,
-    "headline": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-    "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-    "score": 88,
-    "reason": "New hardware launch with specific deployment timeline"
+    "headline": "Anthropic says its AI hasn’t broken current encryption standards",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "score": 85,
+    "reason": "Major controversy: cryptography breakthrough claims with high-stakes implications for security"
   },
   {
     "rank": 4,
-    "headline": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-    "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-    "score": 85,
-    "reason": "Major model release from top cloud provider"
+    "headline": "Amazon’s Microsoft Office rival lets AI edit alongside you – with its own cursor",
+    "link": "https://www.zdnet.com/tech/aws-quick-agentic-ai-microsoft-office-rival/",
+    "score": 82,
+    "reason": "Major product launch: Amazon enters productivity software market with AI agent technology"
   },
   {
     "rank": 5,
-    "headline": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-    "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-    "score": 82,
-    "reason": "Competitive milestone in neurotechnology"
+    "headline": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
+    "link": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
+    "score": 80,
+    "reason": "Major partnership launch: AI integration into consumer vehicles across two major companies"
   },
   {
     "rank": 6,
-    "headline": "AI has helped crack the No. 1 problem in math. What now?",
-    "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "score": 80,
-    "reason": "Significant breakthrough in mathematical problem-solving"
+    "headline": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
+    "link": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
+    "score": 78,
+    "reason": "Medical AI breakthrough with concrete application to cancer research"
   },
   {
     "rank": 7,
-    "headline": "AWS Bets Formal Logic Can Keep AI Agents in Line",
-    "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
-    "score": 78,
-    "reason": "New safety approach from major cloud provider"
+    "headline": "Siri AI Gets Beefed Up as Apple Partners With Major News Sources",
+    "link": "https://www.cnet.com/tech/services-and-software/apple-intelligence-commercial-partnerships-publishers-siri-ai-news/",
+    "score": 76,
+    "reason": "Major Apple AI upgrade with significant media partnerships announced"
   },
   {
     "rank": 8,
-    "headline": "Google's push for AI in schools sparks class action suit from parents",
-    "link": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
-    "score": 76,
-    "reason": "Significant lawsuit controversy"
+    "headline": "Amazon releases open-weight AI model as potential China crackdown looms",
+    "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+    "score": 74,
+    "reason": "Major model release with geopolitical timing and competition implications"
   },
   {
     "rank": 9,
-    "headline": "‘Cyber is going to be a lot worse before it’s going to be a lot better’: This CEO built a $7 billion startup off a rewind button for AI agents",
-    "link": "https://fortune.com/2026/12/01/cyber-eon-7-billion-valuation-ofir-ehrlich/",
-    "score": 74,
-    "reason": "Major funding/valuation milestone with big number"
+    "headline": "Exclusive: New FBI program targets AI cyberattacks",
+    "link": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+    "score": 72,
+    "reason": "Major government initiative: FBI launches dedicated AI security program"
   },
   {
     "rank": 10,
-    "headline": "Google Search may become the world’s first mainstream AI agent in 2027",
-    "link": "https://www.zdnet.com/innovation/google-search-to-become-ai-agent/",
-    "score": 72,
-    "reason": "Major strategic shift for core product"
+    "headline": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
+    "link": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+    "score": 70,
+    "reason": "Major statement from leading AI labs about safety concerns and loss of control"
+  },
+  {
+    "rank": 11,
+    "headline": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+    "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+    "score": 68,
+    "reason": "Major feature launch affecting millions of YouTube users with AI personalization"
+  },
+  {
+    "rank": 12,
+    "headline": "Valve cancels indie game showcase amid a deluge of AI slop",
+    "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+    "score": 65,
+    "reason": "Major gaming platform action against AI-generated content, concrete marketplace impact"
+  },
+  {
+    "rank": 13,
+    "headline": "Microsoft AI chief reveals when AI development should stop",
+    "link": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+    "score": 63,
+    "reason": "Major statement from Microsoft leadership on AI safety boundaries and limits"
+  },
+  {
+    "rank": 14,
+    "headline": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+    "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+    "score": 61,
+    "reason": "High-profile controversy: major celebrities creating AI-generated content backlash"
+  },
+  {
+    "rank": 15,
+    "headline": "Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more",
+    "link": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/",
+    "score": 59,
+    "reason": "Major AI feature expansion: Gemini integrated into automotive interface"
+  },
+  {
+    "rank": 16,
+    "headline": "Google's Family Link is adding a chatbot to better explain your kids' screen time habits",
+    "link": "https://9to5google.com/2026/12/01/google-family-link-chatbot/",
+    "score": 57,
+    "reason": "Major AI feature launch for parental controls affecting millions of families"
+  },
+  {
+    "rank": 17,
+    "headline": "Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday.",
+    "link": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
+    "score": 55,
+    "reason": "Major legislative action: Senate floor declaration of AI as national emergency"
+  },
+  {
+    "rank": 18,
+    "headline": "China’s new export rules may block US access to robotics hardware",
+    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "score": 53,
+    "reason": "Major geopolitical development: Chinese trade restrictions on AI/robotics technology"
+  },
+  {
+    "rank": 19,
+    "headline": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+    "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+    "score": 51,
+    "reason": "Major financing trend: billions in AI infrastructure deals signal market consolidation"
+  },
+  {
+    "rank": 20,
+    "headline": "Google introduces ‘Favorites’ to follow websites across Search, AI Mode, and Discover",
+    "link": "https://9to5google.com/2026/12/01/google-search-ai-favorites/",
+    "score": 49,
+    "reason": "Major feature launch: Google Search enhancement across multiple AI products"
   }
 ]
