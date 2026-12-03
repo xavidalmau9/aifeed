@@ -1008,8 +1008,12 @@
     "2026-12-03:1": {
       "slug": "nvidias-chips-helped-train-chinese-satellites",
       "image": "aifeed_nvidias-chips-helped-train-chinese-satellites_20261203_am.png",
+      "reelTemplate": "v2",
+      "hookStyle": "A",
+      "igReelId": "17922987921532427",
+      "igPermalink": "https://www.instagram.com/reel/DgfOewkRja0/",
       "status": "posted",
-      "at": "2026-12-03T13:17:55.010Z",
+      "at": "2026-12-03T13:22:49.605Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
