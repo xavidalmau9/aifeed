@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-03T13:12:34.510Z",
+      "date": "2026-12-03",
+      "slot": 1,
+      "headline": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "canonUrl": "cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "slug": "nvidias-chips-helped-train-chinese-satellites",
+      "image": "aifeed_nvidias-chips-helped-train-chinese-satellites_20261203_am.png",
+      "photo": {
+        "dhash": "4fce5a4b4b4d5c98",
+        "phash": "52973fd0e0c10f2f",
+        "hist": [
+          34,
+          110,
+          90,
+          19,
+          0,
+          87,
+          43,
+          208,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          5,
+          3,
+          0,
+          0,
+          10,
+          169,
+          78,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          22,
+          6,
+          0,
+          0,
+          1,
+          6,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          4,
+          0,
+          0,
+          4,
+          19,
+          2,
+          0,
+          0,
+          0,
+          8,
+          4,
+          0,
+          0,
+          0,
+          30
+        ],
+        "url": "https://image.cnbcfm.com/api/v1/image/108563274-17962978641796297860-50011280245-1080pnbcnews.jpg?v=1796297863&w=750&h=422&vtcrop=y",
+        "via": "in-article image"
+      }
+    },
+    {
       "postedAt": "2026-12-02T22:06:43.189Z",
       "date": "2026-12-02",
       "slot": 2,
@@ -8518,38 +8600,6 @@
     }
   ],
   "rankings": {
-    "2026-11-16": [
-      {
-        "rank": 1,
-        "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
-        "canonUrl": "spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security"
-      },
-      {
-        "rank": 2,
-        "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china"
-      },
-      {
-        "rank": 3,
-        "title": "The Nvidia scandal isn’t slowing down",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down"
-      },
-      {
-        "rank": 4,
-        "title": "AI is reshaping banking jobs – but its ability to drive profits remains unclear",
-        "canonUrl": "cnbc.com/2026/11/16/how-ai-is-changing-banking-jobs-hiring-and-revenue.html"
-      },
-      {
-        "rank": 5,
-        "title": "‘Standing on one leg’: IMF chief warns about global economy as AI circular financing hits $1 trillion",
-        "canonUrl": "cnbc.com/2026/11/16/imf-georgieva-warning-ai-circular-financing.html"
-      },
-      {
-        "rank": 6,
-        "title": "Anthropic’s IPO lands as the embattled AI trade looks for a much-needed bright spot",
-        "canonUrl": "cnbc.com/2026/11/15/anthropic-ipo-is-make-or-break-for-the-technology-industry.html"
-      }
-    ],
     "2026-11-17": [
       {
         "rank": 1,
@@ -9254,6 +9304,68 @@
         "rank": 12,
         "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
         "canonUrl": "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
+      }
+    ],
+    "2026-12-03": [
+      {
+        "rank": 1,
+        "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+        "canonUrl": "cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+      },
+      {
+        "rank": 2,
+        "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+        "canonUrl": "engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony"
+      },
+      {
+        "rank": 3,
+        "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+        "canonUrl": "cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+      },
+      {
+        "rank": 4,
+        "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+        "canonUrl": "wired.com/story/deepfake-nude-ban-in-europe-not-working"
+      },
+      {
+        "rank": 5,
+        "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+        "canonUrl": "cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+      },
+      {
+        "rank": 6,
+        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+      },
+      {
+        "rank": 7,
+        "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+        "canonUrl": "engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours"
+      },
+      {
+        "rank": 8,
+        "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+        "canonUrl": "wired.com/story/new-human-rights-complaint-targets-openais-emissions"
+      },
+      {
+        "rank": 9,
+        "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+        "canonUrl": "engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content"
+      },
+      {
+        "rank": 10,
+        "title": "AI isn’t killing entry-level jobs – it’s changing what employers want",
+        "canonUrl": "zdnet.com/innovation/ai-entry-level-jobs-impact-hiring"
+      },
+      {
+        "rank": 11,
+        "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+        "canonUrl": "cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
+      },
+      {
+        "rank": 12,
+        "title": "Bitcoin plunges 13% as quantum security worries grow",
+        "canonUrl": "cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
       }
     ]
   }
