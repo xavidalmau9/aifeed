@@ -1,5 +1,14 @@
 [
   {
+    "filename": "do-not-ignore-this-tech-giants.mp4",
+    "url": "https://aifeed.run/videos/reels/do-not-ignore-this-tech-giants.mp4",
+    "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+    "caption": "Eight tech giants back NSA guidance for rapid adoption of post-quantum cryptography standards.",
+    "source": "",
+    "sourceUrl": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+    "date": "2026-12-03T22:07:25.661Z"
+  },
+  {
     "filename": "nvidias-chips-helped-train-chinese-satellites.mp4",
     "url": "https://aifeed.run/videos/reels/nvidias-chips-helped-train-chinese-satellites.mp4",
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
@@ -43,14 +52,5 @@
     "source": "",
     "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
     "date": "2026-12-01T13:07:14.299Z"
-  },
-  {
-    "filename": "amazon-unveils-aipowered-word-processor-spreadsheet.mp4",
-    "url": "https://aifeed.run/videos/reels/amazon-unveils-aipowered-word-processor-spreadsheet.mp4",
-    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-    "caption": "Amazon announces Quick Docs, Sheets, and Slides alternatives to Microsoft Office with previews beginning December and January 2027.",
-    "source": "",
-    "sourceUrl": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-    "date": "2026-11-30T22:06:35.096Z"
   }
 ]
