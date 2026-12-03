@@ -1,142 +1,142 @@
 [
   {
     "rank": 1,
-    "headline": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
-    "link": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
-    "score": 94,
-    "reason": "Major government agency action on AI threat; concrete policy impact; urgency signal from security establishment"
+    "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+    "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+    "score": 98,
+    "reason": "Major controversy with concrete admission; impacts geopolitics and sanctions enforcement"
   },
   {
     "rank": 2,
-    "headline": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-    "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-    "score": 92,
-    "reason": "Massive geopolitical controversy; real-world AI weapons consequence; directly contradicts CEO testimony"
+    "headline": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
+    "link": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+    "score": 96,
+    "reason": "High-stakes congressional hearing on chip smuggling and corporate misconduct"
   },
   {
     "rank": 3,
-    "headline": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
-    "link": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
-    "score": 90,
-    "reason": "Major perjury allegation against CEO; ongoing scandal escalation; legal/political consequences"
+    "headline": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing",
+    "link": "https://fortune.com/2026/12/03/bitcoin-tumbles-anthropic-tech-giants-nsa-call-quantum-computing/",
+    "score": 94,
+    "reason": "Big numbers ($51k drop); major industry coordination on encryption threat"
   },
   {
     "rank": 4,
-    "headline": "New Human Rights Complaint Targets OpenAI’s Emissions",
-    "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-    "score": 88,
-    "reason": "Major AI company under formal legal complaint; environmental impact quantified; regulatory pressure"
+    "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "score": 91,
+    "reason": "Major product launch with significant capability advancement (predictive speech)"
   },
   {
     "rank": 5,
-    "headline": "OpenAI just dropped the cost of Dots by $80 a month",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-    "score": 85,
-    "reason": "Major pricing shift; product launch; significant cost reduction signals market competition"
+    "headline": "Amazon Enters the Race for Open-Weight AI Models With Ergo",
+    "link": "https://www.cnet.com/tech/services-and-software/amazon-ai-open-weight-ergo/",
+    "score": 89,
+    "reason": "Major company product launch; shifts competitive landscape in open-weight models"
   },
   {
     "rank": 6,
-    "headline": "Character.AI reaches a deal to sell what's left of its brand and business",
-    "link": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
-    "score": 84,
-    "reason": "Major AI startup liquidation/acquisition; market consolidation; concrete business outcome"
+    "headline": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+    "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+    "score": 88,
+    "reason": "Coordinated warning from multiple giants on critical security threat"
   },
   {
     "rank": 7,
-    "headline": "After Anthropic, AI’s low-calorie growth is over",
-    "link": "https://fortune.com/2026/12/03/anthropic-ipo-ai-startups-low-calorie-growth-frontier-labs-kalepa/",
-    "score": 82,
-    "reason": "Major industry trend shift; end of efficiency era; significant business model change"
+    "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "score": 86,
+    "reason": "Formal legal controversy; raises major sustainability questions about AI infrastructure"
   },
   {
     "rank": 8,
-    "headline": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
-    "link": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
-    "score": 79,
-    "reason": "Major scientific application launch; concrete healthcare impact; regulatory reputation management"
+    "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "score": 84,
+    "reason": "Concrete enforcement action; significant AI safety/content moderation issue"
   },
   {
     "rank": 9,
-    "headline": "Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday",
-    "link": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
-    "score": 77,
-    "reason": "Major political escalation; Senate floor action; national emergency declaration signals urgency"
+    "headline": "SAP’s own research said companies have misjudged the future of work. Now, the $250 billion tech giant is reportedly weighing 10,000 job cuts",
+    "link": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/",
+    "score": 83,
+    "reason": "Major numbers (10,000 jobs); contradicts corporate AI productivity narratives"
   },
   {
     "rank": 10,
-    "headline": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-    "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-    "score": 76,
-    "reason": "Major celebrity backlash; cultural controversy; significant public figures rejecting AI use"
+    "headline": "Mistral’s Latest AI Model Is Built to Simulate Car Crashes",
+    "link": "https://www.cnet.com/tech/services-and-software/mistral-ai-car-crash-simulation-model/",
+    "score": 81,
+    "reason": "Significant real-world AI application launch with safety implications"
   },
   {
     "rank": 11,
-    "headline": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-    "score": 74,
-    "reason": "Major product overhaul; core business transformation; massive scale impact"
+    "headline": "Anthropic rises 8%, closing above $111.50 debut price",
+    "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+    "score": 79,
+    "reason": "IPO milestone; valuation signal for AI startup sector"
   },
   {
     "rank": 12,
-    "headline": "Exclusive: Top Republican alleges larger Nvidia China scandal",
-    "link": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
-    "score": 73,
-    "reason": "Escalating corruption allegations; political controversy; exclusive reporting"
+    "headline": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+    "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "score": 77,
+    "reason": "Controversy showing enforcement gap; regulatory failure on harmful AI"
   },
   {
     "rank": 13,
-    "headline": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
-    "link": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
-    "score": 71,
-    "reason": "Major industry admission of safety concerns; existential risk acknowledgment; multiple company positions"
+    "headline": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+    "link": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+    "score": 76,
+    "reason": "Major platform policy enforcement on AI-generated content"
   },
   {
     "rank": 14,
-    "headline": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-    "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-    "score": 69,
-    "reason": "Major feature launch at scale; billions of users affected; personalization technology deployment"
+    "headline": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "score": 74,
+    "reason": "Content moderation enforcement at scale; affects millions of users"
   },
   {
     "rank": 15,
-    "headline": "Rangeview’s Cameron Schiller thinks America's manufacturing is broken. His startup just raised $43 million to try to fix it.",
-    "link": "https://fortune.com/2026/12/02/rangeview-cameron-schiller-thinks-america-manufacturing-broken-startup-raised-43-million/",
-    "score": 68,
-    "reason": "Major funding event; AI for manufacturing; significant capital deployment"
+    "headline": "Tech giants advise shift to new encryption methods over impending AI threat",
+    "link": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+    "score": 72,
+    "reason": "Industry-wide security guidance; coordinated response to quantum computing risk"
   },
   {
     "rank": 16,
-    "headline": "The AI data center boom is in your 401(k). Wall Street’s 2008 safeguards no longer apply",
-    "link": "https://fortune.com/2026/12/03/ai-data-center-401k-sec-guardrails-optional/",
-    "score": 67,
-    "reason": "Major financial risk exposure; market bubble warning; systemic risk analysis"
+    "headline": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "score": 70,
+    "reason": "Internal corporate controversy; physical AI company conflict"
   },
   {
     "rank": 17,
-    "headline": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
-    "link": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
-    "score": 65,
-    "reason": "Major legislative hearing fallout; executive accountability; bipartisan criticism"
+    "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+    "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+    "score": 68,
+    "reason": "Major acquisition rumor; Musk consolidation play"
   },
   {
     "rank": 18,
-    "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-    "score": 63,
-    "reason": "Major industry coalition action; cryptography threat; multiple company coordination"
+    "headline": "‘You get 6 engineers’: Lyft's CEO sent back a plan with up to 40 people, told his team to use AI—and promised nobody would be fired",
+    "link": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+    "score": 66,
+    "reason": "Concrete AI-driven workforce restructuring with specific numbers"
   },
   {
     "rank": 19,
-    "headline": "Huang told lawmakers Vance urged Nvidia board to reinstate him: Khanna",
-    "link": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
-    "score": 61,
-    "reason": "Major political influence allegation; VP involvement in corporate governance; testimony revelation"
+    "headline": "AI isn’t killing entry-level jobs – it’s changing what employers want",
+    "link": "https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/",
+    "score": 64,
+    "reason": "Counter-narrative on job displacement with data-driven analysis"
   },
   {
     "rank": 20,
-    "headline": "Taylor Swift on AI: ‘The Human Experience Will Always Prevail’",
-    "link": "https://www.cnet.com/tech/services-and-software/taylor-swift-on-ai-the-human-experience-will-always-prevail/",
-    "score": 59,
-    "reason": "Major cultural figure stance; mass audience reach; industry pushback from influential voice"
+    "headline": "My AI shopping agent failed me on Black Friday",
+    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "score": 62,
+    "reason": "Real-world AI failure during major commercial event; practical limitation evidence"
   }
 ]
