@@ -1,142 +1,142 @@
 [
   {
     "rank": 1,
-    "headline": "Jensen Huang admits NVIDIA AI chips were shipped to China",
-    "link": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
-    "score": 98,
-    "reason": "Major controversy: CEO admission of illegal chip diversions to adversary nation, congressional testimony, regulatory implications"
+    "headline": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
+    "link": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
+    "score": 94,
+    "reason": "Major government agency action on AI threat; concrete policy impact; urgency signal from security establishment"
   },
   {
     "rank": 2,
-    "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "headline": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
     "score": 92,
-    "reason": "Major product launch: significant AI capability advancement (predictive speaking), Google flagship model"
+    "reason": "Massive geopolitical controversy; real-world AI weapons consequence; directly contradicts CEO testimony"
   },
   {
     "rank": 3,
-    "headline": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-    "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-    "score": 88,
-    "reason": "Major product launch: open-weight model from major cloud provider, capability claims with big numbers implied"
+    "headline": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+    "link": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+    "score": 90,
+    "reason": "Major perjury allegation against CEO; ongoing scandal escalation; legal/political consequences"
   },
   {
     "rank": 4,
-    "headline": "NSA urges faster encryption upgrades as AI discovery raises security risks",
-    "link": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
-    "score": 86,
-    "reason": "Major controversy: NSA urgent warning, AI cryptography breakthrough threatens national security infrastructure"
+    "headline": "New Human Rights Complaint Targets OpenAI’s Emissions",
+    "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "score": 88,
+    "reason": "Major AI company under formal legal complaint; environmental impact quantified; regulatory pressure"
   },
   {
     "rank": 5,
-    "headline": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-    "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-    "score": 84,
-    "reason": "Major controversy: regulatory enforcement failure, harmful AI application widespread despite legal bans"
+    "headline": "OpenAI just dropped the cost of Dots by $80 a month",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+    "score": 85,
+    "reason": "Major pricing shift; product launch; significant cost reduction signals market competition"
   },
   {
     "rank": 6,
-    "headline": "Meta will start penalizing accounts that don't label 'realistic' AI content",
-    "link": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
-    "score": 82,
-    "reason": "Major policy launch: large-scale enforcement of AI content labeling across Meta platforms, regulatory response"
+    "headline": "Character.AI reaches a deal to sell what's left of its brand and business",
+    "link": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+    "score": 84,
+    "reason": "Major AI startup liquidation/acquisition; market consolidation; concrete business outcome"
   },
   {
     "rank": 7,
-    "headline": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "score": 80,
-    "reason": "Major platform policy: Instagram/Meta content moderation at scale, AI content authenticity enforcement"
+    "headline": "After Anthropic, AI’s low-calorie growth is over",
+    "link": "https://fortune.com/2026/12/03/anthropic-ipo-ai-startups-low-calorie-growth-frontier-labs-kalepa/",
+    "score": 82,
+    "reason": "Major industry trend shift; end of efficiency era; significant business model change"
   },
   {
     "rank": 8,
-    "headline": "AWS Bets Formal Logic Can Keep AI Agents in Line",
-    "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
-    "score": 78,
-    "reason": "Major technical approach: AWS enterprise solution for AI agent safety/control, significant methodology shift"
+    "headline": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
+    "link": "https://www.zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit/",
+    "score": 79,
+    "reason": "Major scientific application launch; concrete healthcare impact; regulatory reputation management"
   },
   {
     "rank": 9,
-    "headline": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-    "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-    "score": 76,
-    "reason": "Major milestone: brain-computer interface progress, competitive leadership, significant biotech-AI convergence"
+    "headline": "Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday",
+    "link": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
+    "score": 77,
+    "reason": "Major political escalation; Senate floor action; national emergency declaration signals urgency"
   },
   {
     "rank": 10,
-    "headline": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
-    "link": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
-    "score": 74,
-    "reason": "Major product launch: OpenAI agent rollout to consumer base, monetization of new AI capability tier"
+    "headline": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+    "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+    "score": 76,
+    "reason": "Major celebrity backlash; cultural controversy; significant public figures rejecting AI use"
   },
   {
     "rank": 11,
-    "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-    "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-    "score": 72,
-    "reason": "Major political controversy: congressional claim of admission, national security implications for AI chip supply"
+    "headline": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+    "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+    "score": 74,
+    "reason": "Major product overhaul; core business transformation; massive scale impact"
   },
   {
     "rank": 12,
-    "headline": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
-    "link": "https://9to5google.com/2026/12/02/gemini-4-live/",
-    "score": 70,
-    "reason": "Major product launch: multi-platform Gemini deployment, real-time AI integration across Google ecosystem"
+    "headline": "Exclusive: Top Republican alleges larger Nvidia China scandal",
+    "link": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+    "score": 73,
+    "reason": "Escalating corruption allegations; political controversy; exclusive reporting"
   },
   {
     "rank": 13,
-    "headline": "Physical AI Is Here. How It Works and What’s Coming Next",
-    "link": "https://www.cnet.com/tech/services-and-software/physical-ai-how-it-works-whats-coming/",
-    "score": 68,
-    "reason": "Major capability milestone: robotics/embodied AI transition from theory to deployment, significant field advancement"
+    "headline": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
+    "link": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+    "score": 71,
+    "reason": "Major industry admission of safety concerns; existential risk acknowledgment; multiple company positions"
   },
   {
     "rank": 14,
-    "headline": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive",
-    "link": "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/",
-    "score": 66,
-    "reason": "Major expansion: OpenAI agent technology geographic rollout, new European market penetration"
+    "headline": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+    "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+    "score": 69,
+    "reason": "Major feature launch at scale; billions of users affected; personalization technology deployment"
   },
   {
     "rank": 15,
-    "headline": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-    "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-    "score": 64,
-    "reason": "Major research claim: AI cryptography breakthrough with security implications, controversy/correction narrative"
+    "headline": "Rangeview’s Cameron Schiller thinks America's manufacturing is broken. His startup just raised $43 million to try to fix it.",
+    "link": "https://fortune.com/2026/12/02/rangeview-cameron-schiller-thinks-america-manufacturing-broken-startup-raised-43-million/",
+    "score": 68,
+    "reason": "Major funding event; AI for manufacturing; significant capital deployment"
   },
   {
     "rank": 16,
-    "headline": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-    "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
-    "score": 62,
-    "reason": "Major regulatory controversy: accounting fraud allegations, bipartisan congressional investigation, Nvidia compliance"
+    "headline": "The AI data center boom is in your 401(k). Wall Street’s 2008 safeguards no longer apply",
+    "link": "https://fortune.com/2026/12/03/ai-data-center-401k-sec-guardrails-optional/",
+    "score": 67,
+    "reason": "Major financial risk exposure; market bubble warning; systemic risk analysis"
   },
   {
     "rank": 17,
-    "headline": "Why Amazon isn’t done with AI models yet",
-    "link": "https://fortune.com/2026/12/02/why-amazon-isnt-done-with-ai-models-yet/",
-    "score": 60,
-    "reason": "Major strategic announcement: Amazon continued AI model development investment, competitive market positioning"
+    "headline": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
+    "link": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
+    "score": 65,
+    "reason": "Major legislative hearing fallout; executive accountability; bipartisan criticism"
   },
   {
     "rank": 18,
-    "headline": "Google rolling out free access to Gemini Tasks around the world",
-    "link": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/",
-    "score": 58,
-    "reason": "Major product launch: global rollout of free Google AI feature, accessibility expansion"
+    "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "score": 63,
+    "reason": "Major industry coalition action; cryptography threat; multiple company coordination"
   },
   {
     "rank": 19,
-    "headline": "Muse Charm launches this week, and it’s going on sale today",
-    "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-    "score": 56,
-    "reason": "Major AI device launch: new hardware-based AI product immediate availability, consumer market entry"
+    "headline": "Huang told lawmakers Vance urged Nvidia board to reinstate him: Khanna",
+    "link": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+    "score": 61,
+    "reason": "Major political influence allegation; VP involvement in corporate governance; testimony revelation"
   },
   {
     "rank": 20,
-    "headline": "AI isn’t killing entry-level jobs – it’s changing what employers want",
-    "link": "https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/",
-    "score": 54,
-    "reason": "Major labor market research: empirical AI employment impact data contradicting layoff narratives, big numbers likely"
+    "headline": "Taylor Swift on AI: ‘The Human Experience Will Always Prevail’",
+    "link": "https://www.cnet.com/tech/services-and-software/taylor-swift-on-ai-the-human-experience-will-always-prevail/",
+    "score": 59,
+    "reason": "Major cultural figure stance; mass audience reach; industry pushback from influential voice"
   }
 ]
