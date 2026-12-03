@@ -1006,8 +1006,10 @@
       "tried": []
     },
     "2026-12-03:1": {
-      "status": "claimed",
-      "at": "2026-12-03T13:10:30.848Z",
+      "slug": "nvidias-chips-helped-train-chinese-satellites",
+      "image": "aifeed_nvidias-chips-helped-train-chinese-satellites_20261203_am.png",
+      "status": "posted",
+      "at": "2026-12-03T13:17:55.010Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
