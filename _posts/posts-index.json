@@ -1,5 +1,26 @@
 [
   {
+    "id": "do-not-ignore-this-tech-giants-20261203",
+    "slug": "do-not-ignore-this-tech-giants",
+    "headline": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+    "summary": "Eight tech giants back NSA guidance for rapid adoption of post-quantum cryptography standards.",
+    "body": "<p>Eight major tech giants unite behind NSA's post-quantum encryption standards.</p>\n<p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement on Thursday supporting the NSA's guidance to adopt post-quantum cryptography standards. The statement follows an NSA warning that recent cryptographic discoveries pose a significant threat to systems protecting sensitive data and infrastructure.</p>\n<p>While Anthropic reported no immediate threat to current systems, the NSA is urging organizations to accelerate migration to NIST Post-Quantum Cryptography standards as soon as possible.</p>\n<p>The joint response reflects growing concern about how advanced AI capabilities could affect digital security. Cloudflare CEO Matthew Prince emphasized urgency on X, stating 'this is no longer a drill' and calling for expedited transition to post-quantum encryption standards.</p>\n<p>Cybersecurity and quantum computing stocks climbed 6 — 10% in premarket trading following the joint statements, reflecting market recognition of the security upgrade imperative. The coordinated response from major tech companies signals industry-wide commitment to protecting infrastructure.</p>\n<p>The coalition pledges to support organizations and governments in implementing cryptographic changes across the internet. Though no immediate widespread threat exists, the unprecedented alignment of tech giants underscores the seriousness of preparing security systems for a quantum and AI-driven future.</p>\n<p>Eight tech giants unite behind urgent push to upgrade encryption standards against quantum and AI threats.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_do-not-ignore-this-tech-giants_20261203_pm.png",
+    "image": "images/aifeed_do-not-ignore-this-tech-giants_20261203_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+    "publishedAt": "2026-12-03T22:07:25.661Z",
+    "hashtags": [
+      "encryption",
+      "cybersecurity",
+      "quantumcomputing",
+      "NSA",
+      "postquantum"
+    ],
+    "igQuestion": "Would you upgrade your encryption now?",
+    "isVideo": false
+  },
+  {
     "id": "nvidias-chips-helped-train-chinese-satellites-20261203",
     "slug": "nvidias-chips-helped-train-chinese-satellites",
     "headline": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
