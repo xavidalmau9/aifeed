@@ -1047,8 +1047,12 @@
     "2026-12-04:2": {
       "slug": "amazon-bans-ai-toys-that-taught",
       "image": "aifeed_amazon-bans-ai-toys-that-taught_20261204_pm.png",
+      "reelTemplate": "v3",
+      "hookStyle": "A",
+      "igReelId": "18356246425264377",
+      "igPermalink": "https://www.instagram.com/reel/DgiwAiAIF5o/",
       "status": "posted",
-      "at": "2026-12-04T22:10:50.826Z",
+      "at": "2026-12-04T22:13:33.376Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
