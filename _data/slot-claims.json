@@ -1045,8 +1045,10 @@
       "tried": []
     },
     "2026-12-04:2": {
-      "status": "claimed",
-      "at": "2026-12-04T22:04:25.487Z",
+      "slug": "amazon-bans-ai-toys-that-taught",
+      "image": "aifeed_amazon-bans-ai-toys-that-taught_20261204_pm.png",
+      "status": "posted",
+      "at": "2026-12-04T22:10:50.826Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
