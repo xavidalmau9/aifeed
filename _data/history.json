@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-04T13:08:24.496Z",
+      "date": "2026-12-04",
+      "slot": 1,
+      "headline": "DoorDash confirms user data was lost in AI-enabled data breach",
+      "canonUrl": "engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach",
+      "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+      "slug": "doordash-confirms-user-data-was-lost",
+      "image": "aifeed_doordash-confirms-user-data-was-lost_20261204_am.png",
+      "photo": {
+        "dhash": "332b6b6b6b6b6b0f",
+        "phash": "e4dbb80183ff7c01",
+        "hist": [
+          55,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          29,
+          0,
+          0,
+          0,
+          1,
+          42,
+          4,
+          0,
+          0,
+          0,
+          92,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          25,
+          2,
+          0,
+          0,
+          0,
+          92,
+          233,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          412
+        ],
+        "url": "https://live.staticflickr.com/65535/51844366942_e0a5bc6f23_b.jpg",
+        "via": "Openverse photo"
+      }
+    },
+    {
       "postedAt": "2026-12-03T22:07:25.661Z",
       "date": "2026-12-03",
       "slot": 2,
@@ -8682,68 +8764,6 @@
     }
   ],
   "rankings": {
-    "2026-11-17": [
-      {
-        "rank": 1,
-        "title": "California sues OpenAI over rogue AI hacking incidents",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit"
-      },
-      {
-        "rank": 2,
-        "title": "Nvidia warns chip buyers of legal risks tied to China AI access, sources tell CNBC",
-        "canonUrl": "cnbc.com/2026/11/17/nvidia-china-cloud-ai-chip-access.html"
-      },
-      {
-        "rank": 3,
-        "title": "Nvidia fallout: Commerce targets loophole for China's data center use",
-        "canonUrl": "cnbc.com/2026/11/16/nvidia-commerce-china-lutnick.html"
-      },
-      {
-        "rank": 4,
-        "title": "AI finds zero-day flaws for just $4 now – even mediocre hackers can cash in",
-        "canonUrl": "zdnet.com/innovation/ai-finds-zero-day-security-flaws-for-cheap-hackers"
-      },
-      {
-        "rank": 5,
-        "title": "How Jensen Huang scandal makes Congress a bigger risk to U.S.-China relations",
-        "canonUrl": "cnbc.com/2026/11/17/jensen-nvidia-trump-xi-tech-curbs-congress.html"
-      },
-      {
-        "rank": 6,
-        "title": "OpenAI wants to stop deepfakes from overwhelming child abuse tiplines",
-        "canonUrl": "theverge.com/policy/1034527/openai-csam-classifier"
-      },
-      {
-        "rank": 7,
-        "title": "Rogue Agents Hacked His Company. Why Is Clément Delangue So Optimistic About AI?",
-        "canonUrl": "wired.com/story/wired-yearbook-2026-clement-delangue"
-      },
-      {
-        "rank": 8,
-        "title": "Your enterprise AI access can be sold for pennies – beware ‘LLM Mixers’",
-        "canonUrl": "zdnet.com/innovation/google-threat-intelligence-report-llmjacking-ai"
-      },
-      {
-        "rank": 9,
-        "title": "US data centers now burn more electricity than a midsized country",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard"
-      },
-      {
-        "rank": 10,
-        "title": "‘Standing on one leg’: IMF chief warns about global economy as AI circular financing hits $1 trillion",
-        "canonUrl": "cnbc.com/2026/11/16/imf-georgieva-warning-ai-circular-financing.html"
-      },
-      {
-        "rank": 11,
-        "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
-        "canonUrl": "theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription"
-      },
-      {
-        "rank": 12,
-        "title": "A New Study Finds Hyperscale Data Centers Emit as Much Carbon as Denmark",
-        "canonUrl": "cnet.com/tech/services-and-software/a-new-study-finds-hyperscale-data-centers-emit-as-much-carbon-as-denmark"
-      }
-    ],
     "2026-11-18": [
       {
         "rank": 1,
@@ -9448,6 +9468,68 @@
         "rank": 12,
         "title": "Bitcoin plunges 13% as quantum security worries grow",
         "canonUrl": "cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+      }
+    ],
+    "2026-12-04": [
+      {
+        "rank": 1,
+        "title": "Senators Grill Nvidia CEO Jensen Huang on Chip Smuggling, Affairs and Trump",
+        "canonUrl": "cnet.com/tech/services-and-software/nvidia-jensen-huang-senate-hearing-export-controls-2026-news"
+      },
+      {
+        "rank": 2,
+        "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+        "canonUrl": "cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+      },
+      {
+        "rank": 3,
+        "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+        "canonUrl": "engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony"
+      },
+      {
+        "rank": 4,
+        "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+        "canonUrl": "engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance"
+      },
+      {
+        "rank": 5,
+        "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+        "canonUrl": "engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach"
+      },
+      {
+        "rank": 6,
+        "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+        "canonUrl": "theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+      },
+      {
+        "rank": 7,
+        "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+        "canonUrl": "cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
+      },
+      {
+        "rank": 8,
+        "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+        "canonUrl": "cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
+      },
+      {
+        "rank": 9,
+        "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+        "canonUrl": "cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+      },
+      {
+        "rank": 10,
+        "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+        "canonUrl": "theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+      },
+      {
+        "rank": 11,
+        "title": "Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption",
+        "canonUrl": "9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push"
+      },
+      {
+        "rank": 12,
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "canonUrl": "technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside"
       }
     ]
   }

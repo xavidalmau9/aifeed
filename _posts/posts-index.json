@@ -1,5 +1,26 @@
 [
   {
+    "id": "doordash-confirms-user-data-was-lost-20261204",
+    "slug": "doordash-confirms-user-data-was-lost",
+    "headline": "DoorDash confirms user data was lost in AI-enabled data breach",
+    "summary": "DoorDash discovered unauthorized actors used AI tools to steal customer data between October and November.",
+    "body": "<p>DoorDash becomes latest major company hit by AI-assisted cybersecurity breach.</p>\n<p>DoorDash announced yesterday that unauthorized actors used AI tools to gain access to customer information between October 22 and November 25. The company shut down the unauthorized access, launched an investigation, and quickly patched the affected systems after discovering the breach in November.</p>\n<p>Phone numbers, emails, home addresses and other customer data were accessed in the breach. The company confirmed that no data related to government IDs, bank accounts, credit cards or passwords was stolen, and said it reached out to all affected users.</p>\n<p>DoorDash has no evidence the information has been used to cause harm, but recommends users stay alert for phishing and suspicious activity. The company is strengthening its defenses against AI-driven attacks and expanding work using AI to find and fix vulnerabilities.</p>\n<p>DoorDash joins a growing list of organizations affected by AI-assisted cyber attacks, including Hugging Face, Modal, John Deere, SharkNinja, Cummins, Railway and LiteLLM. CrowdStrike CEO George Kurtz told CNBC the threat environment is the worst he has seen in his career.</p>\n<p>DoorDash confirms AI tools were used in breach exposing customer contact and address data, joining multiple firms targeted by AI-assisted attacks.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_doordash-confirms-user-data-was-lost_20261204_am.png",
+    "image": "images/aifeed_doordash-confirms-user-data-was-lost_20261204_am.png",
+    "sourceUrl": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+    "publishedAt": "2026-12-04T13:08:24.496Z",
+    "hashtags": [
+      "DoorDash",
+      "DataBreach",
+      "AIAttack",
+      "Cybersecurity",
+      "AIThreats"
+    ],
+    "igQuestion": "Should companies do more to defend against AI attacks?",
+    "isVideo": false
+  },
+  {
     "id": "do-not-ignore-this-tech-giants-20261203",
     "slug": "do-not-ignore-this-tech-giants",
     "headline": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
