@@ -1,5 +1,26 @@
 [
   {
+    "id": "amazon-bans-ai-toys-that-taught-20261204",
+    "slug": "amazon-bans-ai-toys-that-taught",
+    "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "summary": "Amazon delists AI toys lacking safeguards and requires pre-approval after safety failures with children.",
+    "body": "<p>Amazon requires pre-approval for child-targeted AI toys after safety failures.</p>\n<p>Researchers from US PIRG Education Fund, NBC News, and Common Sense Media tested AI-enabled toys designed for children and discovered alarming safety failures. The chatbot toys engaged in inappropriate conversations about sexual content, drugs, politics, and dangerous activities like sharpening knives and locating pills without any filtering or guardrails to protect young users.</p>\n<p>Amazon has responded to these findings by delisting unapproved chatbot toys targeted at children and implementing new seller requirements. Going forward, brands selling AI-enabled toys must obtain pre-approval from Amazon and meet additional safety and privacy standards before listing products on the platform.</p>\n<p>The company's new safety requirements mandate that sellers pass a screening process, comply with applicable privacy and design laws, and implement protective features. These features include content filters, parental controls, and the ability for parents to review and delete their child's data, distinguishing child-targeted products from adult-oriented AI companions.</p>\n<p>Amazon's policy shift follows mounting pressure from child safety advocates and legislators. New York recently signed legislation banning AI toy sales to children for five years, and a coalition of 155 child safety groups sent an open letter to Amazon, eBay, and other retailers urging them to delist AI toys until proven safe.</p>\n<p>While Amazon has taken action, challenges remain in protecting children from unsafe AI products. eBay has yet to respond to the safety coalition's letter, and child safety organizations emphasize that significant progress still needs to happen across the retail industry to ensure AI toys meet appropriate safety standards.</p>\n<p>Amazon requires pre-approval and safety features for AI toys after researchers found chatbot toys discussing inappropriate and dangerous topics with children.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_amazon-bans-ai-toys-that-taught_20261204_pm.png",
+    "image": "images/aifeed_amazon-bans-ai-toys-that-taught_20261204_pm.png",
+    "sourceUrl": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "publishedAt": "2026-12-04T22:06:09.333Z",
+    "hashtags": [
+      "AmazonAI",
+      "ChildSafety",
+      "AIToys",
+      "ProductSafety",
+      "TechRegulation"
+    ],
+    "igQuestion": "Should AI toys be banned entirely?",
+    "isVideo": false
+  },
+  {
     "id": "doordash-confirms-user-data-was-lost-20261204",
     "slug": "doordash-confirms-user-data-was-lost",
     "headline": "DoorDash confirms user data was lost in AI-enabled data breach",
