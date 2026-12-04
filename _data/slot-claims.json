@@ -1034,8 +1034,12 @@
     "2026-12-04:1": {
       "slug": "doordash-confirms-user-data-was-lost",
       "image": "aifeed_doordash-confirms-user-data-was-lost_20261204_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "B",
+      "igReelId": "18353199013254101",
+      "igPermalink": "https://www.instagram.com/reel/Dghyuz3NU-3/",
       "status": "posted",
-      "at": "2026-12-04T13:13:15.142Z",
+      "at": "2026-12-04T13:18:08.560Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
