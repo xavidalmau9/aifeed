@@ -1,142 +1,142 @@
 [
   {
     "rank": 1,
-    "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-    "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+    "headline": "Senators Grill Nvidia CEO Jensen Huang on Chip Smuggling, Affairs and Trump",
+    "link": "https://www.cnet.com/tech/services-and-software/nvidia-jensen-huang-senate-hearing-export-controls-2026-news/",
     "score": 98,
-    "reason": "Major controversy with concrete admission; impacts geopolitics and sanctions enforcement"
+    "reason": "Major controversy with concrete hearing testimony, national security implications, and executive accountability"
   },
   {
     "rank": 2,
-    "headline": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
-    "link": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
-    "score": 96,
-    "reason": "High-stakes congressional hearing on chip smuggling and corporate misconduct"
+    "headline": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+    "link": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+    "score": 97,
+    "reason": "Follow-up contradiction with high stakes, legal/regulatory consequences"
   },
   {
     "rank": 3,
-    "headline": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing",
-    "link": "https://fortune.com/2026/12/03/bitcoin-tumbles-anthropic-tech-giants-nsa-call-quantum-computing/",
+    "headline": "DoorDash confirms user data was lost in AI-enabled data breach",
+    "link": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
     "score": 94,
-    "reason": "Big numbers ($51k drop); major industry coordination on encryption threat"
+    "reason": "Concrete breach with named company, millions affected, AI-enabled attack specificity"
   },
   {
     "rank": 4,
-    "headline": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "headline": "New Human Rights Complaint Targets OpenAI’s Emissions",
+    "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
     "score": 91,
-    "reason": "Major product launch with significant capability advancement (predictive speech)"
+    "reason": "Formal legal action against major AI company with measurable environmental impact"
   },
   {
     "rank": 5,
-    "headline": "Amazon Enters the Race for Open-Weight AI Models With Ergo",
-    "link": "https://www.cnet.com/tech/services-and-software/amazon-ai-open-weight-ergo/",
+    "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+    "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
     "score": 89,
-    "reason": "Major company product launch; shifts competitive landscape in open-weight models"
+    "reason": "Major market milestone for AI company, unprecedented fast-track IPO integration"
   },
   {
     "rank": 6,
-    "headline": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
-    "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+    "headline": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
+    "link": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
     "score": 88,
-    "reason": "Coordinated warning from multiple giants on critical security threat"
+    "reason": "National security directive backed by concrete AI company warnings"
   },
   {
     "rank": 7,
-    "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "headline": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+    "link": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
     "score": 86,
-    "reason": "Formal legal controversy; raises major sustainability questions about AI infrastructure"
+    "reason": "Major product launch with strategic market positioning from two tech giants"
   },
   {
     "rank": 8,
-    "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
-    "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-    "score": 84,
-    "reason": "Concrete enforcement action; significant AI safety/content moderation issue"
+    "headline": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+    "link": "https://9to5google.com/2026/12/02/gemini-4-live/",
+    "score": 85,
+    "reason": "Significant product launch expanding AI capabilities across multiple platforms"
   },
   {
     "rank": 9,
-    "headline": "SAP’s own research said companies have misjudged the future of work. Now, the $250 billion tech giant is reportedly weighing 10,000 job cuts",
-    "link": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/",
-    "score": 83,
-    "reason": "Major numbers (10,000 jobs); contradicts corporate AI productivity narratives"
+    "headline": "Here’s how AI is hijacking the drug industry from the inside",
+    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "score": 82,
+    "reason": "Concrete industry disruption with measurable business model changes"
   },
   {
     "rank": 10,
-    "headline": "Mistral’s Latest AI Model Is Built to Simulate Car Crashes",
-    "link": "https://www.cnet.com/tech/services-and-software/mistral-ai-car-crash-simulation-model/",
+    "headline": "Character.AI reaches a deal to sell what's left of its brand and business",
+    "link": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
     "score": 81,
-    "reason": "Significant real-world AI application launch with safety implications"
+    "reason": "Major acquisition/shutdown of funded AI startup, market consolidation signal"
   },
   {
     "rank": 11,
-    "headline": "Anthropic rises 8%, closing above $111.50 debut price",
-    "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-    "score": 79,
-    "reason": "IPO milestone; valuation signal for AI startup sector"
+    "headline": "Gemini 4 Neon now available for AI Mode in Google Search",
+    "link": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+    "score": 78,
+    "reason": "Specific timeline from industry executive on major technology milestone"
   },
   {
     "rank": 12,
-    "headline": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-    "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-    "score": 77,
-    "reason": "Controversy showing enforcement gap; regulatory failure on harmful AI"
+    "headline": "AI’s cyber security crisis: “We've been living in a house where there are extremely deadly monsters living under every bed,” Cloudflare CEO warns",
+    "link": "https://fortune.com/2026/12/04/ai-cyber-security-crisis-deadly-monsters-living-under-every-bed-cloudflare-ceo-warns/",
+    "score": 76,
+    "reason": "Concrete security warning from major infrastructure company with stark language"
   },
   {
     "rank": 13,
-    "headline": "Meta will start penalizing accounts that don't label 'realistic' AI content",
-    "link": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
-    "score": 76,
-    "reason": "Major platform policy enforcement on AI-generated content"
+    "headline": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+    "link": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+    "score": 74,
+    "reason": "Measurable geopolitical impact on major AI hardware company revenues"
   },
   {
     "rank": 14,
-    "headline": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "score": 74,
-    "reason": "Content moderation enforcement at scale; affects millions of users"
+    "headline": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+    "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+    "score": 72,
+    "reason": "Documented failure pattern with specific problem domain quantification"
   },
   {
     "rank": 15,
-    "headline": "Tech giants advise shift to new encryption methods over impending AI threat",
-    "link": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
-    "score": 72,
-    "reason": "Industry-wide security guidance; coordinated response to quantum computing risk"
+    "headline": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+    "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+    "score": 70,
+    "reason": "Concrete battlefield AI deployment with measurable outcome statistics"
   },
   {
     "rank": 16,
-    "headline": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-    "score": 70,
-    "reason": "Internal corporate controversy; physical AI company conflict"
+    "headline": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+    "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+    "score": 68,
+    "reason": "Specific percentage measurement of AI content proliferation on major platform"
   },
   {
     "rank": 17,
-    "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-    "score": 68,
-    "reason": "Major acquisition rumor; Musk consolidation play"
+    "headline": "AI Kids Toys Are Close to Extinction This Christmas",
+    "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+    "score": 65,
+    "reason": "Concrete market collapse of AI toy category with seasonal timing"
   },
   {
     "rank": 18,
-    "headline": "‘You get 6 engineers’: Lyft's CEO sent back a plan with up to 40 people, told his team to use AI—and promised nobody would be fired",
-    "link": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
-    "score": 66,
-    "reason": "Concrete AI-driven workforce restructuring with specific numbers"
+    "headline": "OpenAI Is Giving More ChatGPT Subscribers Access to Its Dots Agents",
+    "link": "https://www.cnet.com/tech/services-and-software/openai-dots-agents-expanded-access-news/",
+    "score": 63,
+    "reason": "Feature expansion to paying users, product capability rollout"
   },
   {
     "rank": 19,
-    "headline": "AI isn’t killing entry-level jobs – it’s changing what employers want",
-    "link": "https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/",
-    "score": 64,
-    "reason": "Counter-narrative on job displacement with data-driven analysis"
+    "headline": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive",
+    "link": "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/",
+    "score": 62,
+    "reason": "Geographic expansion with new feature launch"
   },
   {
     "rank": 20,
-    "headline": "My AI shopping agent failed me on Black Friday",
-    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-    "score": 62,
-    "reason": "Real-world AI failure during major commercial event; practical limitation evidence"
+    "headline": "Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption",
+    "link": "https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/",
+    "score": 61,
+    "reason": "Multi-company coordinated action on encryption standards"
   }
 ]
