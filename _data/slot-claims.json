@@ -1060,8 +1060,12 @@
     "2026-12-05:1": {
       "slug": "sen-kevin-cramer-says-nvidia-ceo",
       "image": "aifeed_sen-kevin-cramer-says-nvidia-ceo_20261205_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "C",
+      "igReelId": "18135754036689354",
+      "igPermalink": "https://www.instagram.com/reel/DgkXpCxupJx/",
       "status": "posted",
-      "at": "2026-12-05T13:15:31.654Z",
+      "at": "2026-12-05T13:19:17.061Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
