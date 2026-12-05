@@ -1073,8 +1073,12 @@
     "2026-12-05:2": {
       "slug": "why-you-shouldnt-trust-metas-muse",
       "image": "aifeed_why-you-shouldnt-trust-metas-muse_20261205_pm.png",
+      "reelTemplate": "v2",
+      "hookStyle": "B",
+      "igReelId": "18001707420046919",
+      "igPermalink": "https://www.instagram.com/reel/DglV9HBChFt/",
       "status": "posted",
-      "at": "2026-12-05T22:20:25.294Z",
+      "at": "2026-12-05T22:23:37.886Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
