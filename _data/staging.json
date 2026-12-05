@@ -1,142 +1,72 @@
 [
   {
     "rank": 1,
-    "headline": "Nvidia says quarterly earnings filing will be delayed",
+    "headline": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
     "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
     "score": 94,
-    "reason": "Major financial impact on largest AI chip company; concrete business consequence"
+    "reason": "Major corporate scandal with SEC implications at largest AI chipmaker"
   },
   {
     "rank": 2,
-    "headline": "DoorDash systems were hacked using ‘automated AI tools’",
-    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-    "score": 91,
-    "reason": "Large company security breach using AI; real incident with operational impact"
+    "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+    "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+    "score": 92,
+    "reason": "High-stakes regulatory controversy with significant business impact"
   },
   {
     "rank": 3,
-    "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
-    "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "headline": "Here’s how AI is hijacking the drug industry from the inside",
+    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
     "score": 88,
-    "reason": "Major retailer takes concrete enforcement action; controversial AI product failure"
+    "reason": "Major industry disruption; concrete transformation in pharma/biotech"
   },
   {
     "rank": 4,
-    "headline": "Amazon Enters the Race for Open-Weight AI Models With Ergo",
-    "link": "https://www.cnet.com/tech/services-and-software/amazon-ai-open-weight-ergo/",
-    "score": 86,
-    "reason": "New major player launch in competitive AI space; significant business expansion"
+    "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+    "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+    "score": 87,
+    "reason": "Major milestone for AI company; unprecedented fast-track listing"
   },
   {
     "rank": 5,
-    "headline": "Mistral’s Latest AI Model Is Built to Simulate Car Crashes",
-    "link": "https://www.cnet.com/tech/services-and-software/mistral-ai-car-crash-simulation-model/",
-    "score": 82,
-    "reason": "Specific new model launch with practical application; concrete capability announcement"
+    "headline": "YouTube is cutting off AI music from subscription revenue",
+    "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+    "score": 85,
+    "reason": "Major platform policy shift against AI-generated content"
   },
   {
     "rank": 6,
-    "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "score": 80,
-    "reason": "Formal regulatory complaint filed; measurable environmental controversy"
+    "headline": "Gemini 4 Neon pushes usage to 'all time highs,' Sundar Pichai says",
+    "link": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+    "score": 83,
+    "reason": "Major product launch with significant user adoption metrics"
   },
   {
     "rank": 7,
-    "headline": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
-    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "score": 78,
-    "reason": "Demonstrated security failure in major AI system; reproducible problem"
+    "headline": "Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption",
+    "link": "https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/",
+    "score": 81,
+    "reason": "Rare industry-wide alignment on critical security issue"
   },
   {
     "rank": 8,
-    "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "score": 76,
-    "reason": "Significant capability milestone with societal implications; technical breakthrough"
+    "headline": "OpenAI&#x27;s matrix multiplication paper solved a harder problem in computer science",
+    "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "score": 79,
+    "reason": "Fundamental algorithmic breakthrough in core AI infrastructure"
   },
   {
     "rank": 9,
-    "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-    "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-    "score": 74,
-    "reason": "Internal strategy shift tied to public market transition; corporate governance change"
+    "headline": "Fitbit Air is outselling Whoop as Google's tracker shipments skyrocket",
+    "link": "https://9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket/",
+    "score": 77,
+    "reason": "Big numbers: record-breaking product sales with market disruption"
   },
   {
     "rank": 10,
-    "headline": "Google has a new game-making tool for ‘co-creation’ with AI",
-    "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-    "score": 72,
-    "reason": "New product launch from major tech company; creative AI application"
-  },
-  {
-    "rank": 11,
-    "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-    "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-    "score": 70,
-    "reason": "Market-moving financial news; multiple companies affected"
-  },
-  {
-    "rank": 12,
-    "headline": "Google sent me to collections: GCP&#x27;s 20-min AI alert fired 10h late ($76K bill)",
-    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "score": 68,
-    "reason": "Specific dollar amount failure; concrete customer harm from AI system"
-  },
-  {
-    "rank": 13,
-    "headline": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
-    "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
-    "score": 66,
-    "reason": "Multiple companies coordinating on security threat; formal alert issued"
-  },
-  {
-    "rank": 14,
-    "headline": "Business leaders warn AI boom could be leaving Black Americans behind",
-    "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-    "score": 64,
-    "reason": "Large-scale economic disparity finding; measurable inequality pattern"
-  },
-  {
-    "rank": 15,
-    "headline": "Goldman crunches the layoff math: 208,000 cuts blamed on AI versus 319,000 new construction jobs building data centers",
-    "link": "https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker/",
-    "score": 62,
-    "reason": "Specific employment numbers; macro economic impact quantified"
-  },
-  {
-    "rank": 16,
-    "headline": "My AI shopping agent failed me on Black Friday",
-    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-    "score": 58,
-    "reason": "Real-world AI failure during major retail event; practical performance issue"
-  },
-  {
-    "rank": 17,
-    "headline": "Plaud One review: AI earbuds (almost) done right",
-    "link": "https://www.engadget.com/2331559/plaud-one-review/",
-    "score": 54,
-    "reason": "New hardware product launch in AI category"
-  },
-  {
-    "rank": 18,
-    "headline": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "link": "https://an.dywa.ng/ecc.html",
-    "score": 52,
-    "reason": "AI discovering existing vulnerability; security research finding"
-  },
-  {
-    "rank": 19,
-    "headline": "Bitcoin faces a race against time to prepare for quantum threat",
-    "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-    "score": 50,
-    "reason": "Emerging threat assessment; long-term strategic risk"
-  },
-  {
-    "rank": 20,
-    "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-    "score": 48,
-    "reason": "Macroeconomic warning from major institution; systemic risk assessment"
+    "headline": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+    "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+    "score": 75,
+    "reason": "Concrete limitation of current AI systems with real-world impact"
   }
 ]
