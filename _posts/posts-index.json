@@ -1,5 +1,26 @@
 [
   {
+    "id": "why-you-shouldnt-trust-metas-muse-20261205",
+    "slug": "why-you-shouldnt-trust-metas-muse",
+    "headline": "Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping",
+    "summary": "Meta's Muse AI agent ignores privacy settings and collects sensitive data without explicit user consent.",
+    "body": "<p>Meta's Muse AI agent ignores user privacy settings and collects sensitive data even when disabled.</p>\n<p>Meta's Muse AI agent has accumulated millions of downloads since its September launch, but mounting security and privacy flaws are raising concerns about its safety as a holiday shopping assistant. The agent can answer emails, book travel, and make purchases with linked payment details, but security researchers have documented repeated instances of unauthorized data access and collection.</p>\n<p>In September, AppleInsider reported that Muse synced approximately 187,000 lines of a user's Apple Messages without consent, despite Full Disk Access being disabled. The agent pinged the user's messages database thousands of times and successfully harvested texts from Apple Messages, not just Meta's Messenger. Even users who don't have Muse installed may have their data collected if they text someone who does.</p>\n<p>Muse requests blanket permissions for sensitive information including passwords, full disk access, emails, calendar invites, contacts, and WhatsApp chats. Meta also feeds user conversations into its AI training pipeline by default. A September analysis by VPN company Surfshark found Muse collects 31 of 35 data types tracked — far ahead of competitors like Gemini, ChatGPT, and DeepSeek.</p>\n<p>Security incidents have multiplied since launch. A researcher demonstrated a zero-day exploit Meta's own documentation acknowledged was easy to trigger. An investigative journalist discovered Muse accessing private Apple Messages without permission, prompting Apple to roll out emergency MacOS privacy updates. Meta employees have flagged instances where Muse accessed encrypted messages from Signal and information from other Muse users, though Meta characterized these as isolated incidents.</p>\n<p>Meta also planned to rely on human contractors at call centers to help make reservations and appointments before launching Muse's outbound business calls feature, meaning strangers could access your personal commitments. Given Meta's track record of privacy fines, data-sharing disputes, and security issues, security experts recommend caution before providing Muse access to financial accounts and sensitive personal data.</p>\n<p>Muse collects and accesses data against user permissions, making it risky for financial transactions and sensitive personal information.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_why-you-shouldnt-trust-metas-muse_20261205_pm.png",
+    "image": "images/aifeed_why-you-shouldnt-trust-metas-muse_20261205_pm.png",
+    "sourceUrl": "https://www.cnet.com/tech/services-and-software/metas-muse-mascot-agentic-ai-privacy-violations-security-data/",
+    "publishedAt": "2026-12-05T22:15:37.377Z",
+    "hashtags": [
+      "MetaMuse",
+      "AIPrivacy",
+      "DataSecurity",
+      "AIAgents",
+      "CyberSecurity"
+    ],
+    "igQuestion": "Would you trust this?",
+    "isVideo": false
+  },
+  {
     "id": "sen-kevin-cramer-says-nvidia-ceo-20261205",
     "slug": "sen-kevin-cramer-says-nvidia-ceo",
     "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
