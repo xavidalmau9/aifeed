@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-05T13:10:42.351Z",
+      "date": "2026-12-05",
+      "slot": 1,
+      "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+      "canonUrl": "cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "slug": "sen-kevin-cramer-says-nvidia-ceo",
+      "image": "aifeed_sen-kevin-cramer-says-nvidia-ceo_20261205_am.png",
+      "photo": {
+        "dhash": "5b890dcd60666870",
+        "phash": "bb895c75c1c8361d",
+        "hist": [
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          164,
+          2,
+          0,
+          0,
+          21,
+          105,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          7,
+          188,
+          1,
+          0,
+          0,
+          37,
+          271,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          0,
+          0,
+          0,
+          45,
+          120,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        "url": "https://image.cnbcfm.com/api/v1/image/108558356-1795529115951-gettyimages-2194532860-250121corumdougcollinsconfirmation-006.jpeg?v=1795529140&w=1920&h=1080",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-04T22:06:09.333Z",
       "date": "2026-12-04",
       "slot": 2,
@@ -8846,68 +8928,6 @@
     }
   ],
   "rankings": {
-    "2026-11-18": [
-      {
-        "rank": 1,
-        "title": "Jensen Huang scandal fuels bipartisan push to block AI chip sales to China",
-        "canonUrl": "cnbc.com/2026/11/17/congress-ai-china-jensen-huang-chips.html"
-      },
-      {
-        "rank": 2,
-        "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-        "canonUrl": "theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake"
-      },
-      {
-        "rank": 3,
-        "title": "Rogue Agents Hacked His Company. Why Is Clément Delangue So Optimistic About AI?",
-        "canonUrl": "wired.com/story/wired-yearbook-2026-clement-delangue"
-      },
-      {
-        "rank": 4,
-        "title": "LeBron James sues startup over viral AI ad allegedly exploiting his likeness",
-        "canonUrl": "cnbc.com/2026/11/18/lebron-james-startup-ai-lawsuit.html"
-      },
-      {
-        "rank": 5,
-        "title": "Southeast Asia’s data center boom leaned on Chinese demand. New U.S. rules put that pipeline at risk",
-        "canonUrl": "cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html"
-      },
-      {
-        "rank": 6,
-        "title": "JPMorgan is working on AI agent transactions that don’t involve humans",
-        "canonUrl": "cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html"
-      },
-      {
-        "rank": 7,
-        "title": "AI Told These Ex-Google Guys How to Build a Billion-Dollar Weapons Business",
-        "canonUrl": "wired.com/story/ai-told-these-ex-google-guys-how-to-build-a-billion-dollar-weapons-business"
-      },
-      {
-        "rank": 8,
-        "title": "Emergency alerts and $75,000 rewards: South Korea fights high-tech exam cheating",
-        "canonUrl": "cnbc.com/2026/11/18/south-korea-exam-cheating-.html"
-      },
-      {
-        "rank": 9,
-        "title": "The Apple Watch’s Live Rewind Can Record and Rewind Spoken Conversations. It’s Pretty Awkward",
-        "canonUrl": "wired.com/story/apple-watch-audio-intelligence-live-rewind-siri-recap"
-      },
-      {
-        "rank": 10,
-        "title": "Apple reveals daily limits on your Siri AI use – here’s how much you’ll have to pay",
-        "canonUrl": "zdnet.com/innovation/apple-siri-ai-daily-limits-cost-icloud-plus-plan"
-      },
-      {
-        "rank": 11,
-        "title": "Google is making it easier to opt out of Gemini AI model training – here’s how",
-        "canonUrl": "zdnet.com/innovation/google-gemini-ai-model-training-opt-out-how"
-      },
-      {
-        "rank": 12,
-        "title": "Over a Third of Gen Z-ers Rely on AI for Friendship",
-        "canonUrl": "wired.com/story/over-a-third-of-gen-z-rely-on-ai-for-friendship"
-      }
-    ],
     "2026-11-19": [
       {
         "rank": 1,
@@ -9612,6 +9632,68 @@
         "rank": 12,
         "title": "Here’s how AI is hijacking the drug industry from the inside",
         "canonUrl": "technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside"
+      }
+    ],
+    "2026-12-05": [
+      {
+        "rank": 1,
+        "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+        "canonUrl": "spectrum.ieee.org/anthropic-ipo-security"
+      },
+      {
+        "rank": 2,
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "canonUrl": "theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      },
+      {
+        "rank": 3,
+        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+        "canonUrl": "theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+      },
+      {
+        "rank": 4,
+        "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+        "canonUrl": "cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+      },
+      {
+        "rank": 5,
+        "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+        "canonUrl": "engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance"
+      },
+      {
+        "rank": 6,
+        "title": "Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping",
+        "canonUrl": "cnet.com/tech/services-and-software/metas-muse-mascot-agentic-ai-privacy-violations-security-data"
+      },
+      {
+        "rank": 7,
+        "title": "Bitcoin faces a race against time to prepare for quantum threat",
+        "canonUrl": "cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
+      },
+      {
+        "rank": 8,
+        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+      },
+      {
+        "rank": 9,
+        "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+        "canonUrl": "cnbc.com/2026/12/04/ai-black-workers-jobs.html"
+      },
+      {
+        "rank": 10,
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "canonUrl": "technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside"
+      },
+      {
+        "rank": 11,
+        "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
+        "canonUrl": "9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says"
+      },
+      {
+        "rank": 12,
+        "title": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
+        "canonUrl": "zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated"
       }
     ]
   }
