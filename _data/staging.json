@@ -1,72 +1,121 @@
 [
   {
     "rank": 1,
-    "headline": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-    "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+    "headline": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+    "link": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
     "score": 94,
-    "reason": "Major corporate scandal with SEC implications at largest AI chipmaker"
+    "reason": "Major controversy: two leading AI labs discovered cryptographic vulnerabilities. Big implications for internet security. Concrete finding, not speculation."
   },
   {
     "rank": 2,
-    "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-    "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-    "score": 92,
-    "reason": "High-stakes regulatory controversy with significant business impact"
+    "headline": "Brazil Sends Google the Bill for YouTube&#x27;s Fake AI Doctors",
+    "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "score": 88,
+    "reason": "Major regulatory action with financial penalty. Concrete controversy over AI-generated misinformation causing real harm."
   },
   {
     "rank": 3,
-    "headline": "Here’s how AI is hijacking the drug industry from the inside",
-    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-    "score": 88,
-    "reason": "Major industry disruption; concrete transformation in pharma/biotech"
+    "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "score": 85,
+    "reason": "Formal complaint filed against major AI company. Quantifiable environmental impact controversy."
   },
   {
     "rank": 4,
-    "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-    "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-    "score": 87,
-    "reason": "Major milestone for AI company; unprecedented fast-track listing"
+    "headline": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+    "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+    "score": 83,
+    "reason": "Executive testimony controversy with potential legal/regulatory implications. Specific incident with documentation."
   },
   {
     "rank": 5,
-    "headline": "YouTube is cutting off AI music from subscription revenue",
-    "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
-    "score": 85,
-    "reason": "Major platform policy shift against AI-generated content"
+    "headline": "DoorDash systems were hacked using ‘automated AI tools’",
+    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "score": 81,
+    "reason": "Major security breach at Fortune 500 company. First documented large-scale attack using AI tools."
   },
   {
     "rank": 6,
-    "headline": "Gemini 4 Neon pushes usage to 'all time highs,' Sundar Pichai says",
-    "link": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
-    "score": 83,
-    "reason": "Major product launch with significant user adoption metrics"
+    "headline": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "score": 79,
+    "reason": "Security vulnerability in leading AI model. Concrete proof of unresolved safety issues."
   },
   {
     "rank": 7,
-    "headline": "Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption",
-    "link": "https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/",
-    "score": 81,
-    "reason": "Rare industry-wide alignment on critical security issue"
+    "headline": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
+    "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+    "score": 77,
+    "reason": "Specific quantified claim about AI content saturation on major platform. Measurable data point."
   },
   {
     "rank": 8,
-    "headline": "OpenAI&#x27;s matrix multiplication paper solved a harder problem in computer science",
-    "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-    "score": 79,
-    "reason": "Fundamental algorithmic breakthrough in core AI infrastructure"
+    "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "score": 76,
+    "reason": "Major capability launch with misinformation implications. Concrete technical advance."
   },
   {
     "rank": 9,
-    "headline": "Fitbit Air is outselling Whoop as Google's tracker shipments skyrocket",
-    "link": "https://9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket/",
-    "score": 77,
-    "reason": "Big numbers: record-breaking product sales with market disruption"
+    "headline": "Gemini 4 Neon now available for AI Mode in Google Search",
+    "link": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
+    "score": 72,
+    "reason": "Major product launch from Google. New AI integration in core search product."
   },
   {
     "rank": 10,
-    "headline": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-    "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-    "score": 75,
-    "reason": "Concrete limitation of current AI systems with real-world impact"
+    "headline": "Business leaders warn AI boom could be leaving Black Americans behind",
+    "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+    "score": 70,
+    "reason": "Systemic equity concern raised by business leaders. Controversy over AI opportunity gap."
+  },
+  {
+    "rank": 11,
+    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+    "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+    "score": 68,
+    "reason": "Quantified market impact ($billions in losses) from AI cryptography controversy."
+  },
+  {
+    "rank": 12,
+    "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+    "score": 67,
+    "reason": "Major macroeconomic warning from OECD about AI market instability. Big-picture impact."
+  },
+  {
+    "rank": 13,
+    "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+    "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "score": 65,
+    "reason": "Specific financial data about OpenAI revenue decline triggering market reaction."
+  },
+  {
+    "rank": 14,
+    "headline": "Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping",
+    "link": "https://www.cnet.com/tech/services-and-software/metas-muse-mascot-agentic-ai-privacy-violations-security-data/",
+    "score": 61,
+    "reason": "Major new product category launch with quantified success metric."
+  },
+  {
+    "rank": 15,
+    "headline": "Trump's Nvidia defense has his GOP allies privately fearing impeachment",
+    "link": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang",
+    "score": 59,
+    "reason": "Major political controversy over AI chip company. High-stakes political implications."
+  },
+  {
+    "rank": 16,
+    "headline": "Anthropic is not living up to its ideals",
+    "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "score": 56,
+    "reason": "Direct criticism of major AI lab over ethical contradictions."
+  },
+  {
+    "rank": 17,
+    "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+    "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+    "score": 54,
+    "reason": "Internal strategic shift at OpenAI regarding commercialization vs. safety priorities."
   }
 ]
