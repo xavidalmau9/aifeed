@@ -1,121 +1,72 @@
 [
   {
     "rank": 1,
-    "headline": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
-    "link": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
-    "score": 94,
-    "reason": "Major controversy: two leading AI labs discovered cryptographic vulnerabilities. Big implications for internet security. Concrete finding, not speculation."
+    "headline": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+    "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+    "score": 92,
+    "reason": "Major controversy at top AI chip company; concrete legal/regulatory action"
   },
   {
     "rank": 2,
-    "headline": "Brazil Sends Google the Bill for YouTube&#x27;s Fake AI Doctors",
-    "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
     "score": 88,
-    "reason": "Major regulatory action with financial penalty. Concrete controversy over AI-generated misinformation causing real harm."
+    "reason": "Two major AI labs, significant technical discovery with security implications"
   },
   {
     "rank": 3,
-    "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-    "score": 85,
-    "reason": "Formal complaint filed against major AI company. Quantifiable environmental impact controversy."
+    "headline": "The state with the most AI-related layoffs – and what it costs per person",
+    "link": "https://www.zdnet.com/innovation/ai-job-cuts-wage-loss-by-state-tracker/",
+    "score": 82,
+    "reason": "Quantified impact data; concrete layoff numbers by geography"
   },
   {
     "rank": 4,
-    "headline": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-    "link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-    "score": 83,
-    "reason": "Executive testimony controversy with potential legal/regulatory implications. Specific incident with documentation."
+    "headline": "Gemini 4 Neon pushes usage to 'all time highs,' Sundar Pichai says",
+    "link": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+    "score": 79,
+    "reason": "Google product launch with usage metrics; major company milestone"
   },
   {
     "rank": 5,
-    "headline": "DoorDash systems were hacked using ‘automated AI tools’",
-    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-    "score": 81,
-    "reason": "Major security breach at Fortune 500 company. First documented large-scale attack using AI tools."
+    "headline": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+    "link": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+    "score": 77,
+    "reason": "Google product update with user numbers; concrete scale metric"
   },
   {
     "rank": 6,
-    "headline": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
-    "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "score": 79,
-    "reason": "Security vulnerability in leading AI model. Concrete proof of unresolved safety issues."
+    "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "score": 72,
+    "reason": "Concrete business initiative against AI; music industry impact"
   },
   {
     "rank": 7,
-    "headline": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
-    "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
-    "score": 77,
-    "reason": "Specific quantified claim about AI content saturation on major platform. Measurable data point."
+    "headline": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+    "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+    "score": 68,
+    "reason": "Industry-wide impact on workforce; labor market implications"
   },
   {
     "rank": 8,
-    "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-    "score": 76,
-    "reason": "Major capability launch with misinformation implications. Concrete technical advance."
+    "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+    "score": 65,
+    "reason": "Palantir controversy; community/cultural backlash"
   },
   {
     "rank": 9,
-    "headline": "Gemini 4 Neon now available for AI Mode in Google Search",
-    "link": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
-    "score": 72,
-    "reason": "Major product launch from Google. New AI integration in core search product."
+    "headline": "I gave Claude a $100 drone and some instructions",
+    "link": "https://oleksgorpynich.com/blog/claude-drone",
+    "score": 58,
+    "reason": "Anthropic Claude practical demonstration; multimodal capability test"
   },
   {
     "rank": 10,
-    "headline": "Business leaders warn AI boom could be leaving Black Americans behind",
-    "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-    "score": 70,
-    "reason": "Systemic equity concern raised by business leaders. Controversy over AI opportunity gap."
-  },
-  {
-    "rank": 11,
-    "headline": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-    "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-    "score": 68,
-    "reason": "Quantified market impact ($billions in losses) from AI cryptography controversy."
-  },
-  {
-    "rank": 12,
-    "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-    "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-    "score": 67,
-    "reason": "Major macroeconomic warning from OECD about AI market instability. Big-picture impact."
-  },
-  {
-    "rank": 13,
-    "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-    "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-    "score": 65,
-    "reason": "Specific financial data about OpenAI revenue decline triggering market reaction."
-  },
-  {
-    "rank": 14,
-    "headline": "Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping",
-    "link": "https://www.cnet.com/tech/services-and-software/metas-muse-mascot-agentic-ai-privacy-violations-security-data/",
-    "score": 61,
-    "reason": "Major new product category launch with quantified success metric."
-  },
-  {
-    "rank": 15,
-    "headline": "Trump's Nvidia defense has his GOP allies privately fearing impeachment",
-    "link": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang",
-    "score": 59,
-    "reason": "Major political controversy over AI chip company. High-stakes political implications."
-  },
-  {
-    "rank": 16,
-    "headline": "Anthropic is not living up to its ideals",
-    "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "score": 56,
-    "reason": "Direct criticism of major AI lab over ethical contradictions."
-  },
-  {
-    "rank": 17,
-    "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-    "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-    "score": 54,
-    "reason": "Internal strategic shift at OpenAI regarding commercialization vs. safety priorities."
+    "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+    "score": 52,
+    "reason": "Robotics company launch/product focus; hands-on AI application"
   }
 ]
