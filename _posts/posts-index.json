@@ -1,5 +1,26 @@
 [
   {
+    "id": "amd-is-under-scrutiny-over-china-20261207",
+    "slug": "amd-is-under-scrutiny-over-china",
+    "headline": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+    "summary": "AMD's finance chief addressed China revenue concerns at a UBS conference; analysts say structural differences with Nvidia make the risks fundamentally different.",
+    "body": "<p>**AMD faces China scrutiny, but analysts say structural differences make it unlike Nvidia.**</p>\n<p>AMD's finance chief Jean Hu answered questions about China revenue at a UBS investor conference this week, disclosing that 22% of 2025 revenue came from customers billed in China and Hong Kong. Most of these customers build PCs and game consoles for global markets, not data center AI chips like Nvidia's most restricted products.</p>\n<p>In November, Hunterbrook Media released a report alleging AMD has a \"China problem\" and depends on Chinese partners to finish chips. AMD and multiple analysts disputed the claims, saying they misrepresent AMD's business. The company emphasized it has a chief compliance officer in place since 2022 and complies with export controls.</p>\n<p>Chip analysts and AMD argue the two companies face fundamentally different risks. Nvidia holds over 95% of the data center GPU market — the hardware most tightly restricted by export controls — while AMD has about 4.5%. AMD's PC and notebook business, which comprises much of its China revenue, is not export controlled.</p>\n<p>AMD's sales of data center GPUs into China were \"not material\" in recent quarters, Hu said. When the U.S. imposed new licensing requirements on AMD's MI308 data center GPU in April 2025, the company recorded about $440 million in impact, showing regulatory risk exists but affects a narrower portion of its business.</p>\n<p>The scrutiny reflects how quickly Washington's focus on Nvidia has extended to its rivals, though experts warn against treating all chip companies equally. AMD's compliance infrastructure and business mix position it differently from Nvidia's concentrated data center GPU dominance.</p>\n<p>AMD faces China export scrutiny like Nvidia, but its PC-focused business and smaller data center GPU share make the risks structurally different.</p>",
+    "category": "Business",
+    "imageUrl": "https://aifeed.run/images/aifeed_amd-is-under-scrutiny-over-china_20261207_pm.png",
+    "image": "images/aifeed_amd-is-under-scrutiny-over-china_20261207_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+    "publishedAt": "2026-12-07T23:30:39.613Z",
+    "hashtags": [
+      "AMD",
+      "Nvidia",
+      "ChinaTrade",
+      "ExportControls",
+      "Chips"
+    ],
+    "igQuestion": "Smart move or hype?",
+    "isVideo": false
+  },
+  {
     "id": "why-you-shouldnt-trust-metas-muse-20261205",
     "slug": "why-you-shouldnt-trust-metas-muse",
     "headline": "Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping",
