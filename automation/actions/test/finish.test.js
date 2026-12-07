@@ -216,6 +216,8 @@ function fakeIo(graphForm) {
       const doc = readJson(env.REPO, CLAIM_PATH, { claims: {} });
       const next = updateClaimDoc(doc, {
         date: decision.date, slot: decision.slot, status, at: '2026-10-22T23:10:00.000Z',
+        // Same clock as `at`. A wall clock past the 60-day prune window would drop a posted row.
+        now: Date.parse('2026-10-22T23:10:00.000Z'),
         by: 'github-actions', extra, takeOver: status === 'claimed' && takeOver
       });
       if (!next.ok) throw new Error(next.reason);
