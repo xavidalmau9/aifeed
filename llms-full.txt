@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [AMD is under scrutiny over China, but analysts say it’s not another Nvidia](https://aifeed.run/news/amd-is-under-scrutiny-over-china/) — AMD's finance chief addressed China revenue concerns at a UBS conference; analysts say structural differences with Nvidia make the risks fundamentally different.
 - [Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping](https://aifeed.run/news/why-you-shouldnt-trust-metas-muse/) — Meta's Muse AI agent ignores privacy settings and collects sensitive data without explicit user consent.
 - [Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China](https://aifeed.run/news/sen-kevin-cramer-says-nvidia-ceo/) — Sen. Cramer says Nvidia CEO Huang downplayed China national security risks; senators discuss subpoenaing Nvidia board.
 - [Amazon bans AI toys that taught kids about bondage and finding knives](https://aifeed.run/news/amazon-bans-ai-toys-that-taught/) — Amazon delists AI toys lacking safeguards and requires pre-approval after safety failures with children.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [AI risks are the biggest threat to the financial system, Fed survey finds](https://aifeed.run/news/ai-risks-are-the-biggest-threat/) — Federal Reserve survey shows 87 percent of respondents cite AI as salient risk, up from 50 percent.
 - [Beware the New AI-Fueled Ransomware Boom](https://aifeed.run/news/beware-the-new-aifueled-ransomware-boom/) — Ransomware incidents spiked 20-40% as cybercriminals use AI for phishing and negotiations.
 - [AI chatbots are recommending fake retail websites, study finds](https://aifeed.run/news/ai-chatbots-are-recommending-fake-retail/) — Study finds ChatGPT, Gemini, and Perplexity displayed risky retail websites in up to 15% of shopping queries.
-- [I’m Begging You, Don’t Let AI Bots Manage Your Money](https://aifeed.run/news/im-begging-you-dont-let-ai/) — Banks including Charles Schwab, Wells Fargo, and Ally are blocking AI agents from accessing customer financial accounts.
