@@ -1,9 +1,21 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const { evaluateClaim, updateClaimDoc, claimKey, historyHasSlot, mergeTried, unpublishedSlotUpdate, MAX_SLOT_ATTEMPTS } = require('../lib/claim');
+const claim = require('../lib/claim');
+const { evaluateClaim, claimKey, historyHasSlot, mergeTried, MAX_SLOT_ATTEMPTS, pruneClaims } = claim;
 
 const date = '2026-10-07';
 const at = '2026-10-07T12:00:00.000Z';
+// pruneClaims drops posted/released rows once `at` is 60 days behind `now`.
+// These tests are about the slot lock, so the window is measured from the fixture.
+const now = Date.parse(at);
+
+function updateClaimDoc(doc, opts) {
+  return claim.updateClaimDoc(doc, Object.assign({ now }, opts));
+}
+
+function unpublishedSlotUpdate(doc, history, opts) {
+  return claim.unpublishedSlotUpdate(doc, history, Object.assign({ now }, opts));
+}
 
 test('a free slot can be claimed, and claimed or posted blocks the other publisher', () => {
   const empty = evaluateClaim({ claimsDoc: { claims: {} }, history: { posted: [] }, date, slot: 1 });
@@ -142,4 +154,23 @@ test('take_over can reclaim a claimed slot but not a posted one', () => {
   const posted = updateClaimDoc(claimed.doc, { date, slot: 1, status: 'posted', at });
   const no = evaluateClaim({ claimsDoc: posted.doc, history: { posted: [] }, date, slot: 1, takeOver: true });
   assert.equal(no.ok, false);
+});
+
+test('posted and released claims older than 60 days are dropped, an in-progress claim is kept', () => {
+  const past = now + 60 * 86400000;
+  const posted = claim.updateClaimDoc({ claims: {} }, { date, slot: 1, status: 'posted', at, now: past });
+  assert.equal(posted.ok, true);
+  assert.equal(posted.doc.claims[claimKey(date, 1)], undefined);
+  const released = claim.updateClaimDoc({ claims: {} }, { date, slot: 2, status: 'released', at, now: past });
+  assert.equal(released.doc.claims[claimKey(date, 2)], undefined);
+  const claimed = claim.updateClaimDoc({ claims: {} }, { date, slot: 1, status: 'claimed', at, now: past });
+  assert.equal(claimed.doc.claims[claimKey(date, 1)].status, 'claimed');
+  const kept = claim.updateClaimDoc({ claims: {} }, { date, slot: 1, status: 'posted', at, now: past - 1 });
+  assert.equal(kept.doc.claims[claimKey(date, 1)].status, 'posted');
+  const direct = pruneClaims({
+    [claimKey(date, 1)]: { status: 'posted', at },
+    [claimKey(date, 2)]: { status: 'claimed', at }
+  }, past);
+  assert.equal(direct[claimKey(date, 1)], undefined);
+  assert.equal(direct[claimKey(date, 2)].status, 'claimed');
 });
