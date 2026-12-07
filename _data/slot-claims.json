@@ -1084,8 +1084,10 @@
       "tried": []
     },
     "2026-12-07:2": {
-      "status": "claimed",
-      "at": "2026-12-07T23:28:20.748Z",
+      "slug": "amd-is-under-scrutiny-over-china",
+      "image": "aifeed_amd-is-under-scrutiny-over-china_20261207_pm.png",
+      "status": "posted",
+      "at": "2026-12-07T23:35:31.893Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
