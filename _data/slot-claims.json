@@ -1097,8 +1097,10 @@
       "tried": []
     },
     "2026-12-08:1": {
-      "status": "claimed",
-      "at": "2026-12-08T13:04:41.252Z",
+      "slug": "new-york-times-sues-elon-musks",
+      "image": "aifeed_new-york-times-sues-elon-musks_20261208_am.png",
+      "status": "posted",
+      "at": "2026-12-08T13:12:35.985Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
