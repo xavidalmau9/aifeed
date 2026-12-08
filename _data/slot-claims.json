@@ -1089,8 +1089,10 @@
       "tried": []
     },
     "2026-12-08:2": {
-      "status": "claimed",
-      "at": "2026-12-08T22:04:47.148Z",
+      "slug": "vance-says-jensen-huang-hearing-shows",
+      "image": "aifeed_vance-says-jensen-huang-hearing-shows_20261208_pm.png",
+      "status": "posted",
+      "at": "2026-12-08T22:11:26.375Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
