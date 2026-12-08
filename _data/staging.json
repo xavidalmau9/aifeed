@@ -1,107 +1,72 @@
 [
   {
     "rank": 1,
-    "headline": "Wall Street still can’t price AI—the year of the $81 billion Anthropic listing left public investors guessing what the industry is worth",
-    "link": "https://fortune.com/2026/12/07/brainstorm-ai-ipo-panel-anthropic-pricing-vista-macneill-capitalg-chase-pitchbook/",
-    "score": 92,
-    "reason": "Major funding event with specific large number; reveals market uncertainty about AI valuation"
+    "headline": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "score": 94,
+    "reason": "Major lawsuit, specific company (SpaceX), clear controversy, concrete legal action"
   },
   {
     "rank": 2,
-    "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "score": 88,
-    "reason": "Three major tech companies forming partnership; significant infrastructure development for AI agents"
+    "headline": "Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect",
+    "link": "https://fortune.com/2026/12/08/nvidia-sec-filings-jensen-huang-26-billion-tax-strategy/",
+    "score": 92,
+    "reason": "Big number ($26B), regulatory violation, CEO misconduct, concrete factual error"
   },
   {
     "rank": 3,
-    "headline": "Exclusive: The NSA's secret scramble to slow down AI",
-    "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-    "score": 87,
-    "reason": "Government action to restrict AI development; breaking news with policy implications"
+    "headline": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+    "link": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+    "score": 88,
+    "reason": "Executive testimony contradiction, regulatory issue, specific company impact"
   },
   {
     "rank": 4,
-    "headline": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
-    "link": "https://www.zdnet.com/tech/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
-    "score": 84,
-    "reason": "Specific quantified impact data; significant labor market consequence"
+    "headline": "California bill would place third-party safety auditors in major AI companies",
+    "link": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+    "score": 86,
+    "reason": "Major regulatory action, industry-wide impact, concrete policy launch"
   },
   {
     "rank": 5,
-    "headline": "Tidal is getting rid of 29 million AI songs nobody asked for",
-    "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-    "score": 82,
-    "reason": "Major platform action with specific number; industry response to AI-generated content"
+    "headline": "Microsoft president says AI is &apos;slipping beyond our control,&apos; calls for safety regulation",
+    "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+    "score": 84,
+    "reason": "Major tech executive statement, safety controversy, specific company quote"
   },
   {
     "rank": 6,
-    "headline": "YouTube is demonetizing AI music",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "score": 81,
-    "reason": "Platform policy change affecting AI-generated content ecosystem"
+    "headline": "OpenAI's chief scientist: “We must establish a stopping point”",
+    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "score": 82,
+    "reason": "Executive statement on AI safety, major company, specific controversy"
   },
   {
     "rank": 7,
-    "headline": "U.K. spy chief seeks AI crisis hotlines with China, warns of ‘unprecedented danger’",
-    "link": "https://fortune.com/2026/12/07/mi6-chief-metreweli-ai-crisis-hotlines-china/",
-    "score": 79,
-    "reason": "International government response to AI security threat; geopolitical implications"
+    "headline": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+    "link": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+    "score": 78,
+    "reason": "Big number ($200B), market impact, concrete consequences of AI misinformation"
   },
   {
     "rank": 8,
-    "headline": "Brazil Bets on Building Its Own AI Capabilities",
-    "link": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
-    "score": 77,
-    "reason": "National AI strategy launch; emerging market competition in AI development"
+    "headline": "Tesla, SpaceX won't merge after failing to agree to terms",
+    "link": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
+    "score": 76,
+    "reason": "Major corporate news, specific companies, concrete failed deal"
   },
   {
     "rank": 9,
-    "headline": "Apple could build an App Store for AI agents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "score": 75,
-    "reason": "Major tech company entering new AI market segment; potential platform shift"
+    "headline": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+    "link": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+    "score": 74,
+    "reason": "Market shift, regulatory impact, concrete business consequence"
   },
   {
     "rank": 10,
-    "headline": "No, you can’t make Claude or ChatGPT ‘suffer.’ Microsoft’s AI chief gets real on the consciousness debate",
-    "link": "https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/",
-    "score": 72,
-    "reason": "Executive statement addressing major AI ethics controversy; clarifies misconceptions"
-  },
-  {
-    "rank": 11,
-    "headline": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats",
-    "link": "https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/",
+    "headline": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+    "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
     "score": 70,
-    "reason": "Product launch with simultaneous security vulnerability disclosure"
-  },
-  {
-    "rank": 12,
-    "headline": "The Download: OpenAI's chief scientist has an AI slowdown plan",
-    "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-    "score": 68,
-    "reason": "Executive proposal for AI development constraints; industry influence"
-  },
-  {
-    "rank": 13,
-    "headline": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-    "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-    "score": 65,
-    "reason": "Regulatory scrutiny on major AI chip manufacturer; geopolitical trade implications"
-  },
-  {
-    "rank": 14,
-    "headline": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says",
-    "link": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais/",
-    "score": 62,
-    "reason": "Capability milestone with measured expert analysis"
-  },
-  {
-    "rank": 15,
-    "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "score": 60,
-    "reason": "Post-mortem on major AI security scare; systemic communication issue identified"
+    "reason": "AI safety launch, specific company background, concrete initiative"
   }
 ]
