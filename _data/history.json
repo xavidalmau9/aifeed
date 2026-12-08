@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-08T13:07:11.081Z",
+      "date": "2026-12-08",
+      "slot": 1,
+      "headline": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+      "canonUrl": "theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "slug": "new-york-times-sues-elon-musks",
+      "image": "aifeed_new-york-times-sues-elon-musks_20261208_am.png",
+      "photo": {
+        "dhash": "b7968681938ba7a4",
+        "phash": "97d2d3a223656565",
+        "hist": [
+          100,
+          0,
+          0,
+          0,
+          44,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          23,
+          0,
+          0,
+          0,
+          600,
+          79,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          21,
+          0,
+          0,
+          0,
+          12,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          38,
+          0,
+          0,
+          0,
+          51,
+          22
+        ],
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0%2C10.726602525648%2C100%2C78.546794948703&w=1200",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-07T23:30:39.613Z",
       "date": "2026-12-07",
       "slot": 2,
@@ -9092,68 +9174,6 @@
     }
   ],
   "rankings": {
-    "2026-11-19": [
-      {
-        "rank": 1,
-        "title": "America’s AI Chip War Is Heating Up in the Dumbest Possible Ways",
-        "canonUrl": "wired.com/story/the-ai-chip-war-meets-the-jensen-huang-affair"
-      },
-      {
-        "rank": 2,
-        "title": "Artex Is Criminals’ New Favorite ‘Point-and-Shoot’ AI Hacking Tool",
-        "canonUrl": "wired.com/story/artex-ai-hacking-tools"
-      },
-      {
-        "rank": 3,
-        "title": "Remember the frontier AI pause? Chip companies don’t either",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models"
-      },
-      {
-        "rank": 4,
-        "title": "I let Apple’s always-listening AI summarize my life for two weeks",
-        "canonUrl": "theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on"
-      },
-      {
-        "rank": 5,
-        "title": "Even His Own Officials Don’t Think Trump’s China Trip Will Lead to Progress on AI",
-        "canonUrl": "wired.com/story/administration-officials-dont-think-much-ai-progress-will-come-of-trumps-china-visit"
-      },
-      {
-        "rank": 6,
-        "title": "One of AI's most notorious 'doomers' stands to make billions in Anthropic's IPO",
-        "canonUrl": "cnbc.com/2026/11/18/jaan-tallinn-anthropic-ipo-series-a-investment.html"
-      },
-      {
-        "rank": 7,
-        "title": "Canva adds an AI ‘off’ button",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button"
-      },
-      {
-        "rank": 8,
-        "title": "90% of employers reject resumes that look like AI – yet half use AI to interview",
-        "canonUrl": "zdnet.com/innovation/ai-applications-skipped-interview"
-      },
-      {
-        "rank": 9,
-        "title": "Emergency alerts and $75,000 rewards: South Korea fights high-tech exam cheating",
-        "canonUrl": "cnbc.com/2026/11/18/south-korea-exam-cheating-.html"
-      },
-      {
-        "rank": 10,
-        "title": "74% of shoppers trust AI agents for buying advice – but checkout is another story",
-        "canonUrl": "zdnet.com/innovation/retailer-shoppers-ai-agents-buying-advice"
-      },
-      {
-        "rank": 11,
-        "title": "Over a Third of Gen Z-ers Rely on AI for Friendship",
-        "canonUrl": "wired.com/story/over-a-third-of-gen-z-rely-on-ai-for-friendship"
-      },
-      {
-        "rank": 12,
-        "title": "The nation’s largest school districts consider ditching Google Search",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google"
-      }
-    ],
     "2026-11-20": [
       {
         "rank": 1,
@@ -9858,6 +9878,68 @@
         "rank": 12,
         "title": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
         "canonUrl": "zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated"
+      }
+    ],
+    "2026-12-08": [
+      {
+        "rank": 1,
+        "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+        "canonUrl": "engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on"
+      },
+      {
+        "rank": 2,
+        "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+        "canonUrl": "cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
+      },
+      {
+        "rank": 3,
+        "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+        "canonUrl": "cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+      },
+      {
+        "rank": 4,
+        "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+      },
+      {
+        "rank": 5,
+        "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "canonUrl": "cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+      },
+      {
+        "rank": 6,
+        "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+        "canonUrl": "cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"
+      },
+      {
+        "rank": 7,
+        "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+        "canonUrl": "arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service"
+      },
+      {
+        "rank": 8,
+        "title": "California bill would place third-party safety auditors in major AI companies",
+        "canonUrl": "engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies"
+      },
+      {
+        "rank": 9,
+        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+        "canonUrl": "technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown"
+      },
+      {
+        "rank": 10,
+        "title": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says",
+        "canonUrl": "zdnet.com/innovation/ai-remote-work-improvements-cais"
+      },
+      {
+        "rank": 11,
+        "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+        "canonUrl": "arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
+      },
+      {
+        "rank": 12,
+        "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+        "canonUrl": "zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z"
       }
     ]
   }

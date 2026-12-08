@@ -1,5 +1,26 @@
 [
   {
+    "id": "new-york-times-sues-elon-musks-20261208",
+    "slug": "new-york-times-sues-elon-musks",
+    "headline": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+    "summary": "The New York Times sued SpaceX for copyright infringement, claiming Grok unlawfully used its articles without permission or compensation.",
+    "body": "<p>New York Times sues SpaceX over Grok using its articles without permission or compensation.</p>\n<p>The New York Times filed a copyright infringement lawsuit against SpaceX in San Francisco federal court on Monday, claiming the company unlawfully used its news articles to train and operate its AI chatbot Grok. The lawsuit asserts that SpaceX promotes Grok as a news source while the chatbot regurgitates or closely paraphrases Times content, including verbatim extracts.</p>\n<p>The Times argues that Grok's use of its content diverts web traffic and reduces subscription demand, allowing people to access the content without paying or visiting the website directly. Despite a well-established market for licensing content that generates millions in annual revenue, the Times says SpaceX never sought permission or offered compensation.</p>\n<p>The lawsuit contends that the systemic infringement threatens both The Times and the entire news publishing industry. It represents part of a broader wave of legal challenges from copyright owners — including authors, music publishers, and news outlets — against AI companies using their material for training.</p>\n<p>The Times has previously sued Microsoft and OpenAI for copyright infringement in 2023 and sued Perplexity a year ago for producing verbatim copies of its work. The company also joined other publications in suing the maker of the Brave browser for AI scraping and paywall bypassing.</p>\n<p>The Times argues SpaceX's Grok chatbot violates copyright by using its articles without permission or payment.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_new-york-times-sues-elon-musks_20261208_am.png",
+    "image": "images/aifeed_new-york-times-sues-elon-musks_20261208_am.png",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "publishedAt": "2026-12-08T13:07:11.081Z",
+    "hashtags": [
+      "NYT",
+      "SpaceX",
+      "Grok",
+      "Copyright",
+      "AI"
+    ],
+    "igQuestion": "Should AI companies pay for training data?",
+    "isVideo": false
+  },
+  {
     "id": "amd-is-under-scrutiny-over-china-20261207",
     "slug": "amd-is-under-scrutiny-over-china",
     "headline": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
