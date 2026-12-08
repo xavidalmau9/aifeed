@@ -1099,8 +1099,12 @@
     "2026-12-08:1": {
       "slug": "new-york-times-sues-elon-musks",
       "image": "aifeed_new-york-times-sues-elon-musks_20261208_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "B",
+      "igReelId": "18103391612432401",
+      "igPermalink": "https://www.instagram.com/reel/DgsFtmFxnST/",
       "status": "posted",
-      "at": "2026-12-08T13:12:35.985Z",
+      "at": "2026-12-08T13:16:27.323Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
