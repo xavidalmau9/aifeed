@@ -1,72 +1,142 @@
 [
   {
     "rank": 1,
-    "headline": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
     "score": 94,
-    "reason": "Major lawsuit, specific company (SpaceX), clear controversy, concrete legal action"
+    "reason": "Major investigation with concrete charges, specific numbers of chips diverted, enforcement action"
   },
   {
     "rank": 2,
-    "headline": "Nvidia admits its SEC filings describing Jensen Huang’s $26 billion tax shielding strategy were incorrect",
-    "link": "https://fortune.com/2026/12/08/nvidia-sec-filings-jensen-huang-26-billion-tax-strategy/",
-    "score": 92,
-    "reason": "Big number ($26B), regulatory violation, CEO misconduct, concrete factual error"
+    "headline": "New York Times sues SpaceX over Grok copyright infringement",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "score": 91,
+    "reason": "Major lawsuit, significant legal controversy, high-profile parties involved"
   },
   {
     "rank": 3,
-    "headline": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
-    "link": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+    "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
     "score": 88,
-    "reason": "Executive testimony contradiction, regulatory issue, specific company impact"
+    "reason": "Major policy decision limiting AI capabilities, significant security implications, real enforcement action"
   },
   {
     "rank": 4,
-    "headline": "California bill would place third-party safety auditors in major AI companies",
-    "link": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
-    "score": 86,
-    "reason": "Major regulatory action, industry-wide impact, concrete policy launch"
+    "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "score": 85,
+    "reason": "Major company executive statement on AI safety, concrete call for action"
   },
   {
     "rank": 5,
-    "headline": "Microsoft president says AI is &apos;slipping beyond our control,&apos; calls for safety regulation",
-    "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+    "headline": "Nebius CMO says Revolut’s AI agents now handle 2 million anti-money-laundering tasks a month—with a single human in the loop",
+    "link": "https://fortune.com/2026/12/08/nebius-cmo-lindsey-irvine-revolut-ai-agents-money-laundering-one-human-in-the-loop/",
     "score": 84,
-    "reason": "Major tech executive statement, safety controversy, specific company quote"
+    "reason": "Big numbers (2 million tasks), major AI deployment at scale, real productivity metric"
   },
   {
     "rank": 6,
-    "headline": "OpenAI's chief scientist: “We must establish a stopping point”",
-    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
     "score": 82,
-    "reason": "Executive statement on AI safety, major company, specific controversy"
+    "reason": "Major partnership between three tech giants, significant industry collaboration"
   },
   {
     "rank": 7,
-    "headline": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
-    "link": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
-    "score": 78,
-    "reason": "Big number ($200B), market impact, concrete consequences of AI misinformation"
+    "headline": "Tidal is getting rid of 29 million AI songs nobody asked for",
+    "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+    "score": 80,
+    "reason": "Big numbers (29 million), major music platform action against AI content, real consequence"
   },
   {
     "rank": 8,
-    "headline": "Tesla, SpaceX won't merge after failing to agree to terms",
-    "link": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
-    "score": 76,
-    "reason": "Major corporate news, specific companies, concrete failed deal"
+    "headline": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+    "link": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+    "score": 78,
+    "reason": "Big numbers (58%), significant labor market impact, documented worker backlash"
   },
   {
     "rank": 9,
-    "headline": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
-    "link": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
-    "score": 74,
-    "reason": "Market shift, regulatory impact, concrete business consequence"
+    "headline": "Meta’s New Muse Ember Model Is for Token-Strained AI Developers",
+    "link": "https://www.cnet.com/tech/services-and-software/meta-muse-ember-1-1-news/",
+    "score": 76,
+    "reason": "Major model launch addressing real infrastructure constraint, significant technical advancement"
   },
   {
     "rank": 10,
-    "headline": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-    "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "headline": "Roblox’s AI Game Creation Tool, Build, Expands to the US",
+    "link": "https://www.cnet.com/tech/services-and-software/robloxs-ai-game-creation-tool-build-us/",
+    "score": 74,
+    "reason": "Major platform launch expansion, agentic AI in widespread product"
+  },
+  {
+    "rank": 11,
+    "headline": "Canva’s new AI agent can design across its entire platform",
+    "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "score": 72,
+    "reason": "Major agentic AI launch at scale, significant product integration"
+  },
+  {
+    "rank": 12,
+    "headline": "NSA says it's collaborating with AI labs against foreign threats",
+    "link": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
     "score": 70,
-    "reason": "AI safety launch, specific company background, concrete initiative"
+    "reason": "Major government-industry partnership, national security implication"
+  },
+  {
+    "rank": 13,
+    "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "score": 68,
+    "reason": "Major AI model from prominent developer, significant technical achievement"
+  },
+  {
+    "rank": 14,
+    "headline": "Nestlé’s second KitKat heist this year: Hackers want $80 million for nearly 1 million employee records—more than any company is known to have paid",
+    "link": "https://fortune.com/2026/12/08/nestle-kitkat-heist-hackers-80-million-employee-records/",
+    "score": 66,
+    "reason": "Major breach (1 million records), big ransom demand ($80M), repeated targeting"
+  },
+  {
+    "rank": 15,
+    "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "score": 64,
+    "reason": "Analysis of systemic AI governance issue, real industry challenge identified"
+  },
+  {
+    "rank": 16,
+    "headline": "Brazil Bets on Building Its Own AI Capabilities",
+    "link": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
+    "score": 62,
+    "reason": "Major geopolitical AI strategy shift, significant sovereign AI effort"
+  },
+  {
+    "rank": 17,
+    "headline": "‘We feel gaslit’: Why AI’s productivity pitch is falling flat with working women",
+    "link": "https://fortune.com/2026/12/08/we-feel-gaslit-ai-productivity-pitch-working-women-reshma-saujani-openai-foundation-brainstorm-ai/",
+    "score": 60,
+    "reason": "Documented backlash against AI productivity claims, real worker sentiment"
+  },
+  {
+    "rank": 18,
+    "headline": "If you've ever used DoorDash before, your personal info probably got stolen using AI",
+    "link": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
+    "score": 58,
+    "reason": "Major breach affecting millions, AI-assisted attack method"
+  },
+  {
+    "rank": 19,
+    "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+    "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+    "score": 56,
+    "reason": "Strategic hiring and policy direction change, addressing AI art controversy"
+  },
+  {
+    "rank": 20,
+    "headline": "Some businesses simply can’t stop a compromised agent, report finds",
+    "link": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+    "score": 54,
+    "reason": "Research-backed finding on agentic AI risk, real security gap identified"
   }
 ]
