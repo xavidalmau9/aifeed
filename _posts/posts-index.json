@@ -1,5 +1,26 @@
 [
   {
+    "id": "vance-says-jensen-huang-hearing-shows-20261208",
+    "slug": "vance-says-jensen-huang-hearing-shows",
+    "headline": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+    "summary": "VP Vance calls for Congress to strengthen export controls on advanced AI chips after Huang's testimony, citing risks of diversion to China.",
+    "body": "<p>**Vice President Vance calls for strengthened AI chip export controls following Huang's Congressional testimony.**</p>\n<p>Following Jensen Huang's testimony before Congress last week, VP Vance said lawmakers must strengthen export controls on advanced AI chips to prevent their diversion to China. Huang faced bipartisan scrutiny over alleged chip diversion and testified that Vance had conveyed assurances about his reinstatement as CEO to Nvidia's board.</p>\n<p>The Trump administration has defended Huang, with Vance stating the CEO is not under DOJ investigation. However, questions persist about whether a detailed national security review was conducted before Huang's return to leadership.</p>\n<p>House Republicans support Vance's call, pushing to add tougher export controls to the National Defense Authorization Act. Lawmakers are attempting to tack multiple chip export control bills — including the MATCH Act, AI Overwatch Act, and Chip Security Act — to the NDAA, though the package faces headwinds as lawmakers balance other priorities.</p>\n<p>Commerce Secretary Howard Lutnick has reportedly slow-walked efforts to blacklist Megaspeed, a Singapore-based Nvidia customer under investigation for potential chip diversion. The Commerce Department ultimately added Megaspeed to its trade blacklist after Lutnick was called to testify.</p>\n<p>Nvidia's stock has declined significantly following the turmoil, and an investor lawsuit alleges the board acted in bad faith by reinstating Huang while he remains subject to congressional and federal scrutiny and before conducting an independent investigation.</p>\n<p>Congressional pressure for strengthened AI chip export controls intensifies as lawmakers investigate Nvidia's business practices and alleged diversion to China.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_vance-says-jensen-huang-hearing-shows_20261208_pm.png",
+    "image": "images/aifeed_vance-says-jensen-huang-hearing-shows_20261208_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+    "publishedAt": "2026-12-08T22:06:29.682Z",
+    "hashtags": [
+      "Nvidia",
+      "ExportControls",
+      "Congress",
+      "JensenHuang",
+      "AIChips"
+    ],
+    "igQuestion": "Should Congress pass stricter AI chip export controls?",
+    "isVideo": false
+  },
+  {
     "id": "new-york-times-sues-elon-musks-20261208",
     "slug": "new-york-times-sues-elon-musks",
     "headline": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
