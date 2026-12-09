@@ -1095,8 +1095,10 @@
       "tried": []
     },
     "2026-12-09:1": {
-      "status": "claimed",
-      "at": "2026-12-09T13:10:19.429Z",
+      "slug": "doj-links-megaspeed-to-alleged-nvidia",
+      "image": "aifeed_doj-links-megaspeed-to-alleged-nvidia_20261209_am.png",
+      "status": "posted",
+      "at": "2026-12-09T13:16:50.188Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
