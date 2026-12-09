@@ -1,5 +1,26 @@
 [
   {
+    "id": "machinespeed-defense-fbi-warns-hackers-can-20261209",
+    "slug": "machinespeed-defense-fbi-warns-hackers-can",
+    "headline": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+    "summary": "FBI warns AI-powered cyberattacks using ARTEX now complete in under three hours, forcing organizations to adopt machine-speed defenses.",
+    "body": "<p>FBI: AI cyberattacks now complete in under three hours, forcing rethink of digital defense.</p>\n<p>The FBI's Cyber Division revealed to CNBC that artificial intelligence has dramatically compressed attack timelines. Cyberattacks that historically took weeks or months to progress now complete with data exfiltration in under three hours. Bad actors exploit ARTEX, an open-source penetration-testing framework using large language models to automate attack tasks and accelerate intrusions.</p>\n<p>FBI Deputy Assistant Director Jason Bilnoski stressed that organizations can no longer rely on human defenders alone. Machine-speed defenses are now essential to protect against agentic AI attacks. The bureau emphasized that companies must change their defensive posture to match the pace and capability of offensive attacks, indicating a fundamental shift in cybersecurity requirements.</p>\n<p>Incidents range from breaches of U.S. State Department payment systems and the FBI's criminal database to attacks on military commissary fridges, European supermarket refrigeration units, Tesla's battery supplier, and financial institutions. Standard Chartered CEO noted that AI tools probe infrastructure with extraordinary speed, automatically searching for vulnerabilities across entire networks.</p>\n<p>The NSA instructed businesses on December 2nd to upgrade digital systems against AI security risks threatening cryptographic systems. Major tech firms including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly reinforced these warnings. The FBI advised that basic cybersecurity practices remain critical while organizations transition to machine-speed defense capabilities.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_machinespeed-defense-fbi-warns-hackers-can_20261209_pm.png",
+    "image": "images/aifeed_machinespeed-defense-fbi-warns-hackers-can_20261209_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+    "publishedAt": "2026-12-09T22:09:03.191Z",
+    "hashtags": [
+      "Cybersecurity",
+      "AIThreats",
+      "FBIWarning",
+      "CyberAttack",
+      "DefenseStrategy"
+    ],
+    "igQuestion": "Can human defenders ever catch up to AI attacks?",
+    "isVideo": false
+  },
+  {
     "id": "doj-links-megaspeed-to-alleged-nvidia-20261209",
     "slug": "doj-links-megaspeed-to-alleged-nvidia",
     "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
