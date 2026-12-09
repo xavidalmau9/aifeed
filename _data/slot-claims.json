@@ -1097,8 +1097,12 @@
     "2026-12-09:1": {
       "slug": "doj-links-megaspeed-to-alleged-nvidia",
       "image": "aifeed_doj-links-megaspeed-to-alleged-nvidia_20261209_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "C",
+      "igReelId": "18044610911645118",
+      "igPermalink": "https://www.instagram.com/reel/Dguq7isPseW/",
       "status": "posted",
-      "at": "2026-12-09T13:16:50.188Z",
+      "at": "2026-12-09T13:20:05.794Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
