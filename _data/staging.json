@@ -1,142 +1,72 @@
 [
   {
     "rank": 1,
-    "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-    "score": 94,
-    "reason": "Major investigation with concrete charges, specific numbers of chips diverted, enforcement action"
+    "headline": "Exclusive: Exa, the search engine built for AI agents, raises $500 million Series D",
+    "link": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+    "score": 92,
+    "reason": "Major funding round with specific big number, exclusive deal, new AI product category"
   },
   {
     "rank": 2,
-    "headline": "New York Times sues SpaceX over Grok copyright infringement",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-    "score": 91,
-    "reason": "Major lawsuit, significant legal controversy, high-profile parties involved"
+    "headline": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+    "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+    "score": 88,
+    "reason": "Major controversy/security concern, specific metric (3 hours), official source (FBI)"
   },
   {
     "rank": 3,
-    "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "score": 88,
-    "reason": "Major policy decision limiting AI capabilities, significant security implications, real enforcement action"
+    "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+    "score": 87,
+    "reason": "Major controversy, criminal charges, big company involved, geopolitical implications"
   },
   {
     "rank": 4,
-    "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "headline": "Anthropic bans using Claude to break widely used cryptography",
+    "link": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
     "score": 85,
-    "reason": "Major company executive statement on AI safety, concrete call for action"
+    "reason": "Major policy launch, significant safety/security decision, major AI company"
   },
   {
     "rank": 5,
-    "headline": "Nebius CMO says Revolut’s AI agents now handle 2 million anti-money-laundering tasks a month—with a single human in the loop",
-    "link": "https://fortune.com/2026/12/08/nebius-cmo-lindsey-irvine-revolut-ai-agents-money-laundering-one-human-in-the-loop/",
-    "score": 84,
-    "reason": "Big numbers (2 million tasks), major AI deployment at scale, real productivity metric"
+    "headline": "China's BrainCo says it fitted 10,000 amputees with bionic prosthetic limbs in a year—no brain surgery required",
+    "link": "https://fortune.com/2026/12/08/brainco-no-brain-surgery-required/",
+    "score": 83,
+    "reason": "Big number (10,000), major AI application launch, significant medical achievement"
   },
   {
     "rank": 6,
-    "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "score": 82,
-    "reason": "Major partnership between three tech giants, significant industry collaboration"
+    "headline": "Canva Is Betting Agentic AI Is the Future of Its Graphic Design",
+    "link": "https://www.cnet.com/tech/services-and-software/canva-is-betting-agentic-ai-is-the-future-of-its-graphic-design/",
+    "score": 81,
+    "reason": "Major product pivot/launch, significant market player, emerging AI trend"
   },
   {
     "rank": 7,
-    "headline": "Tidal is getting rid of 29 million AI songs nobody asked for",
-    "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-    "score": 80,
-    "reason": "Big numbers (29 million), major music platform action against AI content, real consequence"
+    "headline": "New York governor says she made ‘over 500’ reforms with the help of AI",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+    "score": 79,
+    "reason": "Big number (500+ reforms), government AI adoption, major policy impact"
   },
   {
     "rank": 8,
-    "headline": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
-    "link": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
-    "score": 78,
-    "reason": "Big numbers (58%), significant labor market impact, documented worker backlash"
+    "headline": "The AI industry’s era of ‘tremendous self-policing’ is over",
+    "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+    "score": 77,
+    "reason": "Major industry shift, regulatory controversy, significant policy implication"
   },
   {
     "rank": 9,
-    "headline": "Meta’s New Muse Ember Model Is for Token-Strained AI Developers",
-    "link": "https://www.cnet.com/tech/services-and-software/meta-muse-ember-1-1-news/",
+    "headline": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
+    "link": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
     "score": 76,
-    "reason": "Major model launch addressing real infrastructure constraint, significant technical advancement"
+    "reason": "Exclusive, major government initiative, significant resource commitment"
   },
   {
     "rank": 10,
-    "headline": "Roblox’s AI Game Creation Tool, Build, Expands to the US",
-    "link": "https://www.cnet.com/tech/services-and-software/robloxs-ai-game-creation-tool-build-us/",
-    "score": 74,
-    "reason": "Major platform launch expansion, agentic AI in widespread product"
-  },
-  {
-    "rank": 11,
-    "headline": "Canva’s new AI agent can design across its entire platform",
-    "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-    "score": 72,
-    "reason": "Major agentic AI launch at scale, significant product integration"
-  },
-  {
-    "rank": 12,
-    "headline": "NSA says it's collaborating with AI labs against foreign threats",
-    "link": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
-    "score": 70,
-    "reason": "Major government-industry partnership, national security implication"
-  },
-  {
-    "rank": 13,
-    "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-    "score": 68,
-    "reason": "Major AI model from prominent developer, significant technical achievement"
-  },
-  {
-    "rank": 14,
-    "headline": "Nestlé’s second KitKat heist this year: Hackers want $80 million for nearly 1 million employee records—more than any company is known to have paid",
-    "link": "https://fortune.com/2026/12/08/nestle-kitkat-heist-hackers-80-million-employee-records/",
-    "score": 66,
-    "reason": "Major breach (1 million records), big ransom demand ($80M), repeated targeting"
-  },
-  {
-    "rank": 15,
-    "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "score": 64,
-    "reason": "Analysis of systemic AI governance issue, real industry challenge identified"
-  },
-  {
-    "rank": 16,
-    "headline": "Brazil Bets on Building Its Own AI Capabilities",
-    "link": "https://spectrum.ieee.org/brazil-ai-supercomputers-llms",
-    "score": 62,
-    "reason": "Major geopolitical AI strategy shift, significant sovereign AI effort"
-  },
-  {
-    "rank": 17,
-    "headline": "‘We feel gaslit’: Why AI’s productivity pitch is falling flat with working women",
-    "link": "https://fortune.com/2026/12/08/we-feel-gaslit-ai-productivity-pitch-working-women-reshma-saujani-openai-foundation-brainstorm-ai/",
-    "score": 60,
-    "reason": "Documented backlash against AI productivity claims, real worker sentiment"
-  },
-  {
-    "rank": 18,
-    "headline": "If you've ever used DoorDash before, your personal info probably got stolen using AI",
-    "link": "https://9to5google.com/2026/12/08/if-youve-ever-used-doordash-before-your-personal-info-probably-got-stolen-using-ai/",
-    "score": 58,
-    "reason": "Major breach affecting millions, AI-assisted attack method"
-  },
-  {
-    "rank": 19,
-    "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-    "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-    "score": 56,
-    "reason": "Strategic hiring and policy direction change, addressing AI art controversy"
-  },
-  {
-    "rank": 20,
-    "headline": "Some businesses simply can’t stop a compromised agent, report finds",
-    "link": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
-    "score": 54,
-    "reason": "Research-backed finding on agentic AI risk, real security gap identified"
+    "headline": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+    "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+    "score": 75,
+    "reason": "Major controversy, criminal case, serious safety concern"
   }
 ]
