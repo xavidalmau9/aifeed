@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-09T13:12:29.364Z",
+      "date": "2026-12-09",
+      "slot": 1,
+      "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "canonUrl": "theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "slug": "doj-links-megaspeed-to-alleged-nvidia",
+      "image": "aifeed_doj-links-megaspeed-to-alleged-nvidia_20261209_am.png",
+      "photo": {
+        "dhash": "d97292c8f1f8fcff",
+        "phash": "15d55575151c5f45",
+        "hist": [
+          624,
+          246,
+          0,
+          0,
+          0,
+          23,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          12,
+          89,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/HP_1820-0250.jpg/1920px-HP_1820-0250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "via": "Wikimedia Commons photo"
+      }
+    },
+    {
       "postedAt": "2026-12-08T22:06:29.682Z",
       "date": "2026-12-08",
       "slot": 2,
@@ -9256,68 +9338,6 @@
     }
   ],
   "rankings": {
-    "2026-11-20": [
-      {
-        "rank": 1,
-        "title": "California attorney general issues Nvidia subpoena in probe of China chip diversion",
-        "canonUrl": "cnbc.com/2026/11/19/nvidia-california-bonta-subpoena-china-chips.html"
-      },
-      {
-        "rank": 2,
-        "title": "Commerce approved sales of more than 879,000 AI chips to Chinese companies, Rep. Mast says",
-        "canonUrl": "cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html"
-      },
-      {
-        "rank": 3,
-        "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI In Check",
-        "canonUrl": "spectrum.ieee.org/ai-agent-manager"
-      },
-      {
-        "rank": 4,
-        "title": "This 16-Year-Old Founded an AI Missile Startup. He’s Targeting ‘Cost per Kill’",
-        "canonUrl": "wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare"
-      },
-      {
-        "rank": 5,
-        "title": "AMD dives on short seller report of alleged China exposure",
-        "canonUrl": "cnbc.com/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html"
-      },
-      {
-        "rank": 6,
-        "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app"
-      },
-      {
-        "rank": 7,
-        "title": "Meta Muse booked an Airbnb without permission – and that’s not the worst of it",
-        "canonUrl": "zdnet.com/tech/meta-muse-privacy-violatons-employees-report"
-      },
-      {
-        "rank": 8,
-        "title": "Google Built a Giant ‘Mirror Dimension’ Internet to Test Its Chrome AI Agents",
-        "canonUrl": "wired.com/story/google-built-a-giant-mirror-dimension-internet-to-test-its-chrome-ai-agents"
-      },
-      {
-        "rank": 9,
-        "title": "White House replaces cyber director Sean Cairncross amid widespread tech outages",
-        "canonUrl": "cnbc.com/2026/11/20/sean-cairncross-white-house-cyber-director.html"
-      },
-      {
-        "rank": 10,
-        "title": "Regular Tech Bros Are Worried About Honeypots",
-        "canonUrl": "wired.com/story/regular-tech-bros-are-worried-about-honeypots"
-      },
-      {
-        "rank": 11,
-        "title": "AI is changing software engineering — and some developers miss the struggle",
-        "canonUrl": "cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html"
-      },
-      {
-        "rank": 12,
-        "title": "90% of employers reject resumes that look like AI – yet half use AI to interview",
-        "canonUrl": "zdnet.com/innovation/ai-applications-skipped-interview"
-      }
-    ],
     "2026-11-24": [
       {
         "rank": 1,
@@ -10022,6 +10042,68 @@
         "rank": 12,
         "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
         "canonUrl": "zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "rank": 1,
+        "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+        "canonUrl": "theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+      },
+      {
+        "rank": 2,
+        "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+        "canonUrl": "cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+      },
+      {
+        "rank": 3,
+        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+        "canonUrl": "cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+      },
+      {
+        "rank": 4,
+        "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+        "canonUrl": "cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+      },
+      {
+        "rank": 5,
+        "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+        "canonUrl": "wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded"
+      },
+      {
+        "rank": 6,
+        "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+        "canonUrl": "cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html"
+      },
+      {
+        "rank": 7,
+        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      },
+      {
+        "rank": 8,
+        "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+        "canonUrl": "cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+      },
+      {
+        "rank": 9,
+        "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+        "canonUrl": "cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html"
+      },
+      {
+        "rank": 10,
+        "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+        "canonUrl": "theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+      },
+      {
+        "rank": 11,
+        "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+        "canonUrl": "wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing"
+      },
+      {
+        "rank": 12,
+        "title": "Some businesses simply can’t stop a compromised agent, report finds",
+        "canonUrl": "zdnet.com/business/agent-security-business-risks-rsa-survey"
       }
     ]
   }

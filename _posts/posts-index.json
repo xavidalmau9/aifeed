@@ -1,5 +1,26 @@
 [
   {
+    "id": "doj-links-megaspeed-to-alleged-nvidia-20261209",
+    "slug": "doj-links-megaspeed-to-alleged-nvidia",
+    "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "summary": "DOJ unseals indictment alleging Megaspeed executives coordinated Nvidia GPU shipments to China, violating US export laws.",
+    "body": "<p>DOJ alleges Megaspeed coordinated massive Nvidia chip diversions to China</p>\n<p>The US Department of Justice unsealed an updated indictment alleging Shuwei 'Sam' Shao worked on behalf of Megaspeed to procure servers with Nvidia GPUs and coordinate their shipment to China, violating US export laws. The case builds on federal charges against Super Micro cofounder Yih-Shyan 'Wally' Liaw and others.</p>\n<p>Megaspeed is the Singapore-based company at the center of recent Nvidia CEO Jensen Huang scandal involving alleged affairs and connections to alleged Chinese spy Alice Huang. Huang resigned as CEO last month but was later reinstated by Nvidia's board, which determined his return posed no national security risk.</p>\n<p>Nvidia CEO Huang testified before Congress on chip smuggling risks but maintained his belief that Megaspeed hadn't diverted chips. The DOJ's allegations suggest otherwise, with prosecutors claiming diverted chips reached Chinese military-linked customers.</p>\n<p>DOJ charges allege coordinated effort by Megaspeed executives to divert Nvidia AI chips to China in violation of US export law.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_doj-links-megaspeed-to-alleged-nvidia_20261209_am.png",
+    "image": "images/aifeed_doj-links-megaspeed-to-alleged-nvidia_20261209_am.png",
+    "sourceUrl": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "publishedAt": "2026-12-09T13:12:29.364Z",
+    "hashtags": [
+      "Nvidia",
+      "Semiconductors",
+      "ExportControl",
+      "Cybersecurity",
+      "DOJ"
+    ],
+    "igQuestion": "Should Nvidia face stricter export oversight?",
+    "isVideo": false
+  },
+  {
     "id": "vance-says-jensen-huang-hearing-shows-20261208",
     "slug": "vance-says-jensen-huang-hearing-shows",
     "headline": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
