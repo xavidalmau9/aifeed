@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-10:2": {
-      "slug": "book-publishers-are-quietly-using-more",
-      "image": "aifeed_book-publishers-are-quietly-using-more_20261010_pm_v2.png",
-      "status": "posted",
-      "at": "2026-10-10T21:09:05.485Z",
-      "by": "github-actions"
-    },
     "2026-10-11:1": {
       "slug": "satya-nadella-says-we-should-assume",
       "image": "aifeed_satya-nadella-says-we-should-assume_20261011_am.png",
@@ -1103,6 +1096,13 @@
       "igPermalink": "https://www.instagram.com/reel/Dguq7isPseW/",
       "status": "posted",
       "at": "2026-12-09T13:20:05.794Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-09:2": {
+      "status": "claimed",
+      "at": "2026-12-09T22:06:55.300Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
