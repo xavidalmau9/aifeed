@@ -1115,8 +1115,12 @@
     "2026-12-10:2": {
       "slug": "the-malware-iran-used-to-hack",
       "image": "aifeed_the-malware-iran-used-to-hack_20261210_pm.png",
+      "reelTemplate": "v3",
+      "hookStyle": "C",
+      "igReelId": "18017772290761175",
+      "igPermalink": "https://www.instagram.com/reel/DgyNG1hTqCv/",
       "status": "posted",
-      "at": "2026-12-10T22:12:27.862Z",
+      "at": "2026-12-10T22:16:37.194Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
