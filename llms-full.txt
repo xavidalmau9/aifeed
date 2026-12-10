@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded](https://aifeed.run/news/the-malware-iran-used-to-hack/) — Researchers identified Turntag, likely AI-coded malware used by Iranian hackers to disrupt over 100 US water utilities in July attacks.
 - [Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips](https://aifeed.run/news/former-supermicro-sales-director-sues-alleging/) — Former Supermicro sales director Joshua Brown sued the company and CEO, alleging retaliation for flagging a potential Nvidia chip export violation to China.
 - ['Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks](https://aifeed.run/news/machinespeed-defense-fbi-warns-hackers-can/) — FBI warns AI-powered cyberattacks using ARTEX now complete in under three hours, forcing organizations to adopt machine-speed defenses.
 - [DOJ links Megaspeed to alleged Nvidia chip smuggling](https://aifeed.run/news/doj-links-megaspeed-to-alleged-nvidia/) — DOJ unseals indictment alleging Megaspeed executives coordinated Nvidia GPU shipments to China, violating US export laws.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [Nvidia fallout: Commerce targets loophole for China's data center use](https://aifeed.run/news/nvidia-fallout-commerce-targets-loophole-for/) — Commerce Department closed export loophole allowing Chinese companies to lease Nvidia chips through third-country data centers.
 - [Nvidia warns chip buyers of legal risks tied to China AI access, sources tell CNBC](https://aifeed.run/news/nvidia-warns-chip-buyers-of-legal/) — Nvidia warned customers that proposed RASA legislation could expose both companies to legal action over Chinese AI chip access through cloud services.
 - [AI is reshaping banking jobs – but its ability to drive profits remains unclear](https://aifeed.run/news/ai-is-reshaping-banking-jobs-but/) — European banks are deploying AI to automate routine work and cut jobs, but evidence of revenue growth remains unclear.
-- [28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?](https://aifeed.run/news/28-zeroday-findings-in-under-two/) — VicOne identified 28 zero-day vulnerabilities in Physical AI tools from Google, NVIDIA, Meta using AI-assisted research in under two days.
