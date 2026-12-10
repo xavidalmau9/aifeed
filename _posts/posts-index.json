@@ -1,5 +1,26 @@
 [
   {
+    "id": "the-malware-iran-used-to-hack-20261210",
+    "slug": "the-malware-iran-used-to-hack",
+    "headline": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+    "summary": "Researchers identified Turntag, likely AI-coded malware used by Iranian hackers to disrupt over 100 US water utilities in July attacks.",
+    "body": "<p>Dragos researchers revealed Turntag, malware used in July cyberattacks targeting over 100 water utilities across at least nine US states. The US government attributed the attacks to Iranian state-sponsored hackers. The malware changed configurations on more than 300 programmable logic controllers sold by Rockwell Automation and found in water, oil, gas, and manufacturing sites.</p>\n<p>Turntag was built in Python using an open-source code library for industrial control systems called Pylogic. Researchers believe its scripts were likely written partly with AI based on commenting style. Despite being far from sophisticated, the tool demonstrated that adversaries with little skill or process knowledge could successfully target hundreds of devices.</p>\n<p>The malware was designed to cause physical disruption by changing equipment values, switching pump and valve settings, turning off alarms, and triggering false alarms. The hackers used a crude approach apparently meant to maximize scale rather than customize effects for specific targets, indiscriminately changing controller configurations across exposed systems.</p>\n<p>While most attacks had minimal consequences, one plant was taken fully offline and a Georgia water utility experienced water pressure loss, creating contamination risk. Researchers identified two waves of attacks: a lockout wave using open-source tools to cut operator access, followed by a second wave using Turntag to send disruptive commands to PLCs.</p>\n<p>The discovery highlights how low barriers to entry have become for adversaries to attack critical infrastructure at scale, particularly when AI tools assist in malware creation. This represents the largest-scale state-sponsored hacking campaign against US industrial control systems in critical infrastructure.</p>\n<p>AI-assisted malware creation enables low-skill adversaries to launch massive attacks on critical infrastructure with minimal technical knowledge.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_the-malware-iran-used-to-hack_20261210_pm.png",
+    "image": "images/aifeed_the-malware-iran-used-to-hack_20261210_pm.png",
+    "sourceUrl": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+    "publishedAt": "2026-12-10T22:07:34.500Z",
+    "hashtags": [
+      "Cybersecurity",
+      "CriticalInfrastructure",
+      "Malware",
+      "Iran",
+      "WaterUtilities"
+    ],
+    "igQuestion": "Should AI coding tools require safeguards?",
+    "isVideo": false
+  },
+  {
     "id": "former-supermicro-sales-director-sues-alleging-20261210",
     "slug": "former-supermicro-sales-director-sues-alleging",
     "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
