@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-11:2": {
-      "slug": "hollywood-takes-on-zuckerberg-musk-and",
-      "image": "aifeed_hollywood-takes-on-zuckerberg-musk-and_20261011_pm.png",
-      "status": "posted",
-      "at": "2026-10-11T21:11:28.681Z",
-      "by": "github-actions"
-    },
     "2026-10-12:1": {
       "slug": "intel-broadcom-ceos-warn-capital-crunch",
       "image": "aifeed_intel-broadcom-ceos-warn-capital-crunch_20261012_am.png",
@@ -1115,6 +1108,13 @@
       "igPermalink": "https://www.instagram.com/reel/DgxPZZSyZVl/",
       "status": "posted",
       "at": "2026-12-10T13:17:15.345Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-10:2": {
+      "status": "claimed",
+      "at": "2026-12-10T22:04:56.998Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
