@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-10T13:08:02.457Z",
+      "date": "2026-12-10",
+      "slot": 1,
+      "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "canonUrl": "cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "slug": "former-supermicro-sales-director-sues-alleging",
+      "image": "aifeed_former-supermicro-sales-director-sues-alleging_20261210_am.png",
+      "photo": {
+        "dhash": "64644696e6e7e66c",
+        "phash": "817fcaf0c3a9151d",
+        "hist": [
+          58,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          27,
+          0,
+          0,
+          0,
+          21,
+          85,
+          3,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          20,
+          133,
+          13,
+          0,
+          0,
+          31,
+          301,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          65,
+          0,
+          0,
+          0,
+          163,
+          63,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "url": "https://image.cnbcfm.com/api/v1/image/108073888-17338500512024-12-10t145431z_1319367412_rc2embam2lke_rtrmadp_0_reuters-next.jpeg?v=1733850408&w=1920&h=1080",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-09T22:09:03.191Z",
       "date": "2026-12-09",
       "slot": 2,
@@ -9420,68 +9502,6 @@
     }
   ],
   "rankings": {
-    "2026-11-24": [
-      {
-        "rank": 1,
-        "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit"
-      },
-      {
-        "rank": 2,
-        "title": "States Sue SpaceX Over Grok Deepfakes",
-        "canonUrl": "wired.com/story/states-sue-spacex-over-grok-deepfakes"
-      },
-      {
-        "rank": 3,
-        "title": "SpaceX Sued by 2 States Over Grok’s Sexualized Images of Women and Children",
-        "canonUrl": "cnet.com/tech/services-and-software/oregon-virginia-sue-spacex-grok-ai-images"
-      },
-      {
-        "rank": 4,
-        "title": "U.S. adds Megaspeed to trade blacklist over export control concerns amid Nvidia controversy",
-        "canonUrl": "cnbc.com/2026/11/24/us-adds-megaspeed-to-trade-blacklist-over-export-control-concerns-.html"
-      },
-      {
-        "rank": 5,
-        "title": "U.S. probes Megaspeed, Alice Huang as new figure emerges in Nvidia chip case",
-        "canonUrl": "cnbc.com/2026/11/23/nvidia-megaspeed-chipmaker-us.html"
-      },
-      {
-        "rank": 6,
-        "title": "Can AI plan terrorist attacks? The US tested ChatGPT, Claude, Gemini, and Grok",
-        "canonUrl": "zdnet.com/innovation/ai-chatbots-terrorist-attack-plans-us-government-test"
-      },
-      {
-        "rank": 7,
-        "title": "Congress shreds Nvidia's 'outrageous' decision to bring back Huang: 'Failure of character'",
-        "canonUrl": "cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html"
-      },
-      {
-        "rank": 8,
-        "title": "Signal joins United Airlines, banks in limiting AI agents over customer risks",
-        "canonUrl": "cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html"
-      },
-      {
-        "rank": 9,
-        "title": "CNBC's The China Connection newsletter: AI race spreads from robots to smartphones",
-        "canonUrl": "cnbc.com/2026/11/23/cnbcs-the-china-connection-newsletter-ai-race-spreads-to-smartphones.html"
-      },
-      {
-        "rank": 10,
-        "title": "Data centers are getting their own natural gas power plants",
-        "canonUrl": "technologyreview.com/2026/11/24/1149622/data-centers-natural-gas"
-      },
-      {
-        "rank": 11,
-        "title": "Why Does Voice AI Still Struggle With Kenyans’ Speech?",
-        "canonUrl": "spectrum.ieee.org/swahili-speech-recognition"
-      },
-      {
-        "rank": 12,
-        "title": "AI Solved Math’s Most Famous Problem. Now Humans Are Struggling to Understand It",
-        "canonUrl": "wired.com/story/ai-solved-maths-most-famous-problem"
-      }
-    ],
     "2026-11-25": [
       {
         "rank": 1,
@@ -10186,6 +10206,68 @@
         "rank": 12,
         "title": "Some businesses simply can’t stop a compromised agent, report finds",
         "canonUrl": "zdnet.com/business/agent-security-business-risks-rsa-survey"
+      }
+    ],
+    "2026-12-10": [
+      {
+        "rank": 1,
+        "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+        "canonUrl": "cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+      },
+      {
+        "rank": 2,
+        "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+        "canonUrl": "wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded"
+      },
+      {
+        "rank": 3,
+        "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+        "canonUrl": "cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html"
+      },
+      {
+        "rank": 4,
+        "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+        "canonUrl": "cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+      },
+      {
+        "rank": 5,
+        "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+        "canonUrl": "cnbc.com/2026/12/10/china-us-ai-race-costs.html"
+      },
+      {
+        "rank": 6,
+        "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+        "canonUrl": "cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html"
+      },
+      {
+        "rank": 7,
+        "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+        "canonUrl": "engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction"
+      },
+      {
+        "rank": 8,
+        "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+        "canonUrl": "cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
+      },
+      {
+        "rank": 9,
+        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+      },
+      {
+        "rank": 10,
+        "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+        "canonUrl": "engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp"
+      },
+      {
+        "rank": 11,
+        "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+        "canonUrl": "wired.com/story/openai-power-users-water-and-energy-use"
+      },
+      {
+        "rank": 12,
+        "title": "Colossus 2 Data Center Air Pollution Is Detectable From Space, Says New Study",
+        "canonUrl": "cnet.com/tech/services-and-software/data-center-air-pollution-detected-from-space-study"
       }
     ]
   }

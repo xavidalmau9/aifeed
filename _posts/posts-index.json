@@ -1,5 +1,26 @@
 [
   {
+    "id": "former-supermicro-sales-director-sues-alleging-20261210",
+    "slug": "former-supermicro-sales-director-sues-alleging",
+    "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+    "summary": "Former Supermicro sales director Joshua Brown sued the company and CEO, alleging retaliation for flagging a potential Nvidia chip export violation to China.",
+    "body": "<p>**Former Supermicro sales director sues after allegedly being fired for flagging an export violation involving Nvidia chips and a Chinese university.**</p>\n<p>Joshua Brown, who joined Supermicro in June 2022 and was terminated in August 2023, filed a federal lawsuit in October alleging he was retaliated against for warning executives about a deal involving Nvidia hardware delivered to the University of Science and Technology of China. Brown claims the transaction could have violated U.S. export rules, which prohibited sales of advanced Nvidia chips to China as of July 2023.</p>\n<p>Brown states he replied to a July 2023 internal sales memo touting the university deal, warning of federal restrictions and copying senior executives including CEO Charles Liang. The company later told him he was fired for poor performance, generating $11,133 against a $2 million quota. Brown disputes this, saying Supermicro restricted his access to sales tools and failed to accommodate him during cancer treatment.</p>\n<p>The lawsuit is distinct from but contextually related to federal criminal charges against Supermicro co-founder Yih-Shyan Liaw, who was charged in March with conspiring to divert servers containing Nvidia chips to China and has pleaded not guilty. Prosecutors widened the case in December with charges against Chinese executive Shuwei Shao, though that indictment does not allege the university sale mentioned in Brown's suit.</p>\n<p>Supermicro and Liang moved to dismiss the lawsuit in November, with their lawyers arguing the firing was lawful and that federal whistleblower protections do not cover complaints about commercial deals. In a December reply, defendants stated the university transaction never occurred. Brown's attorney wrote to Supermicro in February 2025 alleging retaliation, and Brown later met with federal investigators.</p>\n<p>The case highlights escalating U.S. export enforcement extending from chips to server racks and end users. Nvidia's general counsel told House committees in December that Nvidia has blocked several prospective Supermicro deals after investigating ultimate buyers. Industry analysts warn tighter enforcement could increase deal-clearing timelines for smaller cloud resellers and research institutions, though hyperscaler orders are likely unaffected.</p>\n<p>A former Supermicro sales director alleges he was fired for warning executives about a potential export violation involving Nvidia chips sold to a Chinese university.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_former-supermicro-sales-director-sues-alleging_20261210_am.png",
+    "image": "images/aifeed_former-supermicro-sales-director-sues-alleging_20261210_am.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+    "publishedAt": "2026-12-10T13:08:02.457Z",
+    "hashtags": [
+      "Supermicro",
+      "ExportControl",
+      "Nvidia",
+      "Retaliation",
+      "Compliance"
+    ],
+    "igQuestion": "Should companies protect employees who report export violations?",
+    "isVideo": false
+  },
+  {
     "id": "machinespeed-defense-fbi-warns-hackers-can-20261209",
     "slug": "machinespeed-defense-fbi-warns-hackers-can",
     "headline": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
