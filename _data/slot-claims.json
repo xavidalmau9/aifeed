@@ -1113,8 +1113,10 @@
       "tried": []
     },
     "2026-12-10:2": {
-      "status": "claimed",
-      "at": "2026-12-10T22:04:56.998Z",
+      "slug": "the-malware-iran-used-to-hack",
+      "image": "aifeed_the-malware-iran-used-to-hack_20261210_pm.png",
+      "status": "posted",
+      "at": "2026-12-10T22:12:27.862Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
