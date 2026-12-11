@@ -1119,10 +1119,10 @@
       "tried": []
     },
     "2026-12-11:1": {
-      "status": "released",
-      "at": "2026-12-11T13:18:01.554Z",
+      "status": "claimed",
+      "at": "2026-12-11T13:19:57.076Z",
       "by": "github-actions",
-      "attempts": 1,
+      "attempts": 2,
       "tried": [
         "cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
         "cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
