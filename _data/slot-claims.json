@@ -1127,8 +1127,12 @@
     "2026-12-11:2": {
       "slug": "elizabeth-warren-is-sharpening-her-knives",
       "image": "aifeed_elizabeth-warren-is-sharpening-her-knives_20261211_pm.png",
+      "reelTemplate": "v2",
+      "hookStyle": "C",
+      "igReelId": "18028673933940186",
+      "igPermalink": "https://www.instagram.com/reel/Dg0x6L5BzC2/",
       "status": "posted",
-      "at": "2026-12-11T22:12:08.942Z",
+      "at": "2026-12-11T22:16:19.243Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
