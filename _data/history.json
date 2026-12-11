@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-11T13:06:21.882Z",
+      "date": "2026-12-11",
+      "slot": 1,
+      "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "canonUrl": "cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "slug": "border-cybersecurity-flaws-exposed-passport-data",
+      "image": "aifeed_border-cybersecurity-flaws-exposed-passport-data_20261211_am.png",
+      "photo": {
+        "dhash": "795dfc4f0f0f0d0f",
+        "phash": "2f252f352a3b292d",
+        "hist": [
+          817,
+          0,
+          0,
+          0,
+          91,
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          48,
+          0,
+          0,
+          0,
+          13,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "url": "https://image.cnbcfm.com/api/v1/image/108221821-1762360217252-gettyimages-1212752225-006hacking-010.jpeg?v=1762360234&w=1920&h=1080",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-10T22:07:34.500Z",
       "date": "2026-12-10",
       "slot": 2,
@@ -9584,68 +9666,6 @@
     }
   ],
   "rankings": {
-    "2026-11-25": [
-      {
-        "rank": 1,
-        "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-        "canonUrl": "cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html"
-      },
-      {
-        "rank": 2,
-        "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-        "canonUrl": "wired.com/story/ai-agents-can-get-honeypotted-too-aw"
-      },
-      {
-        "rank": 3,
-        "title": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police",
-        "canonUrl": "wired.com/story/jensen-huang-nvidia-us-national-security-risks"
-      },
-      {
-        "rank": 4,
-        "title": "Op-ed: Trump’s Nvidia board intervention put a price on national security. Our adversaries will take note",
-        "canonUrl": "cnbc.com/2026/11/24/trump-nvidia-jensen-huang-national-security-china-chips.html"
-      },
-      {
-        "rank": 5,
-        "title": "Saudi national charged in OpenAI bugging to be released on $1 million bond",
-        "canonUrl": "cnbc.com/2026/11/24/openai-bugging-aflozan-release-saudi.html"
-      },
-      {
-        "rank": 6,
-        "title": "AI is straining America’s open records systems",
-        "canonUrl": "technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems"
-      },
-      {
-        "rank": 7,
-        "title": "Data centers are getting their own natural gas power plants",
-        "canonUrl": "technologyreview.com/2026/11/24/1149622/data-centers-natural-gas"
-      },
-      {
-        "rank": 8,
-        "title": "New OpenAI and Anthropic models sound alarms on safety and control, report",
-        "canonUrl": "9to5google.com/2026/11/24/openai-anthropic-new-models-safety-concerns-report"
-      },
-      {
-        "rank": 9,
-        "title": "I gave Gemini access to my Wallet, and it immediately started saving me money",
-        "canonUrl": "zdnet.com/innovation/gemini-wallet-personal-intelligence"
-      },
-      {
-        "rank": 10,
-        "title": "Tidal will start banning AI-generated music next month",
-        "canonUrl": "theverge.com/entertainment/1041362/tidal-ai-music-ban"
-      },
-      {
-        "rank": 11,
-        "title": "AI may soon change what it means to be a theoretical physicist",
-        "canonUrl": "arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next"
-      },
-      {
-        "rank": 12,
-        "title": "The New York Times warns photographers not to update Photoshop over AI features",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
-      }
-    ],
     "2026-11-26": [
       {
         "rank": 1,
@@ -10350,6 +10370,68 @@
         "rank": 12,
         "title": "Colossus 2 Data Center Air Pollution Is Detectable From Space, Says New Study",
         "canonUrl": "cnet.com/tech/services-and-software/data-center-air-pollution-detected-from-space-study"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "rank": 1,
+        "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+        "canonUrl": "cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
+      },
+      {
+        "rank": 2,
+        "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+        "canonUrl": "wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee"
+      },
+      {
+        "rank": 3,
+        "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+        "canonUrl": "wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model"
+      },
+      {
+        "rank": 4,
+        "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+        "canonUrl": "cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+      },
+      {
+        "rank": 5,
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "canonUrl": "theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+      },
+      {
+        "rank": 6,
+        "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+        "canonUrl": "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china"
+      },
+      {
+        "rank": 7,
+        "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+        "canonUrl": "cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+      },
+      {
+        "rank": 8,
+        "title": "Elizabeth Warren is sharpening her knives for AI industry",
+        "canonUrl": "theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+      },
+      {
+        "rank": 9,
+        "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+        "canonUrl": "cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
+      },
+      {
+        "rank": 10,
+        "title": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
+        "canonUrl": "9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music"
+      },
+      {
+        "rank": 11,
+        "title": "After outcry, Chamberlain decides it doesn’t own your data",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+      },
+      {
+        "rank": 12,
+        "title": "ChatGPT users can book doctor appointments through the app now – how it works",
+        "canonUrl": "zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration"
       }
     ]
   }

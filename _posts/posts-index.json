@@ -1,5 +1,26 @@
 [
   {
+    "id": "border-cybersecurity-flaws-exposed-passport-data-20261211",
+    "slug": "border-cybersecurity-flaws-exposed-passport-data",
+    "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+    "summary": "Security researcher found flaws in six nations' border systems exposing passport data of Altman, Gates and royals.",
+    "body": "<p>Security flaws in six nations' border systems exposed passport data of Sam Altman and Bill Gates</p>\n<p>Independent security researcher Eaton Zveare discovered vulnerabilities in international border-control systems in Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana that exposed passport scans, biometric data and travel records of dozens of high-profile individuals. The exposed people included OpenAI CEO Sam Altman, Microsoft co-founder Bill Gates and European royals.</p>\n<p>Zveare identified flaws enabling him to hack government back-office administrative portals and access non-public records. He claimed to have been able to approve or deny visa applications, modify visa fees and durations, and manage deportation applications in some cases.</p>\n<p>The vulnerabilities represent long-standing cybersecurity issues, according to Rik Ferguson, vice president of security intelligence at Rapid7 and special advisor to Europol's European Cyber Crime Centre. The systems critical to national security had basic flaws in user identity verification and access control.</p>\n<p>Zveare used purely manual techniques taking months to complete his research, but told the BBC that AI could have accomplished the same work in under a day. He avoided using AI fearing accidental alteration of live immigration records, but noted attackers with criminal or espionage goals would have no such reservations.</p>\n<p>Nigeria was most heavily impacted, with Zveare gaining extensive access to systems processing 830,000 international passport applications across 54 countries and embassies. All identified vulnerabilities were fixed after disclosure to authorities, and findings were presented at Black Hat Europe.</p>\n<p>Border system flaws exposed sensitive passport and biometric data of high-profile individuals across six nations.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_border-cybersecurity-flaws-exposed-passport-data_20261211_am.png",
+    "image": "images/aifeed_border-cybersecurity-flaws-exposed-passport-data_20261211_am.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+    "publishedAt": "2026-12-11T13:06:21.882Z",
+    "hashtags": [
+      "Cybersecurity",
+      "DataBreach",
+      "BorderSecurity",
+      "CNBC",
+      "Hacking"
+    ],
+    "igQuestion": "Should this researcher face legal consequences for exposing the flaws?",
+    "isVideo": false
+  },
+  {
     "id": "the-malware-iran-used-to-hack-20261210",
     "slug": "the-malware-iran-used-to-hack",
     "headline": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
