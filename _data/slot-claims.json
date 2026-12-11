@@ -1119,11 +1119,17 @@
       "tried": []
     },
     "2026-12-11:1": {
-      "status": "claimed",
-      "at": "2026-12-11T13:04:43.000Z",
+      "status": "released",
+      "at": "2026-12-11T13:18:01.554Z",
       "by": "github-actions",
       "attempts": 1,
-      "tried": []
+      "tried": [
+        "cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+        "cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+        "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
+        "cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+        "theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+      ]
     }
   }
 }
