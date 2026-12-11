@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-11T13:22:01.625Z",
+      "date": "2026-12-11",
+      "slot": 1,
+      "headline": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
+      "canonUrl": "9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music",
+      "url": "https://9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music/",
+      "slug": "youtube-is-making-aigenerated-music-ineligible",
+      "image": "aifeed_youtube-is-making-aigenerated-music-ineligible_20261211_am.png",
+      "photo": {
+        "dhash": "2fc2f220dedafe07",
+        "phash": "9c9ce1dcec7406e1",
+        "hist": [
+          55,
+          3,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          22,
+          26,
+          7,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          40,
+          2,
+          0,
+          1,
+          41,
+          37,
+          21,
+          0,
+          0,
+          2,
+          18,
+          0,
+          5,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          4,
+          4,
+          0,
+          0,
+          0,
+          702
+        ],
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/youtube-app-redesign-subs.jpg?quality=82&strip=all&resize=1200,628",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-10T22:07:34.500Z",
       "date": "2026-12-10",
       "slot": 2,
@@ -10293,13 +10375,13 @@
     "2026-12-11": [
       {
         "rank": 1,
-        "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-        "canonUrl": "cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
+        "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+        "canonUrl": "wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee"
       },
       {
         "rank": 2,
-        "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-        "canonUrl": "wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee"
+        "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+        "canonUrl": "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china"
       },
       {
         "rank": 3,
@@ -10308,8 +10390,8 @@
       },
       {
         "rank": 4,
-        "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-        "canonUrl": "cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+        "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+        "canonUrl": "cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
       },
       {
         "rank": 5,
@@ -10318,38 +10400,38 @@
       },
       {
         "rank": 6,
-        "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-        "canonUrl": "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china"
-      },
-      {
-        "rank": 7,
-        "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-        "canonUrl": "cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
-      },
-      {
-        "rank": 8,
         "title": "Elizabeth Warren is sharpening her knives for AI industry",
         "canonUrl": "theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
       },
       {
-        "rank": 9,
-        "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-        "canonUrl": "cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
-      },
-      {
-        "rank": 10,
+        "rank": 7,
         "title": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
         "canonUrl": "9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music"
       },
       {
+        "rank": 8,
+        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "canonUrl": "technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping"
+      },
+      {
+        "rank": 9,
+        "title": "ChatGPT users can book doctor appointments through the app now – how it works",
+        "canonUrl": "zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration"
+      },
+      {
+        "rank": 10,
+        "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+        "canonUrl": "cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+      },
+      {
         "rank": 11,
-        "title": "After outcry, Chamberlain decides it doesn’t own your data",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+        "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+        "canonUrl": "wired.com/story/great-the-robots-are-speaking-in-tongues-now"
       },
       {
         "rank": 12,
-        "title": "ChatGPT users can book doctor appointments through the app now – how it works",
-        "canonUrl": "zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration"
+        "title": "After outcry, Chamberlain decides it doesn’t own your data",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
       }
     ]
   }

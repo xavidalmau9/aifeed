@@ -1,5 +1,26 @@
 [
   {
+    "id": "youtube-is-making-aigenerated-music-ineligible-20261211",
+    "slug": "youtube-is-making-aigenerated-music-ineligible",
+    "headline": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
+    "summary": "YouTube is demonetizing AI-generated music from subscription payouts and rolling out voice detection to prevent artist deepfakes.",
+    "body": "<p>YouTube demonetizes AI-generated music and deploys voice likeness detection to prevent deepfakes.</p>\n<p>YouTube plans to exclude AI-generated music from subscription payouts on YouTube and YouTube Music, affecting all channels currently receiving revenue from Premium viewership.</p>\n<p>The platform is adding AI detection labels to the Now Playing screen to clearly identify artificially generated content. YouTube has deployed a new voice detection tool designed to identify vocals generated to sound exactly like another artist, complementing existing visual likeness detection.</p>\n<p>Both tools aim to prevent deepfakes from gaining traction on the platforms. Successful detection does not trigger automatic takedowns; artists can choose whether to request removal, but detected tracks remain blocked from monetization regardless.</p>\n<p>The voice detection tool has already begun rolling out to YouTube and YouTube Music. The monetization changes are being implemented concurrently, affecting how creators monetize AI-generated content.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_youtube-is-making-aigenerated-music-ineligible_20261211_am.png",
+    "image": "images/aifeed_youtube-is-making-aigenerated-music-ineligible_20261211_am.png",
+    "sourceUrl": "https://9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music/",
+    "publishedAt": "2026-12-11T13:22:01.625Z",
+    "hashtags": [
+      "YouTube",
+      "AIMusic",
+      "Demonetization",
+      "Deepfakes",
+      "ContentCreators"
+    ],
+    "igQuestion": "Should platforms block AI music payouts?",
+    "isVideo": false
+  },
+  {
     "id": "border-cybersecurity-flaws-exposed-passport-data-20261211",
     "slug": "border-cybersecurity-flaws-exposed-passport-data",
     "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
