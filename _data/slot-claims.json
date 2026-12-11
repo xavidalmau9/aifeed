@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-12:1": {
-      "slug": "intel-broadcom-ceos-warn-capital-crunch",
-      "image": "aifeed_intel-broadcom-ceos-warn-capital-crunch_20261012_am.png",
-      "status": "posted",
-      "at": "2026-10-12T12:17:58.564Z",
-      "by": "github-actions"
-    },
     "2026-10-12:2": {
       "slug": "world-bank-jobs-council-urges-crisisera",
       "image": "aifeed_world-bank-jobs-council-urges-crisisera_20261012_pm.png",
@@ -1121,6 +1114,13 @@
       "igPermalink": "https://www.instagram.com/reel/DgyNG1hTqCv/",
       "status": "posted",
       "at": "2026-12-10T22:16:37.194Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-11:1": {
+      "status": "claimed",
+      "at": "2026-12-11T13:04:43.000Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
