@@ -1,5 +1,26 @@
 [
   {
+    "id": "elizabeth-warren-is-sharpening-her-knives-20261211",
+    "slug": "elizabeth-warren-is-sharpening-her-knives",
+    "headline": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "summary": "Warren pledges criminal accountability and jail time for AI executives whose models harm people.",
+    "body": "<p>Warren pledges criminal accountability and jail time for AI executives whose models cause harm to people.</p>\n<p>Sen. Elizabeth Warren (D-MA), the incoming chair of the Senate Banking Committee, is positioning AI regulation and enforcement as her top agenda items. She declared at the Council on Foreign Relations that companies and executives should face serious consequences, including jail time, if their AI models cause harm to people.</p>\n<p>Warren's regulatory agenda includes establishing a new AI regulator, imposing stringent safeguards on AI development, banning self-improving models, and blocking release of new models that fail government safety standards. She plans to enforce antitrust laws against tech giants entering the AI space.</p>\n<p>Warren cautioned against letting the US-China AI race override shared interests in preventing harm from the technology. She dismissed tech executives' calls for regulation as having low credibility since they created the problems they're now offering to solve.</p>\n<p>Nvidia CEO Jensen Huang is likely Warren's first enforcement target. She alleges Huang gave inconsistent testimony to the House and Senate about chip counting and export controls, and contradicted his own general counsel's statements.</p>\n<p>While any criminal referral Warren's committee issues to the Justice Department would need DOJ follow-through, Warren emphasized the value of building a public record of accountability regardless of immediate enforcement outcomes.</p>\n<p>Warren commits to criminal liability for AI executives causing harm, targeting Nvidia's Huang for inconsistent export control testimony.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_elizabeth-warren-is-sharpening-her-knives_20261211_pm.png",
+    "image": "images/aifeed_elizabeth-warren-is-sharpening-her-knives_20261211_pm.png",
+    "sourceUrl": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "publishedAt": "2026-12-11T22:06:50.576Z",
+    "hashtags": [
+      "ElizabethWarren",
+      "AIRegulation",
+      "BankingCommittee",
+      "JensenHuang",
+      "NvidiaInvestigation"
+    ],
+    "igQuestion": "Should AI executives face jail time for harms?",
+    "isVideo": false
+  },
+  {
     "id": "youtube-is-making-aigenerated-music-ineligible-20261211",
     "slug": "youtube-is-making-aigenerated-music-ineligible",
     "headline": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
