@@ -1131,8 +1131,10 @@
       "tried": []
     },
     "2026-12-12:1": {
-      "status": "claimed",
-      "at": "2026-12-12T13:05:19.356Z",
+      "slug": "ai-security-risks-have-created-closing",
+      "image": "aifeed_ai-security-risks-have-created-closing_20261212_am.png",
+      "status": "posted",
+      "at": "2026-12-12T13:10:45.837Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
