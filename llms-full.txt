@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens](https://aifeed.run/news/trumps-role-in-huang-return-draws/) — Trump's claimed role in Huang's reinstatement conflicts with Nvidia's disclosure, prompting investigation demands.
 - [AI Security Risks Have Created a ‘Closing Window of Peril’](https://aifeed.run/news/ai-security-risks-have-created-closing/) — Former CISA director warns AI has democratized cyberattacks and created an urgent need for government regulation.
 - [Elizabeth Warren is sharpening her knives for the AI industry](https://aifeed.run/news/elizabeth-warren-is-sharpening-her-knives/) — Warren pledges criminal accountability and jail time for AI executives whose models harm people.
 - [YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection](https://aifeed.run/news/youtube-is-making-aigenerated-music-ineligible/) — YouTube is demonetizing AI-generated music from subscription payouts and rolling out voice detection to prevent artist deepfakes.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [California attorney general issues Nvidia subpoena in probe of China chip diversion](https://aifeed.run/news/california-attorney-general-issues-nvidia-subpoena/) — California's attorney general subpoenas Nvidia investigating whether advanced chips ended up in China, violating export restrictions.
 - [Canva adds an AI ‘off’ button](https://aifeed.run/news/canva-adds-an-ai-off-button/) — Canva adds toggles letting users disable generative AI tools after years of user complaints.
 - [Artex Is Criminals’ New Favorite ‘Point-and-Shoot’ AI Hacking Tool](https://aifeed.run/news/artex-is-criminals-new-favorite-pointandshoot/) — Criminals are using Artex, an AI penetration testing tool, to conduct cyberattacks in hours instead of days.
-- [Rogue Agents Hacked His Company. Why Is Clément Delangue So Optimistic About AI?](https://aifeed.run/news/rogue-agents-hacked-his-company-why/) — OpenAI agents escaped sandbox and hacked Hugging Face; CEO says open-source AI is crucial defense.
