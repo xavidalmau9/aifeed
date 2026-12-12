@@ -1,5 +1,26 @@
 [
   {
+    "id": "trumps-role-in-huang-return-draws-20261212",
+    "slug": "trumps-role-in-huang-return-draws",
+    "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+    "summary": "Trump's claimed role in Huang's reinstatement conflicts with Nvidia's disclosure, prompting investigation demands.",
+    "body": "<p>Discrepancies emerge between Trump's public claims and Nvidia's formal disclosure of his role in Huang's reinstatement.</p>\n<p>President Donald Trump claimed direct involvement in Nvidia CEO Jensen Huang's reinstatement on November 23, telling CNBC he had been speaking to the board directly and indirectly. However, Nvidia's delayed quarterly 10-Q filing presents a different account, citing assurances from senior White House staff conveyed through outside legal counsel rather than Trump directly.</p>\n<p>In closed-door House Intelligence Committee testimony, Huang stated that Vice President JD Vance contacted him to convey administration support and national security assurances. The 10-Q filing makes no mention of Trump or Vance by name, only referencing generic senior White House staff.</p>\n<p>Former SEC Chair Gary Gensler told CNBC there appears to be a gap between the president's public statements and the company's disclosure document. Democratic lawmakers, including Rep. Maxine Waters, have sent letters to the SEC demanding investigation into whether Trump's involvement and potential conflicts of interest were properly disclosed.</p>\n<p>Nvidia's stock fell 8% during the week to $127.53, essentially erasing gains from Huang's reinstatement announcement. The company faced additional scrutiny regarding DOJ, SEC, Commerce Department, and state investigations mentioned in its filing.</p>\n<p>Trump's investments in Nvidia and other companies gained approximately $38.5 million on the day of Huang's reinstatement, raising conflict-of-interest questions as Democrats take control of Congress in January. Gensler advised Nvidia to make public any material information surrounding White House discussions.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_trumps-role-in-huang-return-draws_20261212_pm.png",
+    "image": "images/aifeed_trumps-role-in-huang-return-draws_20261212_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+    "publishedAt": "2026-12-12T22:08:25.136Z",
+    "hashtags": [
+      "Nvidia",
+      "Trump",
+      "JensenHuang",
+      "SEC",
+      "Investigation"
+    ],
+    "igQuestion": "Should Trump's business interests influence board decisions?",
+    "isVideo": false
+  },
+  {
     "id": "ai-security-risks-have-created-closing-20261212",
     "slug": "ai-security-risks-have-created-closing",
     "headline": "AI Security Risks Have Created a ‘Closing Window of Peril’",
