@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-12T13:07:04.991Z",
+      "date": "2026-12-12",
+      "slot": 1,
+      "headline": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "canonUrl": "wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "slug": "ai-security-risks-have-created-closing",
+      "image": "aifeed_ai-security-risks-have-created-closing_20261212_am.png",
+      "photo": {
+        "dhash": "0307e6b733d3cf03",
+        "phash": "c86642b3bf3f8a41",
+        "hist": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          59,
+          17,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          182,
+          20,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          706
+        ],
+        "url": "https://live.staticflickr.com/3679/13856199984_4667251db8_b.jpg",
+        "via": "Openverse photo"
+      }
+    },
+    {
       "postedAt": "2026-12-11T22:06:50.576Z",
       "date": "2026-12-11",
       "slot": 2,
@@ -9748,68 +9830,6 @@
     }
   ],
   "rankings": {
-    "2026-11-26": [
-      {
-        "rank": 1,
-        "title": "New York state bans AI chatbot toys for kids",
-        "canonUrl": "engadget.com/2328996/new-york-state-bans-ai-chatbot-toys-for-kids"
-      },
-      {
-        "rank": 2,
-        "title": "Apple pulls popular Chinese AI chatbot from the App Store amid child safety concerns",
-        "canonUrl": "9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns"
-      },
-      {
-        "rank": 3,
-        "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-        "canonUrl": "theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
-      },
-      {
-        "rank": 4,
-        "title": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites",
-        "canonUrl": "cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
-      },
-      {
-        "rank": 5,
-        "title": "S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk",
-        "canonUrl": "cnbc.com/2026/11/26/nvidia-market-governance-risk.html"
-      },
-      {
-        "rank": 6,
-        "title": "AI debt worries grow as Nvidia rebound masks Big Tech spending squeeze",
-        "canonUrl": "cnbc.com/2026/11/25/ai-debt-big-tech-spending-nvidia.html"
-      },
-      {
-        "rank": 7,
-        "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-        "canonUrl": "wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains"
-      },
-      {
-        "rank": 8,
-        "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-        "canonUrl": "theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
-      },
-      {
-        "rank": 9,
-        "title": "AI is straining America’s open records systems",
-        "canonUrl": "technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems"
-      },
-      {
-        "rank": 10,
-        "title": "Gen Z is the least interested in AI at work – and it’s not even close",
-        "canonUrl": "zdnet.com/innovation/gen-z-employees-ai-survey"
-      },
-      {
-        "rank": 11,
-        "title": "The Character․AI mess underlines the importance of Apple’s approach to AI privacy",
-        "canonUrl": "9to5mac.com/2026/11/26/the-character%e2%80%a4ai-mess-underlines-the-importance-of-apples-approach-to-ai-privacy"
-      },
-      {
-        "rank": 12,
-        "title": "Tidal Will Reject and Remove Music That Is 100% AI",
-        "canonUrl": "cnet.com/tech/services-and-software/tidal-banning-ai-music-2"
-      }
-    ],
     "2026-11-27": [
       {
         "rank": 1,
@@ -10514,6 +10534,58 @@
         "rank": 12,
         "title": "After outcry, Chamberlain decides it doesn’t own your data",
         "canonUrl": "theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "rank": 1,
+        "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+        "canonUrl": "cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
+      },
+      {
+        "rank": 2,
+        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+        "canonUrl": "wired.com/story/kernel-panic-jen-easterly-ai-encryption-security"
+      },
+      {
+        "rank": 3,
+        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "canonUrl": "cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+      },
+      {
+        "rank": 4,
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "canonUrl": "wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on"
+      },
+      {
+        "rank": 5,
+        "title": "Meta Will Start Blocking AI Agents From WhatsApp",
+        "canonUrl": "cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp"
+      },
+      {
+        "rank": 6,
+        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "canonUrl": "technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping"
+      },
+      {
+        "rank": 7,
+        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+        "canonUrl": "cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
+      },
+      {
+        "rank": 8,
+        "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
+        "canonUrl": "zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit"
+      },
+      {
+        "rank": 9,
+        "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+        "canonUrl": "cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+      },
+      {
+        "rank": 10,
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
       }
     ]
   }

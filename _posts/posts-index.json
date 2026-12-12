@@ -1,5 +1,26 @@
 [
   {
+    "id": "ai-security-risks-have-created-closing-20261212",
+    "slug": "ai-security-risks-have-created-closing",
+    "headline": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "summary": "Former CISA director warns AI has democratized cyberattacks and created an urgent need for government regulation.",
+    "body": "<p>Former CISA director warns we're in a closing window of peril as AI democratizes cyberattacks.</p>\n<p>Jen Easterly, former director of the Cybersecurity and Infrastructure Security Agency (CISA), told WIRED that artificial intelligence has fundamentally changed the cyber threat landscape. She described the current moment as a closing window of peril, warning that AI capabilities have democratized the ability to conduct cyber operations.</p>\n<p>Easterly explained that while fragile infrastructure vulnerabilities have existed for decades, AI has illuminated and enabled exploitation of these flaws at scale. She said cyber defenders face more intense pressure than ever before, as everyone must race to patch systems against AI-powered attacks.</p>\n<p>She emphasized that major AI companies acknowledge they can make capabilities more powerful but don't know how to make them safer. Easterly reframed this as a product safety issue, arguing that companies must be required to create safe products, not merely encouraged to be good corporate citizens.</p>\n<p>Easterly noted that over the next two years, continued disruption will likely stem from the collision of AI-powered capabilities with aging critical infrastructure. However, she expressed cautious optimism that less-than-catastrophic incidents are already changing organizational mindsets about modernization and resilience.</p>\n<p>She argued that binding AI regulation is necessary but currently absent in the United States, and that political will to instantiate regulation remains the missing piece in addressing national security risks.</p>\n<p>Former CISA chief warns AI has democratized cyber threats, creating urgent need for government regulation and product safety requirements.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_ai-security-risks-have-created-closing_20261212_am.png",
+    "image": "images/aifeed_ai-security-risks-have-created-closing_20261212_am.png",
+    "sourceUrl": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "publishedAt": "2026-12-12T13:07:04.991Z",
+    "hashtags": [
+      "CISA",
+      "Cybersecurity",
+      "AIRegulation",
+      "CriticalInfrastructure",
+      "JenEasterly"
+    ],
+    "igQuestion": "Who should ensure AI is safe, companies or government?",
+    "isVideo": false
+  },
+  {
     "id": "elizabeth-warren-is-sharpening-her-knives-20261211",
     "slug": "elizabeth-warren-is-sharpening-her-knives",
     "headline": "Elizabeth Warren is sharpening her knives for the AI industry",
