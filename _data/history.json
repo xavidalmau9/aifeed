@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-13T13:07:28.828Z",
+      "date": "2026-12-13",
+      "slot": 1,
+      "headline": "OpenAI’s new water and power numbers are missing the big picture",
+      "canonUrl": "theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "slug": "openais-new-water-and-power-numbers",
+      "image": "aifeed_openais-new-water-and-power-numbers_20261213_am.png",
+      "photo": {
+        "dhash": "e9c3ece8e06478b9",
+        "phash": "0f471cc4b80caff9",
+        "hist": [
+          257,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          3,
+          84,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          9,
+          0,
+          0,
+          0,
+          3,
+          237,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          34,
+          3,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          355
+        ],
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-12T22:08:25.136Z",
       "date": "2026-12-12",
       "slot": 2,
@@ -9912,58 +9994,6 @@
     }
   ],
   "rankings": {
-    "2026-11-27": [
-      {
-        "rank": 1,
-        "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-        "canonUrl": "cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
-      },
-      {
-        "rank": 2,
-        "title": "NVIDIA reportedly halts AI chip shipments to Southeast Asia",
-        "canonUrl": "engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia"
-      },
-      {
-        "rank": 3,
-        "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-        "canonUrl": "theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
-      },
-      {
-        "rank": 4,
-        "title": "Man sentenced to 47 months in prison after using AI to impersonate streamer N3on",
-        "canonUrl": "engadget.com/2329150/man-sentenced-to-47-month-prison-sentence-after-using-ai-impersonate-streamer"
-      },
-      {
-        "rank": 5,
-        "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
-        "canonUrl": "cnbc.com/2026/11/27/china-industrial-profits-october.html"
-      },
-      {
-        "rank": 6,
-        "title": "Tech German software major SAP is reportedly weighing cutting at least 10,000 jobs in AI push",
-        "canonUrl": "cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
-      },
-      {
-        "rank": 7,
-        "title": "SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center",
-        "canonUrl": "engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center"
-      },
-      {
-        "rank": 8,
-        "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-        "canonUrl": "wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains"
-      },
-      {
-        "rank": 9,
-        "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-        "canonUrl": "wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light"
-      },
-      {
-        "rank": 10,
-        "title": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
-        "canonUrl": "cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html"
-      }
-    ],
     "2026-11-28": [
       {
         "rank": 1,
@@ -10668,6 +10698,33 @@
         "rank": 10,
         "title": "Google’s SynthID Detector is checking for C2PA metadata now",
         "canonUrl": "theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      }
+    ],
+    "2026-12-13": [
+      {
+        "rank": 1,
+        "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+        "canonUrl": "spectrum.ieee.org/ai-model-forensics-chip-origins"
+      },
+      {
+        "rank": 2,
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      },
+      {
+        "rank": 3,
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "canonUrl": "wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on"
+      },
+      {
+        "rank": 4,
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "canonUrl": "theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      },
+      {
+        "rank": 5,
+        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+        "canonUrl": "cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
       }
     ]
   }

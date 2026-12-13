@@ -1,5 +1,26 @@
 [
   {
+    "id": "openais-new-water-and-power-numbers-20261213",
+    "slug": "openais-new-water-and-power-numbers",
+    "headline": "OpenAI’s new water and power numbers are missing the big picture",
+    "summary": "OpenAI's per-query energy metrics exclude training, manufacturing, and local community impacts of data centers.",
+    "body": "<p>**OpenAI's per-query energy metrics exclude training, manufacturing, and local community impacts of data centers.**</p>\n<p>OpenAI published new data on environmental impact, revealing that a single ChatGPT query uses a median 0.33 watt-hours of energy — roughly 15 seconds of television — and 0.002 milliliters of water, comparable to a sesame seed. However, the company's own disclosures highlight critical gaps: these measurements exclude electricity used to train AI models, as well as the environmental cost of manufacturing chips and building data centers themselves.</p>\n<p>The per-query focus obscures the scale of hyperscale facilities, which may demand as much electricity as several cities and contain hundreds of thousands of GPUs. Training AI models often accounts for the bulk of aggregate power consumption at these facilities. OpenAI conducted a separate analysis of energy required to pretrain 'one recent flagship model,' finding 2.43 watt-hours per query, but excluded this from headline numbers.</p>\n<p>Beyond raw electricity consumption, AI training poses unique challenges to power grids because it involves rapid fluctuations as GPUs oscillate between high and low-power phases. Utility-scale power plants struggle to respond to these swings, so the data center industry increasingly uses inefficient gas turbines or reciprocating engines that can ramp up and down quickly. This trade-off is more polluting: a recent MIT study found gas turbines powering xAI's Colossus 2 data center in Memphis created enough smog-forming NOx pollution to be detected by satellite, prompting an NAACP lawsuit.</p>\n<p>Water issues are particularly hyperlocal and difficult to assess at aggregate levels. OpenAI includes water used to generate electricity for data centers, while other companies omit such figures despite water consumption from electricity often exceeding direct cooling water use. A majority of new data centers are built in rural areas, which creates specific challenges for small community water systems. Data center water demand can spike suddenly during high temperatures, placing pressure on utilities already struggling to serve communities.</p>\n<p>OpenAI states it rents compute capacity rather than building its own data centers, which explains the lack of community-level data it currently possesses. For new data centers it designs, the company says 'our approach to water reflects local conditions' and has pledged to share information about water and electricity use at future facilities it owns and operates. The company notes it already pays for 'grid upgrades and electrical service our projects need.'</p>\n<p>OpenAI's per-query energy metrics omit training and manufacturing costs while masking hyperlocal community impacts of data centers.</p>",
+    "category": "Research",
+    "imageUrl": "https://aifeed.run/images/aifeed_openais-new-water-and-power-numbers_20261213_am.png",
+    "image": "images/aifeed_openais-new-water-and-power-numbers_20261213_am.png",
+    "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "publishedAt": "2026-12-13T13:07:28.828Z",
+    "hashtags": [
+      "OpenAI",
+      "EnergyImpact",
+      "DataCenters",
+      "Sustainability",
+      "ChatGPT"
+    ],
+    "igQuestion": "Should companies report community-level impact instead?",
+    "isVideo": false
+  },
+  {
     "id": "trumps-role-in-huang-return-draws-20261212",
     "slug": "trumps-role-in-huang-return-draws",
     "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
