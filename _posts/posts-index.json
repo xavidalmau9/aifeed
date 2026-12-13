@@ -1,5 +1,26 @@
 [
   {
+    "id": "forensic-analysis-reveals-chip-origins-of-20261213",
+    "slug": "forensic-analysis-reveals-chip-origins-of",
+    "headline": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
+    "summary": "Forensic analysis suggests Chinese AI models may have been trained on advanced Nvidia chips, detectable from parameter weight signatures.",
+    "body": "<p>**Analysis suggests chip signatures in model weights may reveal training hardware origins.**</p>\n<p>Researcher Will DePue conducted a November forensic analysis using parameter weights from open-weight AI models to infer which chips they may have been trained on. He concluded that four Chinese companies — DeepSeek, Moonshot AI, MiniMax, and Ant Group — used advanced Nvidia chips. The Institute for Progress and independent researchers verified his results.</p>\n<p>AI model designers use PyTorch to initialize model weights with random numbers from a seed. Because different Nvidia chip classes have different thread counts and memory interleaving patterns, the same seed produces different distributions of initial values across architectures, potentially creating a detectable signature.</p>\n<p>Remote access to advanced Nvidia chips was legal until November's Department of Commerce restrictions. The labs could have trained their models in countries where such chips were legal, so DePue's finding documents capability rather than wrongdoing.</p>\n<p>Now that the method is public, AI labs could modify their weights to obscure training origins. Both DePue and Institute for Progress president Tim Fist say more advanced chip tracking would require arms-control-style monitoring, including satellite analysis of data centers and trade data tracking.</p>\n<p>Tim Fist called DePue's result 'an interesting result, a robust result,' noting it is 'useful to have multiple lines of evidence' of how Chinese companies may have trained open-weight AI models on U.S. hardware.</p>\n<p>Forensic analysis suggests AI model weights may carry signatures of training hardware, potentially enabling detection of chip origins across geopolitical boundaries.</p>",
+    "category": "Research",
+    "imageUrl": "https://aifeed.run/images/aifeed_forensic-analysis-reveals-chip-origins-of_20261213_pm.png",
+    "image": "images/aifeed_forensic-analysis-reveals-chip-origins-of_20261213_pm.png",
+    "sourceUrl": "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+    "publishedAt": "2026-12-13T22:08:37.529Z",
+    "hashtags": [
+      "AIChips",
+      "Forensics",
+      "DeepSeek",
+      "ExportControls",
+      "Nvidia"
+    ],
+    "igQuestion": "Should AI training be more transparent?",
+    "isVideo": false
+  },
+  {
     "id": "openais-new-water-and-power-numbers-20261213",
     "slug": "openais-new-water-and-power-numbers",
     "headline": "OpenAI’s new water and power numbers are missing the big picture",
