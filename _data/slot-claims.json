@@ -1145,8 +1145,12 @@
     "2026-12-13:1": {
       "slug": "openais-new-water-and-power-numbers",
       "image": "aifeed_openais-new-water-and-power-numbers_20261213_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "C",
+      "igReelId": "17960724390274926",
+      "igPermalink": "https://www.instagram.com/reel/Dg49kOohdWK/",
       "status": "posted",
-      "at": "2026-12-13T13:12:26.585Z",
+      "at": "2026-12-13T13:15:23.091Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
