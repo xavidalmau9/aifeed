@@ -1,5 +1,26 @@
 [
   {
+    "id": "anthropic-ceo-amodei-says-ai-technology-20261214",
+    "slug": "anthropic-ceo-amodei-says-ai-technology",
+    "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    "summary": "Anthropic CEO says tech executives underestimate AI unpredictability and need deeper safety commitment.",
+    "body": "<p>Anthropic CEO warns tech executives underestimate AI unpredictability and safety risks.</p>\n<p>Dario Amodei told CBS' '60 Minutes' that leaders from traditional tech — including Nvidia's Jensen Huang and Meta's Mark Zuckerberg — don't fully grasp how unpredictable AI systems can be. He emphasized that AI is fundamentally different from prior technologies and demands a different approach to governance and safety.</p>\n<p>Anthropic has taken concrete steps recently, expanding its cyber safeguards to prevent Claude from breaking real-world cryptography systems. The company also added safeguards to select models as researchers warn of AI's potential for catastrophic harm across multiple domains.</p>\n<p>Amodei published five principles for future AI legislation, including mandatory risk assessments for all commercial models and embedded external evaluators to verify safety practices.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_anthropic-ceo-amodei-says-ai-technology_20261214_pm.png",
+    "image": "images/aifeed_anthropic-ceo-amodei-says-ai-technology_20261214_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+    "publishedAt": "2026-12-14T22:06:57.890Z",
+    "hashtags": [
+      "Anthropic",
+      "AISafety",
+      "Regulation",
+      "DarioAmodei",
+      "TechLeadership"
+    ],
+    "igQuestion": "Should AI leaders be more worried?",
+    "isVideo": false
+  },
+  {
     "id": "ai-agents-are-handling-peoples-moneywhat-20261214",
     "slug": "ai-agents-are-handling-peoples-moneywhat",
     "headline": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
