@@ -1151,8 +1151,12 @@
     "2026-12-14:1": {
       "slug": "ai-agents-are-handling-peoples-moneywhat",
       "image": "aifeed_ai-agents-are-handling-peoples-moneywhat_20261214_am.png",
+      "reelTemplate": "v2",
+      "hookStyle": "C",
+      "igReelId": "18274554403306333",
+      "igPermalink": "https://www.instagram.com/reel/Dg7jEdvBGuX/",
       "status": "posted",
-      "at": "2026-12-14T13:16:51.279Z",
+      "at": "2026-12-14T13:21:36.267Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
