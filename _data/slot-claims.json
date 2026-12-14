@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-15:1": {
-      "slug": "nvidia-must-work-with-chinese-ai",
-      "image": "aifeed_nvidia-must-work-with-chinese-ai_20261015_am.png",
-      "status": "posted",
-      "at": "2026-10-15T12:20:19.000Z",
-      "by": "github-actions"
-    },
     "2026-10-15:2": {
       "slug": "ai-came-for-math-now-its",
       "image": "aifeed_ai-came-for-math-now-its_20261015_pm.png",
@@ -1151,6 +1144,13 @@
     "2026-12-13:2": {
       "status": "claimed",
       "at": "2026-12-13T22:06:47.715Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-14:1": {
+      "status": "claimed",
+      "at": "2026-12-14T13:10:07.403Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
