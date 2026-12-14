@@ -1,5 +1,26 @@
 [
   {
+    "id": "ai-agents-are-handling-peoples-moneywhat-20261214",
+    "slug": "ai-agents-are-handling-peoples-moneywhat",
+    "headline": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
+    "summary": "JPMorgan Chase and other banks grapple with AI agents accessing customer accounts as nearly 200,000 agent sessions emerge.",
+    "body": "<p>Nearly 200,000 AI agent sessions accessed bank accounts in just seven weeks, yet no legal framework exists for liability.</p>\n<p>JPMorgan Chase CEO Jamie Dimon announced measures to crack down on rogue AI agents accessing customer accounts during the bank's October earnings call, triggering a wave of policy updates across the financial sector. Oscilar, a startup providing agentic risk management for banks, found nearly 200,000 AI agent sessions in banking data spanning September 1 through October 22, though this represents a small portion of 53.3 million total sessions analyzed.</p>\n<p>Agents in banking already take actions on users' behalf, including accessing accounts and making payments. The fundamental problem is determining legal liability: California's consumer protection bureau is reportedly scrutinizing policies that hold consumers responsible for agents, leaving banks without clear guidance on accountability.</p>\n<p>Current authentication approaches fall short. Web Bot Auth, a standard proposed by Cloudflare and managed by the Internet Engineering Task Force, allows agents to cryptographically sign requests, but only identifies which company operates the agent. Visa, Amex, and Mastercard have adopted these ideas for agentic commerce, yet the standard doesn't link agents to specific user accounts or verify genuine authorization.</p>\n<p>The core technical challenge is that agents require either full account access via passwords or limited, permission-based credentials. Unlike traditional software that follows deterministic rules, agents are nondeterministic — they don't always do what they're told. The FIDO Alliance is developing authentication standards requiring cryptographic proof of human permission with time or usage limits, but a unified solution remains unlikely.</p>\n<p>Without clear liability frameworks, permission mechanisms, and standards for agent authentication, the expansion of agentic access to financial accounts poses mounting risk. Banks and payment networks are racing to build guardrails, but regulatory clarity and industry consensus on accountability remain absent.</p>\n<p>AI agents already access bank accounts at scale, yet no legal framework exists for who bears responsibility when they fail.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_ai-agents-are-handling-peoples-moneywhat_20261214_am.png",
+    "image": "images/aifeed_ai-agents-are-handling-peoples-moneywhat_20261214_am.png",
+    "sourceUrl": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+    "publishedAt": "2026-12-14T13:11:58.157Z",
+    "hashtags": [
+      "AIagents",
+      "Banking",
+      "FinTech",
+      "Accountability",
+      "Cybersecurity"
+    ],
+    "igQuestion": "Would you trust this?",
+    "isVideo": false
+  },
+  {
     "id": "forensic-analysis-reveals-chip-origins-of-20261213",
     "slug": "forensic-analysis-reveals-chip-origins-of",
     "headline": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",

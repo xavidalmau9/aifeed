@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-14T13:11:58.157Z",
+      "date": "2026-12-14",
+      "slot": 1,
+      "headline": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
+      "canonUrl": "spectrum.ieee.org/agentic-ai-in-banking-finance",
+      "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+      "slug": "ai-agents-are-handling-peoples-moneywhat",
+      "image": "aifeed_ai-agents-are-handling-peoples-moneywhat_20261214_am.png",
+      "photo": {
+        "dhash": "1ad9d8d8dbda3a90",
+        "phash": "b2acf902ea16e517",
+        "hist": [
+          452,
+          0,
+          0,
+          0,
+          6,
+          455,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          46,
+          0,
+          0,
+          0,
+          3,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ],
+        "url": "https://spectrum.ieee.org/media-library/would-you-let-an-ai-agent-handle-your-money.jpg?id=68902456&width=1200&height=600&coordinates=0%2C283%2C0%2C342",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-13T22:08:37.529Z",
       "date": "2026-12-13",
       "slot": 2,
@@ -10076,43 +10158,6 @@
     }
   ],
   "rankings": {
-    "2026-11-28": [
-      {
-        "rank": 1,
-        "title": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
-        "canonUrl": "engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang"
-      },
-      {
-        "rank": 2,
-        "title": "OpenAI countersues Apple, alleging trade secret theft and supplier threats; Apple responds",
-        "canonUrl": "9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats"
-      },
-      {
-        "rank": 3,
-        "title": "China’s factories are growing profits again, but the AI boom is picking the winners",
-        "canonUrl": "cnbc.com/2026/11/27/china-industrial-profits-october.html"
-      },
-      {
-        "rank": 4,
-        "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
-        "canonUrl": "cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html"
-      },
-      {
-        "rank": 5,
-        "title": "LA school district blocks Google's AI search features",
-        "canonUrl": "engadget.com/2329851/la-school-district-blocks-google-ai-search-features"
-      },
-      {
-        "rank": 6,
-        "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-        "canonUrl": "wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light"
-      },
-      {
-        "rank": 7,
-        "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-        "canonUrl": "engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets"
-      }
-    ],
     "2026-11-29": [
       {
         "rank": 1,
@@ -10807,6 +10852,48 @@
         "rank": 5,
         "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
         "canonUrl": "cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
+      }
+    ],
+    "2026-12-14": [
+      {
+        "rank": 1,
+        "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
+        "canonUrl": "spectrum.ieee.org/agentic-ai-in-banking-finance"
+      },
+      {
+        "rank": 2,
+        "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "canonUrl": "arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
+      },
+      {
+        "rank": 3,
+        "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+        "canonUrl": "cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+      },
+      {
+        "rank": 4,
+        "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+        "canonUrl": "cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html"
+      },
+      {
+        "rank": 5,
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "canonUrl": "technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"
+      },
+      {
+        "rank": 6,
+        "title": "AI is changing how shoppers find gifts this holiday season",
+        "canonUrl": "cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html"
+      },
+      {
+        "rank": 7,
+        "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+        "canonUrl": "wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you"
+      },
+      {
+        "rank": 8,
+        "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+        "canonUrl": "wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store"
       }
     ]
   }
