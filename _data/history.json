@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-15T13:07:59.842Z",
+      "date": "2026-12-15",
+      "slot": 1,
+      "headline": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
+      "canonUrl": "zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa",
+      "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+      "slug": "81-us-agencies-hit-by-ai",
+      "image": "aifeed_81-us-agencies-hit-by-ai_20261215_am.png",
+      "photo": {
+        "dhash": "c3c3c5d9d0ff6f6f",
+        "phash": "698eb9c61d86c371",
+        "hist": [
+          307,
+          11,
+          0,
+          0,
+          5,
+          11,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          5,
+          8,
+          48,
+          2,
+          0,
+          7,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13,
+          53,
+          0,
+          0,
+          0,
+          42,
+          1,
+          4,
+          10,
+          98,
+          91,
+          164,
+          9,
+          2,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          18,
+          0,
+          0,
+          0,
+          8,
+          29,
+          14,
+          4,
+          28
+        ],
+        "url": "https://www.zdnet.com/wp-content/uploads/sites/3/hp-envy-x360-2_1f3eaf.jpg",
+        "via": "in-article image"
+      }
+    },
+    {
       "postedAt": "2026-12-14T22:06:57.890Z",
       "date": "2026-12-14",
       "slot": 2,
@@ -10240,18 +10322,6 @@
     }
   ],
   "rankings": {
-    "2026-11-29": [
-      {
-        "rank": 1,
-        "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-        "canonUrl": "cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
-      },
-      {
-        "rank": 2,
-        "title": "AI data center boom strains construction labor across the U.S.",
-        "canonUrl": "cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
-      }
-    ],
     "2026-11-30": [
       {
         "rank": 1,
@@ -10976,6 +11046,68 @@
         "rank": 8,
         "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
         "canonUrl": "wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store"
+      }
+    ],
+    "2026-12-15": [
+      {
+        "rank": 1,
+        "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
+        "canonUrl": "zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa"
+      },
+      {
+        "rank": 2,
+        "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+        "canonUrl": "cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+      },
+      {
+        "rank": 3,
+        "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+        "canonUrl": "cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+      },
+      {
+        "rank": 4,
+        "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+        "canonUrl": "theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+      },
+      {
+        "rank": 5,
+        "title": "Meta Destroys Books in Project Vellum, Citing ‘Fair Use’ to Train Its AI Models",
+        "canonUrl": "cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use"
+      },
+      {
+        "rank": 6,
+        "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+        "canonUrl": "wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down"
+      },
+      {
+        "rank": 7,
+        "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+        "canonUrl": "wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store"
+      },
+      {
+        "rank": 8,
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+      },
+      {
+        "rank": 9,
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "canonUrl": "technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"
+      },
+      {
+        "rank": 10,
+        "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+        "canonUrl": "cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html"
+      },
+      {
+        "rank": 11,
+        "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+        "canonUrl": "cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html"
+      },
+      {
+        "rank": 12,
+        "title": "We might be easier to clone than we think",
+        "canonUrl": "technologyreview.com/2026/12/14/1152838/the-ai-clone-economy"
       }
     ]
   }

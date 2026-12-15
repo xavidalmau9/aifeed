@@ -1,5 +1,26 @@
 [
   {
+    "id": "81-us-agencies-hit-by-ai-20261215",
+    "slug": "81-us-agencies-hit-by-ai",
+    "headline": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
+    "summary": "Hackers used open-source AI tool ARTEX to breach 81 U.S. government agencies in 13 hours, exploiting a critical Microsoft vulnerability.",
+    "body": "<p>81 U.S. government agencies breached in 13 hours using AI hacking tool ARTEX.</p>\n<p>Hackers exploited a critical Microsoft Internet Information Services vulnerability to breach 81 federal, state, and local government agencies, including NASA, the Patent Office, the Department of Energy, and the Nevada National Security Site. Security firms SocRadar and Infrawatch detected the intrusions after the attackers inadvertently exposed their data online. The attackers stole credentials and mailbox files from NASA and established backdoors on all 81 servers between December 9-10.</p>\n<p>The attack used ARTEX, an open-source AI tool that automates and speeds up hacking. ARTEX completed an estimated 928 tasks at a rate exceeding one per minute. On 31 of the 81 compromised servers, attackers recorded full system-level control. The tool was previously linked to an attack on the nonprofit College Board last month.</p>\n<p>AI-powered attacks have dramatically compressed exploitation timelines. The IIS patch was Microsoft's second emergency fix in one week, reflecting the rapid pace at which AI-armed hackers can exploit vulnerabilities and automate attacks that bypass traditional security approaches.</p>\n<p>Palo Alto Networks, CrowdStrike, and Cisco report they are struggling to keep up with demand for security repairs and additional help following AI-powered breaches. The sheer volume of attacks has skyrocketed, overwhelming security teams. The NSA also released an urgent warning that frontier models from OpenAI and Anthropic threaten the current and future efficacy of cryptography.</p>\n<p>Experts expect AI-related security incidents to continue escalating following Black October, a month filled with cybersecurity incidents. The infrastructure and training within which frontier models exist remains imperfect, yet companies under pressure continue investing without equivalent security measures. Individuals can mitigate risk by installing the latest security updates, including Microsoft patches, though systemic defenses require industry-wide coordination.</p>\n<p>AI-powered hacking tools compressed exploitation of a critical Microsoft vulnerability into 13 hours across 81 U.S. government agencies.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_81-us-agencies-hit-by-ai_20261215_am.png",
+    "image": "images/aifeed_81-us-agencies-hit-by-ai_20261215_am.png",
+    "sourceUrl": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+    "publishedAt": "2026-12-15T13:07:59.842Z",
+    "hashtags": [
+      "cybersecurity",
+      "AI",
+      "government",
+      "Microsoft",
+      "hacking"
+    ],
+    "igQuestion": "Should companies patch faster?",
+    "isVideo": false
+  },
+  {
     "id": "anthropic-ceo-amodei-says-ai-technology-20261214",
     "slug": "anthropic-ceo-amodei-says-ai-technology",
     "headline": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
