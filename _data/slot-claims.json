@@ -1161,8 +1161,10 @@
       "tried": []
     },
     "2026-12-15:1": {
-      "status": "claimed",
-      "at": "2026-12-15T13:05:20.754Z",
+      "slug": "81-us-agencies-hit-by-ai",
+      "image": "aifeed_81-us-agencies-hit-by-ai_20261215_am.png",
+      "status": "posted",
+      "at": "2026-12-15T13:13:30.066Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
