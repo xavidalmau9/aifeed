@@ -1,5 +1,26 @@
 [
   {
+    "id": "trumps-cyber-chief-pick-invested-in-20261215",
+    "slug": "trumps-cyber-chief-pick-invested-in",
+    "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+    "summary": "Trump's national cyber director pick disclosed Anthropic stock ownership six days after its IPO, months after orchestrating the Pentagon's blacklist.",
+    "body": "<p>Trump's cyber director pick owns Anthropic stock after helping Pentagon blacklist the AI company.</p>\n<p>Kirsten Davies, the Pentagon's chief information officer and Trump's pick for national cyber director, disclosed owning between $1,001 and $15,000 in Anthropic stock in a financial disclosure signed November 25, six days after Claude maker's IPO, according to federal records reviewed by CNBC.</p>\n<p>Davies played a central role in the Pentagon's confrontation with Anthropic beginning in February over the company's refusal to allow its technology for mass domestic surveillance or autonomous weapons. On March 3, Defense Secretary Pete Hegseth formally designated Anthropic a supply chain risk based on a recommendation from Davies and the Defense Department's acquisition chief.</p>\n<p>On March 6, Davies issued a memorandum giving the military 180 days to remove Anthropic's technology from its systems and barring defense contractors from using its products. A July Air Force memo identified her position as having sole authority for granting temporary exemptions under extraordinary circumstances.</p>\n<p>The investment timing raises ethics questions as Davies seeks Senate confirmation. The precise date and circumstances of her acquisition remain unclear, though if purchased on the open market, shares would have been bought between November 19-25, the same window when Trump announced her nomination.</p>\n<p>Under a new ethics agreement signed December 9, Davies pledged to divest Anthropic holdings and 25 other companies including cybersecurity firms CrowdStrike, Cloudflare and Fortinet within 90 days of confirmation. Until then, she could be required to recuse herself from federal cyberattack response involving companies where she owns stock.</p>\n<p>Davies' Anthropic investment after orchestrating its Pentagon blacklist raises potential conflict-of-interest questions as she seeks cyber director confirmation.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_trumps-cyber-chief-pick-invested-in_20261215_pm.png",
+    "image": "images/aifeed_trumps-cyber-chief-pick-invested-in_20261215_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+    "publishedAt": "2026-12-15T22:07:09.005Z",
+    "hashtags": [
+      "Anthropic",
+      "Pentagon",
+      "Trump",
+      "CyberSecurity",
+      "Ethics"
+    ],
+    "igQuestion": "Conflict of interest or coincidence?",
+    "isVideo": false
+  },
+  {
     "id": "81-us-agencies-hit-by-ai-20261215",
     "slug": "81-us-agencies-hit-by-ai",
     "headline": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
