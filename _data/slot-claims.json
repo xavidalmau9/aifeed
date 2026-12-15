@@ -1163,8 +1163,12 @@
     "2026-12-15:1": {
       "slug": "81-us-agencies-hit-by-ai",
       "image": "aifeed_81-us-agencies-hit-by-ai_20261215_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18149908600504067",
+      "igPermalink": "https://www.instagram.com/reel/Dg-Hb7SOF6T/",
       "status": "posted",
-      "at": "2026-12-15T13:13:30.066Z",
+      "at": "2026-12-15T13:17:43.267Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
