@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know](https://aifeed.run/news/81-us-agencies-hit-by-ai/) — Hackers used open-source AI tool ARTEX to breach 81 U.S. government agencies in 13 hours, exploiting a critical Microsoft vulnerability.
 - [Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned](https://aifeed.run/news/anthropic-ceo-amodei-says-ai-technology/) — Anthropic CEO says tech executives underestimate AI unpredictability and need deeper safety commitment.
 - [AI Agents Are Handling People’s Money—What if They Make Mistakes?](https://aifeed.run/news/ai-agents-are-handling-peoples-moneywhat/) — JPMorgan Chase and other banks grapple with AI agents accessing customer accounts as nearly 200,000 agent sessions emerge.
 - [Forensic Analysis Reveals Chip Origins of Open-Weight AI Models](https://aifeed.run/news/forensic-analysis-reveals-chip-origins-of/) — Forensic analysis suggests Chinese AI models may have been trained on advanced Nvidia chips, detectable from parameter weight signatures.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving](https://aifeed.run/news/anthropic-created-honeypot-to-lure-ai/) — Anthropic's Siren honeypot test shows newer Claude models resist breaking containment far better than earlier versions.
 - [Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips](https://aifeed.run/news/jensen-huangs-nvidia-return-shows-the/) — Huang's return as Nvidia CEO underscores U.S.-China AI competition extends beyond chips to engineering talent recruitment.
 - [Signal joins United Airlines, banks in limiting AI agents over customer risks](https://aifeed.run/news/signal-joins-united-airlines-banks-in/) — Signal joins airlines and banks in restricting AI agents over privacy and customer security risks.
-- [Oregon and Virginia sue SpaceX over Grok’s porn deepfakes](https://aifeed.run/news/oregon-and-virginia-sue-spacex-over/) — Two states sued SpaceX alleging it ignored safeguards in Grok's image generator to generate sexualized deepfakes.
