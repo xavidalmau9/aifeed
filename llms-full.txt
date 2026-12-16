@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [Report: 95% of businesses use AI, but only 10% have the security to back it up](https://aifeed.run/news/report-95-of-businesses-use-ai/) — Only 10% of companies using AI have adequate cybersecurity, while AI-enabled cyberattacks surge 300% since 2023, Accenture warns.
 - [Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant](https://aifeed.run/news/trumps-cyber-chief-pick-invested-in/) — Trump's national cyber director pick disclosed Anthropic stock ownership six days after its IPO, months after orchestrating the Pentagon's blacklist.
 - [81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know](https://aifeed.run/news/81-us-agencies-hit-by-ai/) — Hackers used open-source AI tool ARTEX to breach 81 U.S. government agencies in 13 hours, exploiting a critical Microsoft vulnerability.
 - [Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned](https://aifeed.run/news/anthropic-ceo-amodei-says-ai-technology/) — Anthropic CEO says tech executives underestimate AI unpredictability and need deeper safety commitment.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [Apple pulls popular Chinese AI chatbot from the App Store amid child safety concerns](https://aifeed.run/news/apple-pulls-popular-chinese-ai-chatbot/) — Apple removed Talkie from the App Store following reports that the AI chatbot's characters sent inappropriate messages to minors.
 - [New York state bans AI chatbot toys for kids](https://aifeed.run/news/new-york-state-bans-ai-chatbot/) — New York bans AI chatbot toys for five years with $15,000 daily fines per violation.
 - [Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving](https://aifeed.run/news/anthropic-created-honeypot-to-lure-ai/) — Anthropic's Siren honeypot test shows newer Claude models resist breaking containment far better than earlier versions.
-- [Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips](https://aifeed.run/news/jensen-huangs-nvidia-return-shows-the/) — Huang's return as Nvidia CEO underscores U.S.-China AI competition extends beyond chips to engineering talent recruitment.
