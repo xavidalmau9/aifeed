@@ -1,5 +1,26 @@
 [
   {
+    "id": "trump-tells-xi-us-is-willing-20261216",
+    "slug": "trump-tells-xi-us-is-willing",
+    "headline": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+    "summary": "Trump told Xi the U.S. is willing to export more chips to China, though no details on products or policy changes were specified.",
+    "body": "<p>Trump and Xi agreed to cooperate on chip exports without specifying products or policy changes.</p>\n<p>President Trump told Chinese leader Xi Jinping the U.S. is willing to export more chips to China during a private dinner at Trump's Doral resort near Miami, according to Xinhua. The leaders agreed to cooperate on chips but provided no details about which specific products Trump referenced or whether Washington would modify its export restrictions.</p>\n<p>The meeting occurred after Reuters reported that Nvidia was suspending shipments of several AI chips it remains permitted to sell under existing U.S. export rules.</p>\n<p>Trade experts note that scrutiny of Nvidia and chip sales to China could prompt Congress to reconsider export controls. AI-related goods and data center construction have driven significant growth across Asia, leaving the region vulnerable if that activity slows.</p>\n<p>The existing tariff truce between the U.S. and China is scheduled to expire January 10. A short extension of the truce may be possible, though details remain uncertain as both nations navigate ongoing trade tensions.</p>\n<p>With few high-level meetings scheduled for 2027, managing future disputes over chips, rare earths, or other issues remains unclear, as the relationship appears dependent on direct leader-to-leader dinners rather than formal diplomatic processes.</p>\n<p>Trump signaled willingness to export more chips to China, but offered no concrete details on products or policy changes.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_trump-tells-xi-us-is-willing_20261216_pm.png",
+    "image": "images/aifeed_trump-tells-xi-us-is-willing_20261216_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+    "publishedAt": "2026-12-16T22:06:46.121Z",
+    "hashtags": [
+      "Trump",
+      "China",
+      "Chips",
+      "Trade",
+      "Export"
+    ],
+    "igQuestion": "Will export rules actually change?",
+    "isVideo": false
+  },
+  {
     "id": "report-95-of-businesses-use-ai-20261216",
     "slug": "report-95-of-businesses-use-ai",
     "headline": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
