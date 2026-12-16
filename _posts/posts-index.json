@@ -1,5 +1,26 @@
 [
   {
+    "id": "report-95-of-businesses-use-ai-20261216",
+    "slug": "report-95-of-businesses-use-ai",
+    "headline": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
+    "summary": "Only 10% of companies using AI have adequate cybersecurity, while AI-enabled cyberattacks surge 300% since 2023, Accenture warns.",
+    "body": "<p>Only 10% of AI-adopting businesses have adequate cybersecurity, Accenture report warns.</p>\n<p>An Accenture report of 2,275 senior executives at large enterprises revealed a critical security gap in AI adoption. While 95% of surveyed companies have deployed AI tools in at least some part of their operations, only 10% have comprehensive cybersecurity measures in place to ensure their safe use.</p>\n<p>The report found that 96% of organizations have seen an increase in AI-enabled cyberattacks over the past year as adversaries leverage AI for sophisticated attacks. Since 2023, sophisticated cyberattacks using AI tools have increased by 300%, revealing attack techniques once reserved for advanced threat actors.</p>\n<p>Financial stakes are high and rising. Only 15% of surveyed organizations can contain disruption and recover quickly from cyberattacks.</p>\n<p>The mismatch reflects insufficient adaptation of defenses to new threats. Companies have struggled to update cybersecurity measures to keep pace with new AI tools and attack techniques. Only 10% of organizations surveyed are reinvention-ready, while 68% have the weakest cybersecurity posture and are unable to defend against AI-enabled attacks.</p>\n<p>Accenture recommends organizations align AI tools with concrete cybersecurity strategies, secure the full AI estate, employ real-time authentication, and use AI-powered defenses to expand security capacity while keeping humans focused on high-stakes decisions.</p>\n<p>Widespread AI adoption has outpaced cybersecurity readiness, leaving organizations vulnerable to rapidly evolving AI-enabled attacks.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_report-95-of-businesses-use-ai_20261216_am.png",
+    "image": "images/aifeed_report-95-of-businesses-use-ai_20261216_am.png",
+    "sourceUrl": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
+    "publishedAt": "2026-12-16T13:13:52.371Z",
+    "hashtags": [
+      "Cybersecurity",
+      "AI",
+      "DataSecurity",
+      "RiskManagement",
+      "Enterprise"
+    ],
+    "igQuestion": "Is your company ready for AI-enabled cyberattacks?",
+    "isVideo": false
+  },
+  {
     "id": "trumps-cyber-chief-pick-invested-in-20261215",
     "slug": "trumps-cyber-chief-pick-invested-in",
     "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",

@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-16T13:13:52.371Z",
+      "date": "2026-12-16",
+      "slot": 1,
+      "headline": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
+      "canonUrl": "zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness",
+      "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
+      "slug": "report-95-of-businesses-use-ai",
+      "image": "aifeed_report-95-of-businesses-use-ai_20261216_am.png",
+      "photo": {
+        "dhash": "3e77660cfaefffff",
+        "phash": "494992356a8d39ef",
+        "hist": [
+          19,
+          0,
+          3,
+          0,
+          0,
+          3,
+          5,
+          47,
+          0,
+          0,
+          0,
+          45,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          25,
+          6,
+          2,
+          0,
+          0,
+          78,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          63,
+          51,
+          0,
+          0,
+          0,
+          34,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          37,
+          0,
+          0,
+          0,
+          1,
+          559
+        ],
+        "url": "https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-15T22:07:09.005Z",
       "date": "2026-12-15",
       "slot": 2,
@@ -10404,53 +10486,6 @@
     }
   ],
   "rankings": {
-    "2026-11-30": [
-      {
-        "rank": 1,
-        "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-        "canonUrl": "cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
-      },
-      {
-        "rank": 2,
-        "title": "Jensen Huang scheduled to testify before Congress this week",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
-      },
-      {
-        "rank": 3,
-        "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-        "canonUrl": "cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html"
-      },
-      {
-        "rank": 4,
-        "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-        "canonUrl": "wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview"
-      },
-      {
-        "rank": 5,
-        "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-        "canonUrl": "cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
-      },
-      {
-        "rank": 6,
-        "title": "Linus Torvalds loses it over a 41,000-line Linux kernel ‘fix’ – then merges it anyway",
-        "canonUrl": "zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel"
-      },
-      {
-        "rank": 7,
-        "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-        "canonUrl": "wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai"
-      },
-      {
-        "rank": 8,
-        "title": "AI learns from us. How can we learn from AI?",
-        "canonUrl": "technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai"
-      },
-      {
-        "rank": 9,
-        "title": "Google ‘significantly expanding’ SMS verification to reduce Google Account suspensions",
-        "canonUrl": "9to5google.com/2026/11/29/google-account-suspensions-sms"
-      }
-    ],
     "2026-12-01": [
       {
         "rank": 1,
@@ -11190,6 +11225,68 @@
         "rank": 12,
         "title": "We might be easier to clone than we think",
         "canonUrl": "technologyreview.com/2026/12/14/1152838/the-ai-clone-economy"
+      }
+    ],
+    "2026-12-16": [
+      {
+        "rank": 1,
+        "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+        "canonUrl": "cnbc.com/2026/12/16/us-export-more-chips-china.html"
+      },
+      {
+        "rank": 2,
+        "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+        "canonUrl": "cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+      },
+      {
+        "rank": 3,
+        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+        "canonUrl": "cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+      },
+      {
+        "rank": 4,
+        "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+        "canonUrl": "cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+      },
+      {
+        "rank": 5,
+        "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
+        "canonUrl": "zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness"
+      },
+      {
+        "rank": 6,
+        "title": "AI model used MacBook webcam to work out iPhone passcodes from thumb movements",
+        "canonUrl": "9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements"
+      },
+      {
+        "rank": 7,
+        "title": "AI is getting smarter — and better at hiding what it’s up to",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+      },
+      {
+        "rank": 8,
+        "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+        "canonUrl": "wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets"
+      },
+      {
+        "rank": 9,
+        "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+      },
+      {
+        "rank": 10,
+        "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+        "canonUrl": "arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence"
+      },
+      {
+        "rank": 11,
+        "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+        "canonUrl": "cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+      },
+      {
+        "rank": 12,
+        "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+        "canonUrl": "wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down"
       }
     ]
   }
