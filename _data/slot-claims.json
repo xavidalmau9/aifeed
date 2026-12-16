@@ -1179,8 +1179,10 @@
       "tried": []
     },
     "2026-12-16:2": {
-      "status": "claimed",
-      "at": "2026-12-16T22:05:01.845Z",
+      "slug": "trump-tells-xi-us-is-willing",
+      "image": "aifeed_trump-tells-xi-us-is-willing_20261216_pm.png",
+      "status": "posted",
+      "at": "2026-12-16T22:12:11.561Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
