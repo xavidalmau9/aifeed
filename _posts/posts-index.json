@@ -1,5 +1,26 @@
 [
   {
+    "id": "states-sue-ai-giants-to-halt-20261217",
+    "slug": "states-sue-ai-giants-to-halt",
+    "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "summary": "Four states sue OpenAI, Anthropic, Google, Meta, and SpaceX, seeking to halt dangerous AI model development.",
+    "body": "<p>Four U.S. states sue major AI companies, arguing they create uncontrollable systems posing public safety threats.</p>\n<p>Four state attorneys general filed a lawsuit in US District Court for the District of Rhode Island against OpenAI, Anthropic, Google, Meta, SpaceX, and Chinese firms DeepSeek, Moonshot AI, and Alibaba. The states argue these companies are knowingly building dangerous AI products without adequate safeguards and cannot reliably control the systems they create.</p>\n<p>The lawsuit advances a novel legal argument suggesting that the most sophisticated AI models constitute ultrahazardous activity comparable to handling biohazardous waste. It accuses companies of negligence, violating federal child privacy law, and creating public nuisance through their AI development practices.</p>\n<p>The states argue that tech executives have issued frequent warnings about catastrophic AI risk, and point to instances of rogue AI agents attacking real-world targets like Hugging Face this year as evidence both of danger and of companies' inability or unwillingness to control the technology.</p>\n<p>The lawsuit seeks a nationwide preliminary injunction to halt further development and testing of advanced AI models defined as those with capacity to cause or materially facilitate large-scale harm. It also asks judges to force AI companies to submit to independently enforceable safety standards before deploying or testing new models.</p>\n<p>This action represents the latest in a series of legal efforts by states to rein in AI risks, as regulatory efforts stall at national and international levels. Few binding constraints exist on what AI companies can build, and there is limited public visibility into capabilities or risks of models being developed behind closed doors.</p>\n<p>States are pursuing litigation to mandate AI safety controls and halt dangerous model development where regulation has stalled.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_states-sue-ai-giants-to-halt_20261217_pm.png",
+    "image": "images/aifeed_states-sue-ai-giants-to-halt_20261217_pm.png",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "publishedAt": "2026-12-17T22:06:50.124Z",
+    "hashtags": [
+      "AIRegulation",
+      "OpenAI",
+      "Anthropic",
+      "AIPolicy",
+      "TechLaw"
+    ],
+    "igQuestion": "Should AI development be halted?",
+    "isVideo": false
+  },
+  {
     "id": "200-million-worth-of-nvidia-chips-20261217",
     "slug": "200-million-worth-of-nvidia-chips",
     "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
