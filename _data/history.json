@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-17T13:07:20.064Z",
+      "date": "2026-12-17",
+      "slot": 1,
+      "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "canonUrl": "cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "slug": "200-million-worth-of-nvidia-chips",
+      "image": "aifeed_200-million-worth-of-nvidia-chips_20261217_am.png",
+      "photo": {
+        "dhash": "90d67179dc2727de",
+        "phash": "40e0f0c9c7a73f39",
+        "hist": [
+          102,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          49,
+          709,
+          0,
+          0,
+          0,
+          5,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          12,
+          0,
+          0,
+          0,
+          23,
+          60,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          15
+        ],
+        "url": "https://live.staticflickr.com/7765/17887580335_97cda097ff_b.jpg",
+        "via": "Openverse photo"
+      }
+    },
+    {
       "postedAt": "2026-12-16T22:06:46.121Z",
       "date": "2026-12-16",
       "slot": 2,
@@ -10568,68 +10650,6 @@
     }
   ],
   "rankings": {
-    "2026-12-01": [
-      {
-        "rank": 1,
-        "title": "The College Board says SAT test taker data was breached with help from AI",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
-      },
-      {
-        "rank": 2,
-        "title": "China restricts exports of humanoid robots — and underlying tech",
-        "canonUrl": "cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
-      },
-      {
-        "rank": 3,
-        "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-        "canonUrl": "cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
-      },
-      {
-        "rank": 4,
-        "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
-      },
-      {
-        "rank": 5,
-        "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
-        "canonUrl": "cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html"
-      },
-      {
-        "rank": 6,
-        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
-      },
-      {
-        "rank": 7,
-        "title": "Anthropic says its AI hasn’t broken current encryption standards",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
-      },
-      {
-        "rank": 8,
-        "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-        "canonUrl": "cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html"
-      },
-      {
-        "rank": 9,
-        "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
-        "canonUrl": "9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving"
-      },
-      {
-        "rank": 10,
-        "title": "Why You Shouldn’t Let Meta’s Muse AI Agent Do Your Holiday Shopping",
-        "canonUrl": "cnet.com/tech/services-and-software/metas-muse-mascot-agentic-ai-privacy-violations-security-data"
-      },
-      {
-        "rank": 11,
-        "title": "Google Search may become the world’s first mainstream AI agent in 2027",
-        "canonUrl": "zdnet.com/innovation/google-search-to-become-ai-agent"
-      },
-      {
-        "rank": 12,
-        "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-        "canonUrl": "theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
-      }
-    ],
     "2026-12-02": [
       {
         "rank": 1,
@@ -11369,6 +11389,68 @@
         "rank": 12,
         "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
         "canonUrl": "wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down"
+      }
+    ],
+    "2026-12-17": [
+      {
+        "rank": 1,
+        "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+        "canonUrl": "cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
+      },
+      {
+        "rank": 2,
+        "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+        "canonUrl": "cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+      },
+      {
+        "rank": 3,
+        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+      },
+      {
+        "rank": 4,
+        "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+        "canonUrl": "wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks"
+      },
+      {
+        "rank": 5,
+        "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
+        "canonUrl": "zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026"
+      },
+      {
+        "rank": 6,
+        "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+        "canonUrl": "cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html"
+      },
+      {
+        "rank": 7,
+        "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+        "canonUrl": "cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+      },
+      {
+        "rank": 8,
+        "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+        "canonUrl": "wired.com/story/my-ai-agents-are-anticipating-my-needs-help"
+      },
+      {
+        "rank": 9,
+        "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+        "canonUrl": "zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude"
+      },
+      {
+        "rank": 10,
+        "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+        "canonUrl": "wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets"
+      },
+      {
+        "rank": 11,
+        "title": "Bots have taken over the internet. The data confirms it",
+        "canonUrl": "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it"
+      },
+      {
+        "rank": 12,
+        "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+        "canonUrl": "cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
       }
     ]
   }

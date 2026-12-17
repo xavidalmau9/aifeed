@@ -1,5 +1,26 @@
 [
   {
+    "id": "200-million-worth-of-nvidia-chips-20261217",
+    "slug": "200-million-worth-of-nvidia-chips",
+    "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+    "summary": "Southern California authorities recovered over $200 million in stolen Nvidia chips from two tractor-trailers in a sophisticated theft operation.",
+    "body": "<p>Southern California police recover $200 million in stolen Nvidia chips from two tractor-trailers.</p>\n<p>Southern California police recovered more than $200 million worth of Nvidia chips from two stolen tractor-trailers, authorities announced Tuesday. Police from Ontario, east of Los Angeles, pulled over a fleeing tractor-trailer and arrested Amrinder Singh, 25. A second stolen trailer was later recovered in Palmdale, north of Los Angeles, with Partap Rana Bhanu, 36, arrested in connection with the thefts.</p>\n<p>The Fontana Police Department described the heist as the work of a sophisticated criminal syndicate. A third load of chips was identified in the investigation and prevented from being stolen by the same group. All stolen Nvidia chips were returned to the assigned carrier, and police said the investigation remains ongoing.</p>\n<p>The discovery occurs as Nvidia faces serious questions about national security and customer vetting in the wake of the scandal surrounding CEO Jensen Huang. Though inquiries have focused on smuggled chips and sales into China, this domestic haul adds to scrutiny on how the company controls distribution of its advanced AI chips.</p>\n<p>Huang's affair with Megaspeed executive Alice Huang, believed to be a Chinese spy, led to his exit as CEO. Megaspeed is at the center of a U.S. investigation into chip diversion to China. Since being reinstated as CEO with Trump administration help, Huang has faced multiple grillings from Congress about company operations and his personal conduct.</p>\n<p>Police recovered $200 million in stolen Nvidia chips, adding pressure on the company amid ongoing scrutiny of its distribution controls.</p>",
+    "category": "Hardware",
+    "imageUrl": "https://aifeed.run/images/aifeed_200-million-worth-of-nvidia-chips_20261217_am.png",
+    "image": "images/aifeed_200-million-worth-of-nvidia-chips_20261217_am.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+    "publishedAt": "2026-12-17T13:07:20.064Z",
+    "hashtags": [
+      "NvidiaChips",
+      "ChipTheft",
+      "Cybersecurity",
+      "SupplyChain",
+      "California"
+    ],
+    "igQuestion": "Should chip makers increase security controls?",
+    "isVideo": false
+  },
+  {
     "id": "trump-tells-xi-us-is-willing-20261216",
     "slug": "trump-tells-xi-us-is-willing",
     "headline": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
