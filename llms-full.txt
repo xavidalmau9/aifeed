@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [$200 million worth of Nvidia chips found in stolen tractor-trailers in California](https://aifeed.run/news/200-million-worth-of-nvidia-chips/) — Southern California authorities recovered over $200 million in stolen Nvidia chips from two tractor-trailers in a sophisticated theft operation.
 - [Trump tells Xi U.S. is willing to export more chips to China, Xinhua says](https://aifeed.run/news/trump-tells-xi-us-is-willing/) — Trump told Xi the U.S. is willing to export more chips to China, though no details on products or policy changes were specified.
 - [Report: 95% of businesses use AI, but only 10% have the security to back it up](https://aifeed.run/news/report-95-of-businesses-use-ai/) — Only 10% of companies using AI have adequate cybersecurity, while AI-enabled cyberattacks surge 300% since 2023, Accenture warns.
 - [Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant](https://aifeed.run/news/trumps-cyber-chief-pick-invested-in/) — Trump's national cyber director pick disclosed Anthropic stock ownership six days after its IPO, months after orchestrating the Pentagon's blacklist.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [Man sentenced to 47 months in prison after using AI to impersonate streamer N3on](https://aifeed.run/news/man-sentenced-to-47-months-in/) — Florida man sentenced to 47 months for using AI to clone streamer's voice and steal $260,000 in cryptocurrency.
 - [NVIDIA reportedly halts AI chip shipments to Southeast Asia](https://aifeed.run/news/nvidia-reportedly-halts-ai-chip-shipments/) — NVIDIA reportedly stopped shipping AI server hardware to four Southeast Asian countries amid US export control enforcement.
 - [Apple pulls popular Chinese AI chatbot from the App Store amid child safety concerns](https://aifeed.run/news/apple-pulls-popular-chinese-ai-chatbot/) — Apple removed Talkie from the App Store following reports that the AI chatbot's characters sent inappropriate messages to minors.
-- [New York state bans AI chatbot toys for kids](https://aifeed.run/news/new-york-state-bans-ai-chatbot/) — New York bans AI chatbot toys for five years with $15,000 daily fines per violation.
