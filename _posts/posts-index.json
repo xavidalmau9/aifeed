@@ -1,5 +1,26 @@
 [
   {
+    "id": "nvidia-is-making-ai-cloud-providers-20261218",
+    "slug": "nvidia-is-making-ai-cloud-providers",
+    "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+    "summary": "Nvidia requires cloud providers to report export control violations and vet downstream customers accessing its chips.",
+    "body": "<p>Nvidia expands export control enforcement, requiring cloud providers to police their own customers in multilayered supply chains.</p>\n<p>Nvidia is requiring AI compute providers, or neoclouds, to report known or suspected export control violations to the chipmaker and provide records of downstream company vetting on request. The compliance documents, seen by CNBC, were shared after new U.S. restrictions on November 19 restricted China's remote access to advanced AI chips.</p>\n<p>In a December 3 Senate Banking Committee hearing, Nvidia CEO Jensen Huang acknowledged that some chips were smuggled into China but stressed the difficulty of tracking them once they leave Nvidia's hands. He stated the diversions happened 'down the road from our customer's customer's customer,' contrasting sharply with his earlier claim that this was 'nearly impossible' to monitor.</p>\n<p>The new compliance measures reflect the expanding scandal over Nvidia chips reaching China despite export controls. Nvidia announced on November 30 it was broadening export control programs; these documents reveal previously unreported details showing the company now requires neoclouds to continuously vet downstream access to computing power.</p>\n<p>Neoclouds and chip sellers are racing to adjust to tighter restrictions. Sources say neoclouds are expecting delays to Nvidia shipments due to extra compliance requirements. Sales of small chip clusters now face new compliance burdens, with timelines for procurement estimates extending from 8 to 12 months as KYC processes become 'longer, tedious, and unpredictable,' according to a Singapore chip reseller.</p>\n<p>Nvidia's shift represents a tangible business impact of geopolitical pressure on semiconductor supply chains.</p>\n<p>Nvidia is now requiring cloud providers to police downstream customers to enforce export controls after acknowledging chips were smuggled to China.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_nvidia-is-making-ai-cloud-providers_20261218_pm.png",
+    "image": "images/aifeed_nvidia-is-making-ai-cloud-providers_20261218_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+    "publishedAt": "2026-12-18T22:07:29.159Z",
+    "hashtags": [
+      "Nvidia",
+      "ExportControls",
+      "Semiconductors",
+      "SupplyChain",
+      "AI"
+    ],
+    "igQuestion": "Should chipmakers monitor downstream customers?",
+    "isVideo": false
+  },
+  {
     "id": "states-sue-ai-giants-to-halt-20261217",
     "slug": "states-sue-ai-giants-to-halt",
     "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
