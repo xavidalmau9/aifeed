@@ -1205,8 +1205,12 @@
     "2026-12-18:2": {
       "slug": "nvidia-is-making-ai-cloud-providers",
       "image": "aifeed_nvidia-is-making-ai-cloud-providers_20261218_pm.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18178395019461405",
+      "igPermalink": "https://www.instagram.com/reel/DhG0A_vg2E9/",
       "status": "posted",
-      "at": "2026-12-18T22:17:52.160Z",
+      "at": "2026-12-18T22:21:22.600Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
