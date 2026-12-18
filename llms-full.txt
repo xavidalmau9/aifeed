@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [Nvidia is making AI cloud providers police their customers’ customers, documents show](https://aifeed.run/news/nvidia-is-making-ai-cloud-providers/) — Nvidia requires cloud providers to report export control violations and vet downstream customers accessing its chips.
 - [States sue AI giants to halt ‘ultrahazardous’ AI development](https://aifeed.run/news/states-sue-ai-giants-to-halt/) — Four states sue OpenAI, Anthropic, Google, Meta, and SpaceX, seeking to halt dangerous AI model development.
 - [$200 million worth of Nvidia chips found in stolen tractor-trailers in California](https://aifeed.run/news/200-million-worth-of-nvidia-chips/) — Southern California authorities recovered over $200 million in stolen Nvidia chips from two tractor-trailers in a sophisticated theft operation.
 - [Trump tells Xi U.S. is willing to export more chips to China, Xinhua says](https://aifeed.run/news/trump-tells-xi-us-is-willing/) — Trump told Xi the U.S. is willing to export more chips to China, though no details on products or policy changes were specified.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [German software firm SAP is reportedly cutting at least 10,000 jobs in AI push](https://aifeed.run/news/german-software-firm-sap-is-reportedly/) — SAP reportedly planning to cut at least 10,000 jobs as it reshapes operations around artificial intelligence.
 - [China’s factories are growing profits again, but the AI boom is picking the winners](https://aifeed.run/news/chinas-factories-are-growing-profits-again/) — China's industrial profits grew 20.1% in October, led by AI electronics demand while consumer sectors lagged.
 - [Man sentenced to 47 months in prison after using AI to impersonate streamer N3on](https://aifeed.run/news/man-sentenced-to-47-months-in/) — Florida man sentenced to 47 months for using AI to clone streamer's voice and steal $260,000 in cryptocurrency.
-- [NVIDIA reportedly halts AI chip shipments to Southeast Asia](https://aifeed.run/news/nvidia-reportedly-halts-ai-chip-shipments/) — NVIDIA reportedly stopped shipping AI server hardware to four Southeast Asian countries amid US export control enforcement.
