@@ -1197,11 +1197,17 @@
       "tried": []
     },
     "2026-12-18:1": {
-      "status": "claimed",
-      "at": "2026-12-18T13:13:13.083Z",
+      "status": "released",
+      "at": "2026-12-18T13:14:28.554Z",
       "by": "github-actions",
       "attempts": 1,
-      "tried": []
+      "tried": [
+        "theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+        "wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
+        "theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom"
+      ]
     }
   }
 }
