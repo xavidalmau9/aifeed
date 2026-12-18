@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-19:2": {
-      "slug": "disney-asked-characterai-to-go-bankrupt",
-      "image": "aifeed_disney-asked-characterai-to-go-bankrupt_20261019_pm.png",
-      "status": "posted",
-      "at": "2026-10-19T21:21:59.895Z",
-      "by": "github-actions"
-    },
     "2026-10-20:1": {
       "slug": "hacker-broke-into-john-deere-and",
       "image": "aifeed_hacker-broke-into-john-deere-and_20261020_am.png",
@@ -1208,6 +1201,13 @@
         "theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
         "technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom"
       ]
+    },
+    "2026-12-18:2": {
+      "status": "claimed",
+      "at": "2026-12-18T22:05:15.931Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
     }
   }
 }
