@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-19:1": {
-      "slug": "ai-researchers-stranded-claude-on-virtual",
-      "image": "aifeed_ai-researchers-stranded-claude-on-virtual_20261019_am.png",
-      "status": "posted",
-      "at": "2026-10-19T12:31:07.425Z",
-      "by": "github-actions"
-    },
     "2026-10-19:2": {
       "slug": "disney-asked-characterai-to-go-bankrupt",
       "image": "aifeed_disney-asked-characterai-to-go-bankrupt_20261019_pm.png",
@@ -1199,6 +1192,13 @@
       "igPermalink": "https://www.instagram.com/reel/DhEOmHeA3p_/",
       "status": "posted",
       "at": "2026-12-17T22:15:52.964Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-18:1": {
+      "status": "claimed",
+      "at": "2026-12-18T13:13:13.083Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
