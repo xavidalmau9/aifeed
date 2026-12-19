@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-19T13:08:31.989Z",
+      "date": "2026-12-19",
+      "slot": 1,
+      "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "canonUrl": "wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "slug": "kill-switch-for-ai-chips-is",
+      "image": "aifeed_kill-switch-for-ai-chips-is_20261219_am.png",
+      "photo": {
+        "dhash": "dc595931c34b97cf",
+        "phash": "12f525887a87fcb1",
+        "hist": [
+          176,
+          0,
+          0,
+          0,
+          21,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          87,
+          0,
+          0,
+          0,
+          166,
+          109,
+          3,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          23,
+          103,
+          0,
+          0,
+          3,
+          41,
+          23,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          3,
+          11,
+          88,
+          0,
+          1,
+          3,
+          17,
+          104
+        ],
+        "url": "https://live.staticflickr.com/2277/13183183773_7f31632daf_b.jpg",
+        "via": "Openverse photo"
+      }
+    },
+    {
       "postedAt": "2026-12-18T22:07:29.159Z",
       "date": "2026-12-18",
       "slot": 2,
@@ -10814,68 +10896,6 @@
     }
   ],
   "rankings": {
-    "2026-12-02": [
-      {
-        "rank": 1,
-        "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-        "canonUrl": "cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-      },
-      {
-        "rank": 2,
-        "title": "Anthropic seemed poised to end privacy — then its research dropped",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
-      },
-      {
-        "rank": 3,
-        "title": "Google will allow you to opt out of AI training without losing your search history",
-        "canonUrl": "theverge.com/tech/1048416/google-ai-training-settings-search-history"
-      },
-      {
-        "rank": 4,
-        "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-        "canonUrl": "cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"
-      },
-      {
-        "rank": 5,
-        "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
-        "canonUrl": "spectrum.ieee.org/aws-greenlight-formal-logic-agents"
-      },
-      {
-        "rank": 6,
-        "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-        "canonUrl": "cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html"
-      },
-      {
-        "rank": 7,
-        "title": "Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits",
-        "canonUrl": "9to5google.com/2026/12/01/google-family-link-chatbot"
-      },
-      {
-        "rank": 8,
-        "title": "How Google’s CellGemma model could improve cancer research – and AI’s reputation",
-        "canonUrl": "zdnet.com/innovation/google-cellgemma-cancer-research-advance-ai-public-benefit"
-      },
-      {
-        "rank": 9,
-        "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-        "canonUrl": "theverge.com/tech/1048395/google-ai-search-roadmap-report"
-      },
-      {
-        "rank": 10,
-        "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-        "canonUrl": "wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all"
-      },
-      {
-        "rank": 11,
-        "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-        "canonUrl": "wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai"
-      },
-      {
-        "rank": 12,
-        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-        "canonUrl": "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually"
-      }
-    ],
     "2026-12-03": [
       {
         "rank": 1,
@@ -11615,6 +11635,68 @@
         "rank": 12,
         "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
         "canonUrl": "cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+      }
+    ],
+    "2026-12-19": [
+      {
+        "rank": 1,
+        "title": "AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks",
+        "canonUrl": "cnet.com/tech/services-and-software/ai-driven-cybersecurity-attacks-unemployment-systems"
+      },
+      {
+        "rank": 2,
+        "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+        "canonUrl": "cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+      },
+      {
+        "rank": 3,
+        "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+        "canonUrl": "wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare"
+      },
+      {
+        "rank": 4,
+        "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+        "canonUrl": "arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away"
+      },
+      {
+        "rank": 5,
+        "title": "FAA Whistleblower: AI Air Traffic Control System Increases Risk ‘Planes Will Crash Into Other Planes’",
+        "canonUrl": "cnet.com/tech/services-and-software/faa-whistleblower-ai-air-traffic-control-system-increases-air-crash-risk"
+      },
+      {
+        "rank": 6,
+        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "canonUrl": "cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+      },
+      {
+        "rank": 7,
+        "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+        "canonUrl": "wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting"
+      },
+      {
+        "rank": 8,
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      },
+      {
+        "rank": 9,
+        "title": "The shocking methane math of the data center boom",
+        "canonUrl": "technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom"
+      },
+      {
+        "rank": 10,
+        "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+        "canonUrl": "engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection"
+      },
+      {
+        "rank": 11,
+        "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+        "canonUrl": "wired.com/story/kernel-panic-border-control-data-exposures-fallout"
+      },
+      {
+        "rank": 12,
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "canonUrl": "theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
       }
     ]
   }

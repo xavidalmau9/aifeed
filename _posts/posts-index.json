@@ -1,5 +1,26 @@
 [
   {
+    "id": "kill-switch-for-ai-chips-is-20261219",
+    "slug": "kill-switch-for-ai-chips-is",
+    "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "summary": "US Commerce Department plans mandatory kill switches for AI chips entering blacklisted territories; security experts and Nvidia oppose the approach as dangerously vulnerable.",
+    "body": "<p>**US Commerce Department plans mandatory kill switches for AI chips entering China, but security experts warn the approach is fundamentally flawed.**</p>\n<p>Commerce Secretary Howard Lutnick testified to Senate lawmakers that his department is planning to require US chipmakers to deploy government-mandated tracking software with a kill switch that would brick advanced AI chips if they cross into blacklisted territories. This follows concerns about illegal AI chip exports to China. Lutnick indicated the rule could be enacted within a month.</p>\n<p>Congress is simultaneously considering the Chip Security Act, introduced in May 2025, which proposes ping-based verification where chips send location pings to geographically dispersed detection centers.</p>\n<p>Cybersecurity experts and Nvidia's leadership forcefully oppose kill switches, arguing they create dangerous vulnerabilities. Nvidia's chief security officer published a blog post titled \"No Backdoors. No Kill Switches. No Spyware,\" comparing hard-wired kill switches to giving dealerships remote control over car parking brakes, undermining rather than strengthening security infrastructure.</p>\n<p>Security researcher Christopher Soghoian and analyst Jacob Feldgoise from Georgetown's Center for Security and Emerging Technology both warn that any software or hardware mechanism to disable chips becomes an exploitable vulnerability that bad actors could weaponize. The historical Clipper Chip precedent from the 1990s, designed with law enforcement backdoors, was famously broken by a young researcher.</p>\n<p>The Trump administration's position creates strategic irony: during Trump's first term, the US pressured allies to blacklist Huawei over espionage backdoor concerns, yet now seeks to force Nvidia to embed surveillance capabilities into its own products, giving other nations similar reasons to distrust American technology.</p>\n<p>Security experts and Nvidia argue kill switches for AI chips would create exploitable vulnerabilities rather than enhance security.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_kill-switch-for-ai-chips-is_20261219_am.png",
+    "image": "images/aifeed_kill-switch-for-ai-chips-is_20261219_am.png",
+    "sourceUrl": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "publishedAt": "2026-12-19T13:08:31.989Z",
+    "hashtags": [
+      "AIPolicyUSGovernment",
+      "Cybersecurity",
+      "ChipExportControl",
+      "Nvidia",
+      "TechPolicy"
+    ],
+    "igQuestion": "Kill switch or tracking: which is safer?",
+    "isVideo": false
+  },
+  {
     "id": "nvidia-is-making-ai-cloud-providers-20261218",
     "slug": "nvidia-is-making-ai-cloud-providers",
     "headline": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
