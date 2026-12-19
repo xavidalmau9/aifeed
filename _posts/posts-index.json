@@ -1,5 +1,26 @@
 [
   {
+    "id": "aidriven-cyberattacks-hit-state-unemployment-websites-20261219",
+    "slug": "aidriven-cyberattacks-hit-state-unemployment-websites",
+    "headline": "AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks",
+    "summary": "Dozens of states reportedly saw AI-powered cyberattacks compromise unemployment websites, leaving benefits in limbo.",
+    "body": "<p>Close to 40 state unemployment websites reportedly compromised by AI-powered cyberattacks.</p>\n<p>Dozens of states have reportedly experienced cyberattacks likely powered by new AI tools that compromised or took down websites for vital services like unemployment compensation. Reports began in early December, and close to 40 websites have reportedly been compromised. Some state unemployment systems remain down, leaving benefits in limbo during the holiday season.</p>\n<p>The outages pose immediate risks to unemployed people who depend on payments and claims. Personal information may have been stolen. Maryland, Connecticut, and Kansas labor departments' websites were among those reported down on Friday morning, with Connecticut estimating systems would be back online by Dec. 22.</p>\n<p>The FBI warned in November that hackers are using AI to quickly execute cyberattacks, with new software such as Artex making it easier for less sophisticated hackers to conduct more difficult break-ins.</p>\n<p>Government agencies face pressure to restore systems quickly while also identifying unauthorized changes, verifying data, and validating changes to minimize future attack risks. Recovery isn't quick or easy, requiring agencies to balance speed with security.</p>\n<p>AI-powered cyberattacks have reportedly compromised dozens of state unemployment systems, leaving benefits in limbo during the holiday season.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_aidriven-cyberattacks-hit-state-unemployment-websites_20261219_pm.png",
+    "image": "images/aifeed_aidriven-cyberattacks-hit-state-unemployment-websites_20261219_pm.png",
+    "sourceUrl": "https://www.cnet.com/tech/services-and-software/ai-driven-cybersecurity-attacks-unemployment-systems/",
+    "publishedAt": "2026-12-19T22:09:16.539Z",
+    "hashtags": [
+      "cybersecurity",
+      "AI",
+      "unemployment",
+      "cyberattacks",
+      "government"
+    ],
+    "igQuestion": "Should unemployment systems have better cybersecurity?",
+    "isVideo": false
+  },
+  {
     "id": "kill-switch-for-ai-chips-is-20261219",
     "slug": "kill-switch-for-ai-chips-is",
     "headline": "A Kill Switch for AI Chips Is a Security Nightmare",
