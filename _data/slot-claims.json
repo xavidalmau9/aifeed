@@ -1209,8 +1209,10 @@
       "tried": []
     },
     "2026-12-19:1": {
-      "status": "claimed",
-      "at": "2026-12-19T13:06:34.294Z",
+      "slug": "kill-switch-for-ai-chips-is",
+      "image": "aifeed_kill-switch-for-ai-chips-is_20261219_am.png",
+      "status": "posted",
+      "at": "2026-12-19T13:13:22.677Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
