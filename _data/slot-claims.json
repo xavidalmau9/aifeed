@@ -1215,8 +1215,10 @@
       "tried": []
     },
     "2026-12-19:2": {
-      "status": "claimed",
-      "at": "2026-12-19T22:07:14.125Z",
+      "slug": "aidriven-cyberattacks-hit-state-unemployment-websites",
+      "image": "aifeed_aidriven-cyberattacks-hit-state-unemployment-websites_20261219_pm.png",
+      "status": "posted",
+      "at": "2026-12-19T22:14:34.440Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
