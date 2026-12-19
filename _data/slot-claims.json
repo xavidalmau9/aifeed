@@ -1217,8 +1217,12 @@
     "2026-12-19:2": {
       "slug": "aidriven-cyberattacks-hit-state-unemployment-websites",
       "image": "aifeed_aidriven-cyberattacks-hit-state-unemployment-websites_20261219_pm.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "17923328169532841",
+      "igPermalink": "https://www.instagram.com/reel/DhJYbN_vZ4t/",
       "status": "posted",
-      "at": "2026-12-19T22:14:34.440Z",
+      "at": "2026-12-19T22:17:56.202Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
