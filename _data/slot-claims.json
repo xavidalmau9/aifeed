@@ -1223,8 +1223,12 @@
     "2026-12-20:1": {
       "slug": "california-compels-big-tech-to-label",
       "image": "aifeed_california-compels-big-tech-to-label_20261220_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "17966425143259320",
+      "igPermalink": "https://www.instagram.com/reel/DhLAAkjBScQ/",
       "status": "posted",
-      "at": "2026-12-20T13:19:16.859Z",
+      "at": "2026-12-20T13:23:04.221Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
