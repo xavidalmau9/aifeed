@@ -1,5 +1,26 @@
 [
   {
+    "id": "senate-approves-ai-chip-export-control-20261220",
+    "slug": "senate-approves-ai-chip-export-control",
+    "headline": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "summary": "Senate unanimously passed chip export controls aimed at preventing China from acquiring advanced American AI compute.",
+    "body": "<p>Senate unanimously passes AI chip export controls to block Chinese access to advanced American compute.</p>\n<p>The Senate passed comprehensive chip export control legislation overnight by unanimous consent, including language from three major bills: the AI Overwatch Act, Chip Security Act, and MATCH Act. The legislation aims to prevent China and other adversary nations from acquiring the most advanced American AI chips.</p>\n<p>The timing reflects ongoing security concerns and the recent Nvidia scandal. The Commerce Department recently blacklisted Megaspeed for suspected chip diversion to China after revelations about CEO Jensen Huang. Senators grilled Commerce Secretary Howard Lutnick about perceived slow-walking of export control enforcement.</p>\n<p>The bills create multiple barriers: the AI Overwatch Act bars exports of powerful AI chips to China, Iran, Cuba and North Korea. The MATCH Act blocks chipmaking equipment sales to adversary nations and creates consequences for allies not following suit. The Chip Security Act requires location verification of advanced AI chips.</p>\n<p>Senate leadership emphasized national security over corporate interests. Democratic Leader Chuck Schumer urged the House to pass immediately, stating the bill tells companies to stop putting profits over American security. Elizabeth Warren highlighted Congress's responsibility to ensure Big Tech does not prioritize profits over national security.</p>\n<p>The legislation now moves to the House for consideration as early as next week.</p>\n<p>Senate unanimously passes chip export controls to prevent Chinese access to advanced American AI technology amid Nvidia scandal.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_senate-approves-ai-chip-export-control_20261220_pm.png",
+    "image": "images/aifeed_senate-approves-ai-chip-export-control_20261220_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "publishedAt": "2026-12-20T22:47:23.173Z",
+    "hashtags": [
+      "AIPolicy",
+      "ExportControls",
+      "Semiconductors",
+      "USChinaTech",
+      "NationalSecurity"
+    ],
+    "igQuestion": "Should Congress restrict chip exports to China?",
+    "isVideo": false
+  },
+  {
     "id": "california-compels-big-tech-to-label-20261220",
     "slug": "california-compels-big-tech-to-label",
     "headline": "California Compels Big Tech to Label Media to Reveal Deepfakes",
