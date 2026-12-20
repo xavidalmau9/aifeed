@@ -1,5 +1,26 @@
 [
   {
+    "id": "california-compels-big-tech-to-label-20261220",
+    "slug": "california-compels-big-tech-to-label",
+    "headline": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+    "summary": "California's 2027 AI Transparency Act requires platforms to detect machine-readable labels in AI-generated media.",
+    "body": "<p>California's AI Transparency Act mandates detection of machine-readable labels in deepfake media starting January 2027.</p>\n<p>In 2025, deepfake video scams cost consumers and businesses an estimated $1.73 billion, according to cybersecurity firm Surfshark. One case saw an Italian bank chairman tricked into transferring €95 million. California is responding with legal pressure through the California AI Transparency Act (CAITA).</p>\n<p>CAITA requires large platforms like Meta to detect industry-standard generative-AI labels embedded in audio, images, and video starting January 2027. As of January 2028, camera and smartphone makers must offer watermarking on devices.</p>\n<p>Watermarking embeds data inside media files, making it harder to remove than metadata. However, watermarks increase computing costs and latency during encoding and decoding. If too strong or reused without a secret key, adversaries can reverse-engineer and forge them.</p>\n<p>The EU implemented similar requirements in 2026. Because California is central to technology markets, 2027 is the year engineers must field software and hardware to reveal deepfakes durably enough to survive internet distribution. Companies will need to agree on standards for interoperability.</p>\n<p>GetReal's Tina Nikoukhah warns California must accelerate efforts to defeat real-time deepfakes, where fraudsters swap faces or voices live during job interviews and investment scams. The same video-call technology used harmlessly can enable sophisticated fraud at speed.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_california-compels-big-tech-to-label_20261220_am.png",
+    "image": "images/aifeed_california-compels-big-tech-to-label_20261220_am.png",
+    "sourceUrl": "https://spectrum.ieee.org/california-deepfake-law",
+    "publishedAt": "2026-12-20T13:13:51.375Z",
+    "hashtags": [
+      "Deepfakes",
+      "CaliforniaAI",
+      "AI",
+      "Watermarking",
+      "MediaAuthentication"
+    ],
+    "igQuestion": "Watermarking or metadata: which should stop deepfakes?",
+    "isVideo": false
+  },
+  {
     "id": "aidriven-cyberattacks-hit-state-unemployment-websites-20261219",
     "slug": "aidriven-cyberattacks-hit-state-unemployment-websites",
     "headline": "AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks",

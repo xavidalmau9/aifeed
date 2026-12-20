@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-20T13:13:51.375Z",
+      "date": "2026-12-20",
+      "slot": 1,
+      "headline": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+      "canonUrl": "spectrum.ieee.org/california-deepfake-law",
+      "url": "https://spectrum.ieee.org/california-deepfake-law",
+      "slug": "california-compels-big-tech-to-label",
+      "image": "aifeed_california-compels-big-tech-to-label_20261220_am.png",
+      "photo": {
+        "dhash": "59b9b5d4d5d57464",
+        "phash": "2907e1ace9ccf05b",
+        "hist": [
+          66,
+          0,
+          0,
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          128,
+          0,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          1,
+          0,
+          0,
+          0,
+          230,
+          0,
+          0,
+          0,
+          10,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          39,
+          1,
+          0,
+          0,
+          0,
+          497
+        ],
+        "url": "https://spectrum.ieee.org/media-library/image.png?id=68899479&width=1200&height=600&coordinates=0%2C143%2C0%2C144",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-19T22:09:16.539Z",
       "date": "2026-12-19",
       "slot": 2,
@@ -10978,68 +11060,6 @@
     }
   ],
   "rankings": {
-    "2026-12-03": [
-      {
-        "rank": 1,
-        "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-        "canonUrl": "cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
-      },
-      {
-        "rank": 2,
-        "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
-        "canonUrl": "engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony"
-      },
-      {
-        "rank": 3,
-        "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-        "canonUrl": "cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
-      },
-      {
-        "rank": 4,
-        "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-        "canonUrl": "wired.com/story/deepfake-nude-ban-in-europe-not-working"
-      },
-      {
-        "rank": 5,
-        "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
-        "canonUrl": "cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
-      },
-      {
-        "rank": 6,
-        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
-      },
-      {
-        "rank": 7,
-        "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
-        "canonUrl": "engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours"
-      },
-      {
-        "rank": 8,
-        "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-        "canonUrl": "wired.com/story/new-human-rights-complaint-targets-openais-emissions"
-      },
-      {
-        "rank": 9,
-        "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
-        "canonUrl": "engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content"
-      },
-      {
-        "rank": 10,
-        "title": "AI isn’t killing entry-level jobs – it’s changing what employers want",
-        "canonUrl": "zdnet.com/innovation/ai-entry-level-jobs-impact-hiring"
-      },
-      {
-        "rank": 11,
-        "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-        "canonUrl": "cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html"
-      },
-      {
-        "rank": 12,
-        "title": "Bitcoin plunges 13% as quantum security worries grow",
-        "canonUrl": "cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
-      }
-    ],
     "2026-12-04": [
       {
         "rank": 1,
@@ -11779,6 +11799,28 @@
         "rank": 12,
         "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
         "canonUrl": "theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "rank": 1,
+        "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+        "canonUrl": "spectrum.ieee.org/california-deepfake-law"
+      },
+      {
+        "rank": 2,
+        "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+        "canonUrl": "wired.com/story/kernel-panic-border-control-data-exposures-fallout"
+      },
+      {
+        "rank": 3,
+        "title": "The year AI got better, and the backlash got worse",
+        "canonUrl": "theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+      },
+      {
+        "rank": 4,
+        "title": "Block Anthropic traffic from your websites",
+        "canonUrl": "github.com/lexuge/robotic"
       }
     ]
   }
