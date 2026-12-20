@@ -1229,8 +1229,12 @@
     "2026-12-20:2": {
       "slug": "senate-approves-ai-chip-export-control",
       "image": "aifeed_senate-approves-ai-chip-export-control_20261220_pm.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18125897359971191",
+      "igPermalink": "https://www.instagram.com/reel/DhMBmpOh3dl/",
       "status": "posted",
-      "at": "2026-12-20T22:52:52.194Z",
+      "at": "2026-12-20T22:56:14.694Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
