@@ -16,8 +16,8 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 ## Topics
 - [Industry](https://aifeed.run/news/topics/industry/): Big Tech moves, AI companies, deals, jobs and the business of artificial intelligence.
 - [Safety](https://aifeed.run/news/topics/safety/): AI safety, risks, misuse, deepfakes and what can go wrong with AI systems.
-- [Business](https://aifeed.run/news/topics/business/): How AI is changing companies, markets, money and work.
 - [Policy](https://aifeed.run/news/topics/policy/): AI laws, regulation, government action and court cases.
+- [Business](https://aifeed.run/news/topics/business/): How AI is changing companies, markets, money and work.
 - [Research](https://aifeed.run/news/topics/research/): New AI research, studies, benchmarks and scientific breakthroughs.
 - [Tools](https://aifeed.run/news/topics/tools/): AI tools and apps you can use, and what they do.
 - [Models](https://aifeed.run/news/topics/models/): New AI models from OpenAI, Google, Anthropic, Meta and others, and how they compare.
@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [California Compels Big Tech to Label Media to Reveal Deepfakes](https://aifeed.run/news/california-compels-big-tech-to-label/) — California's 2027 AI Transparency Act requires platforms to detect machine-readable labels in AI-generated media.
 - [AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks](https://aifeed.run/news/aidriven-cyberattacks-hit-state-unemployment-websites/) — Dozens of states reportedly saw AI-powered cyberattacks compromise unemployment websites, leaving benefits in limbo.
 - [A Kill Switch for AI Chips Is a Security Nightmare](https://aifeed.run/news/kill-switch-for-ai-chips-is/) — US Commerce Department plans mandatory kill switches for AI chips entering blacklisted territories; security experts and Nvidia oppose the approach as dangerously vulnerable.
 - [Nvidia is making AI cloud providers police their customers’ customers, documents show](https://aifeed.run/news/nvidia-is-making-ai-cloud-providers/) — Nvidia requires cloud providers to report export control violations and vet downstream customers accessing its chips.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [Jensen Huang scheduled to testify before Congress this week](https://aifeed.run/news/jensen-huang-scheduled-to-testify-before/) — Nvidia CEO Jensen Huang scheduled to testify before Congress this week on alleged China ties and chip smuggling.
 - [AI data center boom strains construction labor across the U.S.](https://aifeed.run/news/ai-data-center-boom-strains-construction/) — The construction industry needs 349,000 net new workers in 2026 to keep pace with AI data center demand.
 - [AI is tackling one of healthcare’s least glamorous problems: The staff rota](https://aifeed.run/news/ai-is-tackling-one-of-healthcares/) — Health-tech firms are using AI to build flexible staff schedules and cut paperwork, helping NHS organizations save on temporary staffing costs.
-- [German software firm SAP is reportedly cutting at least 10,000 jobs in AI push](https://aifeed.run/news/german-software-firm-sap-is-reportedly/) — SAP reportedly planning to cut at least 10,000 jobs as it reshapes operations around artificial intelligence.
