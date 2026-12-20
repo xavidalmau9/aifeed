@@ -1227,8 +1227,10 @@
       "tried": []
     },
     "2026-12-20:2": {
-      "status": "claimed",
-      "at": "2026-12-20T22:46:01.442Z",
+      "slug": "senate-approves-ai-chip-export-control",
+      "image": "aifeed_senate-approves-ai-chip-export-control_20261220_pm.png",
+      "status": "posted",
+      "at": "2026-12-20T22:52:52.194Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
