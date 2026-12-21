@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-22:1": {
-      "slug": "anthropic-takes-on-muse-with-claude",
-      "image": "aifeed_anthropic-takes-on-muse-with-claude_20261022_am.png",
-      "status": "posted",
-      "at": "2026-10-22T12:35:39.564Z",
-      "by": "github-actions"
-    },
     "2026-10-22:2": {
       "slug": "ai-guardrails-arent-stopping-criminal-hackers",
       "image": "aifeed_ai-guardrails-arent-stopping-criminal-hackers_20261022_pm.png",
@@ -1235,6 +1228,13 @@
       "igPermalink": "https://www.instagram.com/reel/DhMBmpOh3dl/",
       "status": "posted",
       "at": "2026-12-20T22:56:14.694Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-21:1": {
+      "status": "claimed",
+      "at": "2026-12-21T13:11:19.902Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
