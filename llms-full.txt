@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks](https://aifeed.run/news/microsoft-ceo-warns-ai-could-impose/) — Microsoft CEO warns AI could make cyberattacks faster and easier, potentially forcing companies to spend more on defense.
 - [Senate approves AI chip export control bills amid Nvidia scandal, sends to House](https://aifeed.run/news/senate-approves-ai-chip-export-control/) — Senate unanimously passed chip export controls aimed at preventing China from acquiring advanced American AI compute.
 - [California Compels Big Tech to Label Media to Reveal Deepfakes](https://aifeed.run/news/california-compels-big-tech-to-label/) — California's 2027 AI Transparency Act requires platforms to detect machine-readable labels in AI-generated media.
 - [AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks](https://aifeed.run/news/aidriven-cyberattacks-hit-state-unemployment-websites/) — Dozens of states reportedly saw AI-powered cyberattacks compromise unemployment websites, leaving benefits in limbo.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [The College Board says SAT test taker data was breached with help from AI](https://aifeed.run/news/the-college-board-says-sat-test/) — College Board suffered a data breach that may have used sophisticated AI tools, exposing student and professional data.
 - [Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft](https://aifeed.run/news/amazon-unveils-aipowered-word-processor-spreadsheet/) — Amazon announces Quick Docs, Sheets, and Slides alternatives to Microsoft Office with previews beginning December and January 2027.
 - [Jensen Huang scheduled to testify before Congress this week](https://aifeed.run/news/jensen-huang-scheduled-to-testify-before/) — Nvidia CEO Jensen Huang scheduled to testify before Congress this week on alleged China ties and chip smuggling.
-- [AI data center boom strains construction labor across the U.S.](https://aifeed.run/news/ai-data-center-boom-strains-construction/) — The construction industry needs 349,000 net new workers in 2026 to keep pace with AI data center demand.
