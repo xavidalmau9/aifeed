@@ -1235,8 +1235,12 @@
     "2026-12-21:1": {
       "slug": "microsoft-ceo-warns-ai-could-impose",
       "image": "aifeed_microsoft-ceo-warns-ai-could-impose_20261221_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "17948519208092570",
+      "igPermalink": "https://www.instagram.com/reel/DhNk4-AzRBI/",
       "status": "posted",
-      "at": "2026-12-21T13:19:17.053Z",
+      "at": "2026-12-21T13:23:33.720Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
