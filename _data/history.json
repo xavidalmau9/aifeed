@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-21T13:13:21.389Z",
+      "date": "2026-12-21",
+      "slot": 1,
+      "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+      "canonUrl": "cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "slug": "microsoft-ceo-warns-ai-could-impose",
+      "image": "aifeed_microsoft-ceo-warns-ai-could-impose_20261221_am.png",
+      "photo": {
+        "dhash": "7336b78f8f844c47",
+        "phash": "e91752b4511f591b",
+        "hist": [
+          211,
+          48,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          66,
+          0,
+          0,
+          0,
+          21,
+          63,
+          4,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          47,
+          56,
+          0,
+          0,
+          0,
+          17,
+          74,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          11,
+          0,
+          0,
+          0,
+          2,
+          358
+        ],
+        "url": "https://image.cnbcfm.com/api/v1/image/108471082-1793218589052-108471082-1793137958265-gettyimages-2300588268-AFP_D3UD8G4.jpeg?v=1795884525&w=1920&h=1080",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-20T22:47:23.173Z",
       "date": "2026-12-20",
       "slot": 2,
@@ -11142,68 +11224,6 @@
     }
   ],
   "rankings": {
-    "2026-12-04": [
-      {
-        "rank": 1,
-        "title": "Senators Grill Nvidia CEO Jensen Huang on Chip Smuggling, Affairs and Trump",
-        "canonUrl": "cnet.com/tech/services-and-software/nvidia-jensen-huang-senate-hearing-export-controls-2026-news"
-      },
-      {
-        "rank": 2,
-        "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-        "canonUrl": "cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
-      },
-      {
-        "rank": 3,
-        "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
-        "canonUrl": "engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony"
-      },
-      {
-        "rank": 4,
-        "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
-        "canonUrl": "engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance"
-      },
-      {
-        "rank": 5,
-        "title": "DoorDash confirms user data was lost in AI-enabled data breach",
-        "canonUrl": "engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach"
-      },
-      {
-        "rank": 6,
-        "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-        "canonUrl": "theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
-      },
-      {
-        "rank": 7,
-        "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
-        "canonUrl": "cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
-      },
-      {
-        "rank": 8,
-        "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
-        "canonUrl": "cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
-      },
-      {
-        "rank": 9,
-        "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-        "canonUrl": "cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
-      },
-      {
-        "rank": 10,
-        "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-        "canonUrl": "theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
-      },
-      {
-        "rank": 11,
-        "title": "Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption",
-        "canonUrl": "9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push"
-      },
-      {
-        "rank": 12,
-        "title": "Here’s how AI is hijacking the drug industry from the inside",
-        "canonUrl": "technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside"
-      }
-    ],
     "2026-12-05": [
       {
         "rank": 1,
@@ -11903,6 +11923,63 @@
         "rank": 4,
         "title": "Block Anthropic traffic from your websites",
         "canonUrl": "github.com/lexuge/robotic"
+      }
+    ],
+    "2026-12-21": [
+      {
+        "rank": 1,
+        "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+        "canonUrl": "cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+      },
+      {
+        "rank": 2,
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+      },
+      {
+        "rank": 3,
+        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "canonUrl": "cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+      },
+      {
+        "rank": 4,
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "canonUrl": "cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      },
+      {
+        "rank": 5,
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "canonUrl": "paul.koeck.dev/writeups/gemini-chat-titles"
+      },
+      {
+        "rank": 6,
+        "title": "Why People Hate Data Centers This Time Around",
+        "canonUrl": "wired.com/story/expired-tired-wired-why-people-hate-data-centers"
+      },
+      {
+        "rank": 7,
+        "title": "The year AI got better, and the backlash got worse",
+        "canonUrl": "theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+      },
+      {
+        "rank": 8,
+        "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+        "canonUrl": "wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950"
+      },
+      {
+        "rank": 9,
+        "title": "The six worst technologies of 2026",
+        "canonUrl": "technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026"
+      },
+      {
+        "rank": 10,
+        "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+        "canonUrl": "wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers"
+      },
+      {
+        "rank": 11,
+        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
       }
     ]
   }

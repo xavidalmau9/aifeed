@@ -1,5 +1,26 @@
 [
   {
+    "id": "microsoft-ceo-warns-ai-could-impose-20261221",
+    "slug": "microsoft-ceo-warns-ai-could-impose",
+    "headline": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+    "summary": "Microsoft CEO warns AI could make cyberattacks faster and easier, potentially forcing companies to spend more on defense.",
+    "body": "<p>Microsoft CEO Satya Nadella warned that artificial intelligence could make cyberattacks faster and easier, forcing companies to spend more just to maintain their current security levels. He wrote on LinkedIn that AI models are finding vulnerabilities everywhere and things are breaking faster than they can be fixed.</p>\n<p>Nadella likened the situation to fires that are cheap to start but costly to defend against. He said each advance in offensive AI capability brings more attacks and faster ones, with companies losing time in a multiplicative way.</p>\n<p>The warning reflects broader concerns about rapid AI development. Bill Gates told CNBC he expected AI-powered cyberattacks to take place weekly over the next year as hackers use increasingly sophisticated models.</p>\n<p>Nadella proposed three concrete steps: cybersecurity teams should get early access to powerful AI tools, pricing of defensive AI should be closer to running costs to prevent each model release from driving up security expenses, and systems need to be made harder to breach and faster to defend.</p>\n<p>The warning comes as the number of cyberattacks has soared in recent months, with firms hired to manage fallout becoming overwhelmed as requests jumped nearly threefold. Many tech executives are pushing for AI regulation despite AI fueling an infrastructure boom.</p>\n<p>Nadella warns that without safeguards, AI advances could force companies into an endless cycle of rising defense spending.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_microsoft-ceo-warns-ai-could-impose_20261221_am.png",
+    "image": "images/aifeed_microsoft-ceo-warns-ai-could-impose_20261221_am.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+    "publishedAt": "2026-12-21T13:13:21.389Z",
+    "hashtags": [
+      "Microsoft",
+      "AI",
+      "Cybersecurity",
+      "Nadella",
+      "Defense"
+    ],
+    "igQuestion": "Should AI labs focus more on defense than offense?",
+    "isVideo": false
+  },
+  {
     "id": "senate-approves-ai-chip-export-control-20261220",
     "slug": "senate-approves-ai-chip-export-control",
     "headline": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
