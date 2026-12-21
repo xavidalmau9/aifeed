@@ -1233,8 +1233,10 @@
       "tried": []
     },
     "2026-12-21:1": {
-      "status": "claimed",
-      "at": "2026-12-21T13:11:19.902Z",
+      "slug": "microsoft-ceo-warns-ai-could-impose",
+      "image": "aifeed_microsoft-ceo-warns-ai-could-impose_20261221_am.png",
+      "status": "posted",
+      "at": "2026-12-21T13:19:17.053Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
