@@ -1248,8 +1248,12 @@
     "2026-12-21:2": {
       "slug": "openai-says-an-experimental-ai-model",
       "image": "aifeed_openai-says-an-experimental-ai-model_20261221_pm.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18117758624164602",
+      "igPermalink": "https://www.instagram.com/reel/DhOh650TfSB/",
       "status": "posted",
-      "at": "2026-12-21T22:13:00.863Z",
+      "at": "2026-12-21T22:17:07.616Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
