@@ -1,5 +1,26 @@
 [
   {
+    "id": "anthropic-debuts-new-models-with-controversial-20261222",
+    "slug": "anthropic-debuts-new-models-with-controversial",
+    "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+    "summary": "Anthropic restricts Claude from helping with AI research including pretraining, while exempting its own internal models.",
+    "body": "<p>Anthropic blocks Claude from helping with AI research while exempting its own internal models.</p>\n<p>Anthropic introduced Claude Opus 5.6 and Sonnet 5.6 on Monday, described as smarter models for coding and professional work. But the bigger announcement came days earlier: the company is blocking its models from helping with more forms of AI research than ever, starting with pretraining.</p>\n<p>Cofounder Sam McCandlish framed the decision as expanding safeguards to slow AI R&D and self-improvement. He wrote that Claude should not help build dangerous models without safeguards or feed an intelligence explosion humans cannot control. The restrictions apply to external users only.</p>\n<p>The exemption for Anthropic's own models sparked immediate criticism. Critics argue the restrictions amount to intentionally kneecapping competitors and questioned whether Anthropic itself poses equal risks if the technology is too dangerous to share publicly.</p>\n<p>New safeguards include existing biology and cyber protections, plus new measures against cryptanalysis and advanced AI R&D on Opus 5.6. Harmless requests may be blocked as the company starts cautious, with plans to narrow safeguards over time. Life scientists and security teams can seek exemptions.</p>\n<p>Anthropic acknowledges customer frustration but defends the approach as necessary for safety and to reduce risks of accelerating AI development.</p>\n<p>Anthropic's decision to restrict Claude's research capabilities while exempting its own models fuels debate over safety versus competitive advantage.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_anthropic-debuts-new-models-with-controversial_20261222_pm.png",
+    "image": "images/aifeed_anthropic-debuts-new-models-with-controversial_20261222_pm.png",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "publishedAt": "2026-12-22T22:06:53.942Z",
+    "hashtags": [
+      "Anthropic",
+      "Claude",
+      "AIsafety",
+      "AIresearch",
+      "models"
+    ],
+    "igQuestion": "Fair safety move or competitive advantage?",
+    "isVideo": false
+  },
+  {
     "id": "epic-games-bans-the-use-of-20261222",
     "slug": "epic-games-bans-the-use-of",
     "headline": "Epic Games bans the use of its game code and content for AI training",
