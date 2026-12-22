@@ -1250,8 +1250,12 @@
     "2026-12-22:2": {
       "slug": "anthropic-debuts-new-models-with-controversial",
       "image": "aifeed_anthropic-debuts-new-models-with-controversial_20261222_pm.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18116370752351272",
+      "igPermalink": "https://www.instagram.com/reel/DhRGp0LAckF/",
       "status": "posted",
-      "at": "2026-12-22T22:12:53.363Z",
+      "at": "2026-12-22T22:16:34.673Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
