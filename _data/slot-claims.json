@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-23:2": {
-      "slug": "hugging-faces-new-ai-biology-model",
-      "image": "aifeed_hugging-faces-new-ai-biology-model_20261023_pm.png",
-      "status": "posted",
-      "at": "2026-10-23T21:22:24.907Z",
-      "by": "github-actions"
-    },
     "2026-10-24:1": {
       "slug": "ais-black-october-critical-php-flaws",
       "image": "aifeed_ais-black-october-critical-php-flaws_20261024_am.png",
@@ -1250,6 +1243,13 @@
       "igPermalink": "https://www.instagram.com/reel/DhQIqj3K5Oj/",
       "status": "posted",
       "at": "2026-12-22T13:14:52.430Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-22:2": {
+      "status": "claimed",
+      "at": "2026-12-22T22:05:00.612Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
