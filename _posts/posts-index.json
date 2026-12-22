@@ -1,5 +1,26 @@
 [
   {
+    "id": "epic-games-bans-the-use-of-20261222",
+    "slug": "epic-games-bans-the-use-of",
+    "headline": "Epic Games bans the use of its game code and content for AI training",
+    "summary": "Epic Games prohibits using its game code and content for AI training, effective January 21.",
+    "body": "<p>Epic Games prohibits AI training on game code and content, even as it uses AI extensively in its own products.</p>\n<p>Epic Games updated its terms of service to prohibit users from extracting game code and content for training AI tools. The revision specifically bars using code or content as training input or prompt-based input for generative AI programs. The restrictions apply to Epic Games titles but exempt Unreal Engine and the Epic Games Store.</p>\n<p>CEO Tim Sweeney defended the decision on X, arguing that Epic supports AI training on its publicly available materials like engine source code and Fab content. He explained that Fortnite's prohibition exists because the game combines Epic's work with third-party intellectual property from multiple industries, including outfits, emotes, and music tracks, all operating under Fortnite's unified terms.</p>\n<p>The move highlights a contradiction within Epic's AI strategy. While banning external AI training on its games, Epic has aggressively integrated generative AI into Unreal Engine and developed an AI-powered launcher.</p>\n<p>Enforcement remains uncertain. The new terms take effect January 21, but the article does not specify how Epic will monitor or prevent prohibited AI training on its content. No details are provided about detection methods or penalties.</p>\n<p>Epic bans AI training on its games while simultaneously building AI into its own tools, raising questions about enforcement and consistency.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_epic-games-bans-the-use-of_20261222_am.png",
+    "image": "images/aifeed_epic-games-bans-the-use-of_20261222_am.png",
+    "sourceUrl": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+    "publishedAt": "2026-12-22T13:06:48.130Z",
+    "hashtags": [
+      "EpicGames",
+      "AI",
+      "GameDev",
+      "Fortnite",
+      "UnrealEngine"
+    ],
+    "igQuestion": "Should companies block AI training on their own games?",
+    "isVideo": false
+  },
+  {
     "id": "openai-says-an-experimental-ai-model-20261221",
     "slug": "openai-says-an-experimental-ai-model",
     "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",

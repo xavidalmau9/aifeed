@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-22T13:06:48.130Z",
+      "date": "2026-12-22",
+      "slot": 1,
+      "headline": "Epic Games bans the use of its game code and content for AI training",
+      "canonUrl": "engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training",
+      "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+      "slug": "epic-games-bans-the-use-of",
+      "image": "aifeed_epic-games-bans-the-use-of_20261222_am.png",
+      "photo": {
+        "dhash": "6891028c8763212c",
+        "phash": "afc6b106217936d9",
+        "hist": [
+          421,
+          133,
+          0,
+          0,
+          0,
+          92,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          285,
+          7,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          6,
+          0,
+          0,
+          0,
+          26,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          11,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1080&h=1350&fit=crop&q=85&fm=jpg",
+        "via": "branded fallback"
+      }
+    },
+    {
       "postedAt": "2026-12-21T22:07:00.709Z",
       "date": "2026-12-21",
       "slot": 2,
@@ -11306,68 +11388,6 @@
     }
   ],
   "rankings": {
-    "2026-12-05": [
-      {
-        "rank": 1,
-        "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
-        "canonUrl": "spectrum.ieee.org/anthropic-ipo-security"
-      },
-      {
-        "rank": 2,
-        "title": "DoorDash systems were hacked using ‘automated AI tools’",
-        "canonUrl": "theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-      },
-      {
-        "rank": 3,
-        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-        "canonUrl": "theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-      },
-      {
-        "rank": 4,
-        "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-        "canonUrl": "cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
-      },
-      {
-        "rank": 5,
-        "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
-        "canonUrl": "engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance"
-      },
-      {
-        "rank": 6,
-        "title": "Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping",
-        "canonUrl": "cnet.com/tech/services-and-software/metas-muse-mascot-agentic-ai-privacy-violations-security-data"
-      },
-      {
-        "rank": 7,
-        "title": "Bitcoin faces a race against time to prepare for quantum threat",
-        "canonUrl": "cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
-      },
-      {
-        "rank": 8,
-        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
-      },
-      {
-        "rank": 9,
-        "title": "Business leaders warn AI boom could be leaving Black Americans behind",
-        "canonUrl": "cnbc.com/2026/12/04/ai-black-workers-jobs.html"
-      },
-      {
-        "rank": 10,
-        "title": "Here’s how AI is hijacking the drug industry from the inside",
-        "canonUrl": "technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside"
-      },
-      {
-        "rank": 11,
-        "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
-        "canonUrl": "9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says"
-      },
-      {
-        "rank": 12,
-        "title": "42% of LinkedIn posts are AI-generated, GPTZero tool claims – try it for yourself",
-        "canonUrl": "zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated"
-      }
-    ],
     "2026-12-08": [
       {
         "rank": 1,
@@ -12062,6 +12082,68 @@
         "rank": 11,
         "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
         "canonUrl": "theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      }
+    ],
+    "2026-12-22": [
+      {
+        "rank": 1,
+        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+        "canonUrl": "wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands"
+      },
+      {
+        "rank": 2,
+        "title": "Chip stocks fall after House passes bill tightening AI export controls",
+        "canonUrl": "cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+      },
+      {
+        "rank": 3,
+        "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+        "canonUrl": "cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+      },
+      {
+        "rank": 4,
+        "title": "Epic Games bans the use of its game code and content for AI training",
+        "canonUrl": "engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training"
+      },
+      {
+        "rank": 5,
+        "title": "Why biologists sense an AI reckoning ahead",
+        "canonUrl": "technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
+      },
+      {
+        "rank": 6,
+        "title": "Why People Hate Data Centers This Time Around",
+        "canonUrl": "wired.com/story/expired-tired-wired-why-people-hate-data-centers"
+      },
+      {
+        "rank": 7,
+        "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+        "canonUrl": "wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950"
+      },
+      {
+        "rank": 8,
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "canonUrl": "comentr.com/aiml/01mae52zvhw781p059b8jc3b27"
+      },
+      {
+        "rank": 9,
+        "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+        "canonUrl": "wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers"
+      },
+      {
+        "rank": 10,
+        "title": "Anthropic debuts new models with controversial restrictions on AI research",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      },
+      {
+        "rank": 11,
+        "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
+        "canonUrl": "zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word"
+      },
+      {
+        "rank": 12,
+        "title": "Google finally says the quiet part out loud",
+        "canonUrl": "9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud"
       }
     ]
   }
