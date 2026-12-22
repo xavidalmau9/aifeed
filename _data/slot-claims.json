@@ -1244,8 +1244,12 @@
     "2026-12-22:1": {
       "slug": "epic-games-bans-the-use-of",
       "image": "aifeed_epic-games-bans-the-use-of_20261222_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18150335281591491",
+      "igPermalink": "https://www.instagram.com/reel/DhQIqj3K5Oj/",
       "status": "posted",
-      "at": "2026-12-22T13:11:37.114Z",
+      "at": "2026-12-22T13:14:52.430Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
