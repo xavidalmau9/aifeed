@@ -1256,8 +1256,12 @@
     "2026-12-23:1": {
       "slug": "google-said-the-contract-is-breaking",
       "image": "aifeed_google-said-the-contract-is-breaking_20261223_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18141428785677744",
+      "igPermalink": "https://www.instagram.com/reel/DhStxjlz9iW/",
       "status": "posted",
-      "at": "2026-12-23T13:12:46.386Z",
+      "at": "2026-12-23T13:17:39.899Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
