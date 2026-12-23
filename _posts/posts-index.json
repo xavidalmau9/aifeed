@@ -1,5 +1,26 @@
 [
   {
+    "id": "leaked-motorola-moto-ai-pin-uses-20261223",
+    "slug": "leaked-motorola-moto-ai-pin-uses",
+    "headline": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
+    "summary": "Motorola's leaked Moto AI Pin wearable uses a physical camera shutter for privacy control alongside voice-command imaging.",
+    "body": "<p>Motorola's leaked Moto AI Pin wearable uses physical camera shutter for privacy.</p>\n<p>According to a leak, Motorola is developing the Moto AI Pin, a wearable AI device that combines its Qira AI assistant with a 16MP camera. The form factor allows it to be worn as a necklace or attached to a shirt, similar to Humane's AI Pin approach but without a tiny projector.</p>\n<p>The device captures images and video through voice commands, with Qira using that context to provide contextual assistance. This approach mirrors how Gemini Live functions on Android XR, taking in surrounding information to offer enhanced help beyond text input.</p>\n<p>Motorola differentiates its privacy approach by using a physical camera shutter to block the sensor when inactive, paired with a status LED that indicates when the camera is blocked.</p>\n<p>Motorola has expanded its AI ecosystem across multiple product categories, with Qira already integrated into phones like the Signature 27 and appearing in leaks for future devices including next-gen Buds Loop earbuds.</p>\n<p>The Moto AI Pin may launch during CES 2027, positioning it alongside other anticipated Motorola releases including the Razr 2027 and a rumored wide version of the Razr Fold.</p>",
+    "category": "Hardware",
+    "imageUrl": "https://aifeed.run/images/aifeed_leaked-motorola-moto-ai-pin-uses_20261223_pm.png",
+    "image": "images/aifeed_leaked-motorola-moto-ai-pin-uses_20261223_pm.png",
+    "sourceUrl": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
+    "publishedAt": "2026-12-23T22:14:10.574Z",
+    "hashtags": [
+      "MotorolaAI",
+      "Qira",
+      "Wearable",
+      "AI",
+      "Privacy"
+    ],
+    "igQuestion": "Physical camera cover or just an LED indicator?",
+    "isVideo": false
+  },
+  {
     "id": "google-said-the-contract-is-breaking-20261223",
     "slug": "google-said-the-contract-is-breaking",
     "headline": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
