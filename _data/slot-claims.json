@@ -1254,8 +1254,10 @@
       "tried": []
     },
     "2026-12-23:1": {
-      "status": "claimed",
-      "at": "2026-12-23T13:05:17.578Z",
+      "slug": "google-said-the-contract-is-breaking",
+      "image": "aifeed_google-said-the-contract-is-breaking_20261223_am.png",
+      "status": "posted",
+      "at": "2026-12-23T13:12:46.386Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
