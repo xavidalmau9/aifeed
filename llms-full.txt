@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [Leaked Motorola Moto AI Pin uses a physical cover to block the camera](https://aifeed.run/news/leaked-motorola-moto-ai-pin-uses/) — Motorola's leaked Moto AI Pin wearable uses a physical camera shutter for privacy control alongside voice-command imaging.
 - [Google said ‘the contract is breaking’ for websites amid AI search, then deleted it](https://aifeed.run/news/google-said-the-contract-is-breaking/) — Google deleted a blog post acknowledging AI search is reducing traffic to publisher websites after SEO community attention.
 - [Anthropic debuts new models with controversial restrictions on AI research](https://aifeed.run/news/anthropic-debuts-new-models-with-controversial/) — Anthropic restricts Claude from helping with AI research including pretraining, while exempting its own internal models.
 - [Epic Games bans the use of its game code and content for AI training](https://aifeed.run/news/epic-games-bans-the-use-of/) — Epic Games prohibits using its game code and content for AI training, effective January 21.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - ['Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning](https://aifeed.run/news/do-not-ignore-this-tech-giants/) — Eight tech giants back NSA guidance for rapid adoption of post-quantum cryptography standards.
 - [Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.](https://aifeed.run/news/nvidias-chips-helped-train-chinese-satellites/) — Nvidia A800 chips trained a Chinese satellite sold to Iran that targeted U.S. military bases, CNBC documents show.
 - [Google will allow you to opt out of AI training without losing your search history](https://aifeed.run/news/google-will-allow-you-to-opt/) — Google now lets users block AI training while keeping search history, reversing its earlier all-or-nothing policy.
-- [Anthropic seemed poised to end privacy — then its research dropped](https://aifeed.run/news/anthropic-seemed-poised-to-end-privacy/) — Anthropic's cryptography papers address rumors of RSA breaks; company says findings show no practical threat today.
