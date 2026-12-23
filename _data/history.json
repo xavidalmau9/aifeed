@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-23T13:07:26.065Z",
+      "date": "2026-12-23",
+      "slot": 1,
+      "headline": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+      "canonUrl": "9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted",
+      "url": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
+      "slug": "google-said-the-contract-is-breaking",
+      "image": "aifeed_google-said-the-contract-is-breaking_20261223_am.png",
+      "photo": {
+        "dhash": "c7771747473b3f1b",
+        "phash": "8813542bf15f817f",
+        "hist": [
+          917,
+          6,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          19,
+          0,
+          0,
+          0,
+          2,
+          33,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          5,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-ai-mode-2.jpg?quality=82&strip=all&resize=1200,628",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-22T22:06:53.942Z",
       "date": "2026-12-22",
       "slot": 2,
@@ -11470,68 +11552,6 @@
     }
   ],
   "rankings": {
-    "2026-12-08": [
-      {
-        "rank": 1,
-        "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
-        "canonUrl": "engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on"
-      },
-      {
-        "rank": 2,
-        "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-        "canonUrl": "cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
-      },
-      {
-        "rank": 3,
-        "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-        "canonUrl": "cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
-      },
-      {
-        "rank": 4,
-        "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
-      },
-      {
-        "rank": 5,
-        "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-        "canonUrl": "cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
-      },
-      {
-        "rank": 6,
-        "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
-        "canonUrl": "cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"
-      },
-      {
-        "rank": 7,
-        "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-        "canonUrl": "arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service"
-      },
-      {
-        "rank": 8,
-        "title": "California bill would place third-party safety auditors in major AI companies",
-        "canonUrl": "engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies"
-      },
-      {
-        "rank": 9,
-        "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-        "canonUrl": "technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown"
-      },
-      {
-        "rank": 10,
-        "title": "AI just got way better at remote work – but don’t freak out yet, CAIS researcher says",
-        "canonUrl": "zdnet.com/innovation/ai-remote-work-improvements-cais"
-      },
-      {
-        "rank": 11,
-        "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-        "canonUrl": "arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing"
-      },
-      {
-        "rank": 12,
-        "title": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
-        "canonUrl": "zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z"
-      }
-    ],
     "2026-12-09": [
       {
         "rank": 1,
@@ -12226,6 +12246,68 @@
         "rank": 12,
         "title": "Google finally says the quiet part out loud",
         "canonUrl": "9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "rank": 1,
+        "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+        "canonUrl": "cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+      },
+      {
+        "rank": 2,
+        "title": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+        "canonUrl": "cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
+      },
+      {
+        "rank": 3,
+        "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+        "canonUrl": "cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+      },
+      {
+        "rank": 4,
+        "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+        "canonUrl": "zdnet.com/tech/apple-ios-27-3-1-zero-day-patch"
+      },
+      {
+        "rank": 5,
+        "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+        "canonUrl": "endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace"
+      },
+      {
+        "rank": 6,
+        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+      },
+      {
+        "rank": 7,
+        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "canonUrl": "theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      },
+      {
+        "rank": 8,
+        "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+        "canonUrl": "9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted"
+      },
+      {
+        "rank": 9,
+        "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
+        "canonUrl": "9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera"
+      },
+      {
+        "rank": 10,
+        "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+        "canonUrl": "cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
+      },
+      {
+        "rank": 11,
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "canonUrl": "news.ycombinator.com/item?id=51016411"
+      },
+      {
+        "rank": 12,
+        "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+        "canonUrl": "cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
       }
     ]
   }

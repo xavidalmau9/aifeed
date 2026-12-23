@@ -1,5 +1,26 @@
 [
   {
+    "id": "google-said-the-contract-is-breaking-20261223",
+    "slug": "google-said-the-contract-is-breaking",
+    "headline": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+    "summary": "Google deleted a blog post acknowledging AI search is reducing traffic to publisher websites after SEO community attention.",
+    "body": "<p>Google publicly stated the website-search engine contract is breaking due to AI, then deleted the admission.</p>\n<p>Google Cloud Product Manager Vinod Muralidhar published a blog post on December 15 stating that \"the contract is breaking\" between websites and crawlers, the foundational exchange that has driven web traffic for 25 years. The post, deleted after gaining SEO community attention on December 20, explained that for 25 years search engines crawled HTML, ranked it, and sent users through ten blue links. AI answer engines now ingest content directly, summarize it, and present one answer, leaving users with no reason to click through to sources.</p>\n<p>The deleted post acknowledged that if crawlers cannot parse a website, the content doesn't appear in AI responses with no ranking penalty, meaning websites remain unaware they're absent.</p>\n<p>The specific \"contract is breaking\" language resonated throughout the SEO community as candid admission of what studies show: traffic to the broader web has declined significantly since Google's AI Search push.</p>\n<p>The removal occurred shortly after gaining widespread attention from the SEO community on December 20.</p>",
+    "category": "Business",
+    "imageUrl": "https://aifeed.run/images/aifeed_google-said-the-contract-is-breaking_20261223_am.png",
+    "image": "images/aifeed_google-said-the-contract-is-breaking_20261223_am.png",
+    "sourceUrl": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
+    "publishedAt": "2026-12-23T13:07:26.065Z",
+    "hashtags": [
+      "Google",
+      "AIsearch",
+      "SEO",
+      "WebTraffic",
+      "GoogleZero"
+    ],
+    "igQuestion": "Is Google Zero actually happening?",
+    "isVideo": false
+  },
+  {
     "id": "anthropic-debuts-new-models-with-controversial-20261222",
     "slug": "anthropic-debuts-new-models-with-controversial",
     "headline": "Anthropic debuts new models with controversial restrictions on AI research",
