@@ -1,5 +1,26 @@
 [
   {
+    "id": "ai-chip-curbs-await-trumps-call-20261224",
+    "slug": "ai-chip-curbs-await-trumps-call",
+    "headline": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+    "summary": "Trump delayed deciding on AI chip export legislation as China reportedly weighs rare earth export restrictions and S&P downgraded Nvidia's credit.",
+    "body": "<p>Trump's decision on AI chip export legislation remains unclear as China reportedly considers rare earth export restrictions and S&P downgraded Nvidia's credit rating.</p>\n<p>President Donald Trump on Tuesday declined to commit to signing bipartisan legislation aimed at tightening U.S. export controls on advanced AI chips. When asked by reporters outside his Mar-a-Lago club in Florida, Trump responded only 'We'll see,' leaving markets uncertain about the bill's fate. The legislation has received widespread bipartisan support as lawmakers push for stricter controls on chip exports.</p>\n<p>The bill gained momentum following a scandal involving Nvidia CEO Jensen Huang. Trump backed Huang's return to Nvidia after the CEO was briefly ousted following reports of extramarital affairs, putting the president at odds with allies who opposed Huang's reinstatement. Trump told The Wall Street Journal the bill could harm chip stocks and likely cause a large-scale trade war.</p>\n<p>Reports emerged Wednesday that China is considering tightening rare earth export restrictions if the U.S. proceeds with the chip export bill, with Reuters reporting Beijing is considering a possible outright ban. Shares of rare earth miners jumped in extended trading, with MP Materials, USA Rare Earth, Trilogy Metals, NioCorp rising 2 to 6 percent, while Critical Metals jumped nearly 10 percent. China's Foreign Ministry did not immediately respond to comment requests.</p>\n<p>S&P Global Ratings lowered Nvidia's long-term credit rating by one notch to AA- from AA on Tuesday, highlighting potential risks in AI infrastructure financing as billions in commitments are tied to the chipmaker's creditworthiness.</p>\n<p>S&P indicated it could downgrade Nvidia again if the company pursues a more aggressive financial policy, such as material shareholder returns or credit support to partners and customers, or if its debt-to-EBITDA ratio rises above 1.5 times.</p>\n<p>Trump's pending decision on chip export legislation creates uncertainty as China reportedly weighs rare earth restrictions and S&P downgraded Nvidia's credit rating.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_ai-chip-curbs-await-trumps-call_20261224_pm.png",
+    "image": "images/aifeed_ai-chip-curbs-await-trumps-call_20261224_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+    "publishedAt": "2026-12-24T22:06:52.829Z",
+    "hashtags": [
+      "Trump",
+      "AIChips",
+      "China",
+      "Nvidia",
+      "RareEarth"
+    ],
+    "igQuestion": "Will Trump sign the chip export bill?",
+    "isVideo": false
+  },
+  {
     "id": "ai-is-accelerating-cyberattacks-experts-warn-20261224",
     "slug": "ai-is-accelerating-cyberattacks-experts-warn",
     "headline": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
