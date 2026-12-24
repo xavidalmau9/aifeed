@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-25:2": {
-      "slug": "apple-work-the-browser-is-the",
-      "image": "aifeed_apple-work-the-browser-is-the_20261025_pm.png",
-      "status": "posted",
-      "at": "2026-10-25T21:21:19.495Z",
-      "by": "github-actions"
-    },
     "2026-10-26:1": {
       "slug": "spacex-closes-40-billion-debt-deal",
       "image": "aifeed_spacex-closes-40-billion-debt-deal_20261026_am.png",
@@ -1274,6 +1267,13 @@
       "igPermalink": "https://www.instagram.com/reel/DhVSnkSBNr2/",
       "status": "posted",
       "at": "2026-12-24T13:18:05.814Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-24:2": {
+      "status": "claimed",
+      "at": "2026-12-24T22:04:44.254Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
