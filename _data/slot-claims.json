@@ -1266,8 +1266,10 @@
       "tried": []
     },
     "2026-12-24:1": {
-      "status": "claimed",
-      "at": "2026-12-24T13:05:55.317Z",
+      "slug": "ai-is-accelerating-cyberattacks-experts-warn",
+      "image": "aifeed_ai-is-accelerating-cyberattacks-experts-warn_20261224_am.png",
+      "status": "posted",
+      "at": "2026-12-24T13:13:03.976Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
