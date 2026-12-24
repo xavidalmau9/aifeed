@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [AI chip curbs await Trump’s call as China reportedly weighs retaliation](https://aifeed.run/news/ai-chip-curbs-await-trumps-call/) — Trump delayed deciding on AI chip export legislation as China reportedly weighs rare earth export restrictions and S&P downgraded Nvidia's credit.
 - [AI is accelerating cyberattacks — experts warn of even more damage in 2027](https://aifeed.run/news/ai-is-accelerating-cyberattacks-experts-warn/) — AI-powered cyberattacks accelerated sharply in 2026, compressing attack timelines and increasing scale; experts warn 2027 risks greater damage.
 - [Leaked Motorola Moto AI Pin uses a physical cover to block the camera](https://aifeed.run/news/leaked-motorola-moto-ai-pin-uses/) — Motorola's leaked Moto AI Pin wearable uses a physical camera shutter for privacy control alongside voice-command imaging.
 - [Google said ‘the contract is breaking’ for websites amid AI search, then deleted it](https://aifeed.run/news/google-said-the-contract-is-breaking/) — Google deleted a blog post acknowledging AI search is reducing traffic to publisher websites after SEO community attention.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [Amazon bans AI toys that taught kids about bondage and finding knives](https://aifeed.run/news/amazon-bans-ai-toys-that-taught/) — Amazon delists AI toys lacking safeguards and requires pre-approval after safety failures with children.
 - [DoorDash confirms user data was lost in AI-enabled data breach](https://aifeed.run/news/doordash-confirms-user-data-was-lost/) — DoorDash discovered unauthorized actors used AI tools to steal customer data between October and November.
 - ['Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning](https://aifeed.run/news/do-not-ignore-this-tech-giants/) — Eight tech giants back NSA guidance for rapid adoption of post-quantum cryptography standards.
-- [Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.](https://aifeed.run/news/nvidias-chips-helped-train-chinese-satellites/) — Nvidia A800 chips trained a Chinese satellite sold to Iran that targeted U.S. military bases, CNBC documents show.
