@@ -1,5 +1,26 @@
 [
   {
+    "id": "ai-is-accelerating-cyberattacks-experts-warn-20261224",
+    "slug": "ai-is-accelerating-cyberattacks-experts-warn",
+    "headline": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+    "summary": "AI-powered cyberattacks accelerated sharply in 2026, compressing attack timelines and increasing scale; experts warn 2027 risks greater damage.",
+    "body": "<p>Cyberattacks powered by AI increased sharply in 2026, with experts warning 2027 could bring even greater damage.</p>\n<p>Artificial intelligence significantly accelerated cybercrime in 2026, causing widespread disruption across supply chains, critical infrastructure, and businesses globally. Cybersecurity experts told CNBC that attacks are likely to become more damaging in 2027 as AI technology advances, leaving organizations facing unprecedented challenges.</p>\n<p>AI is enabling hackers to probe multiple targets simultaneously and move faster when discovering vulnerabilities. CrowdStrike documented roughly 600 AI-assisted intrusions during October and November, while the FBI Cyber Division reports that attacks previously requiring weeks or months now occur in less than three hours.</p>\n<p>The surge in breaches reflects how bad actors leverage AI to expand attack speed and scale.</p>\n<p>Physical infrastructure proved vulnerable to AI-coordinated attacks, as European supermarkets experienced coordinated cyberattacks on refrigeration systems in October and November that spoiled food and caused tens of millions of euros in losses. Meanwhile, online retailers and critical services like Australian supermarket chain Woolworths experienced extended outages causing significant operational and financial disruption.</p>\n<p>Cybersecurity firms report being overwhelmed by breach response requests, with some turning away hacked companies entirely.</p>\n<p>AI has fundamentally accelerated cyberattacks in 2026, compressing attack timelines from months to hours while increasing scale and sophistication.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_ai-is-accelerating-cyberattacks-experts-warn_20261224_am.png",
+    "image": "images/aifeed_ai-is-accelerating-cyberattacks-experts-warn_20261224_am.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+    "publishedAt": "2026-12-24T13:07:33.843Z",
+    "hashtags": [
+      "Cybersecurity",
+      "AI",
+      "Cyberattacks",
+      "Infrastructure",
+      "Security"
+    ],
+    "igQuestion": "Will your company be ready for 2027 cyberattacks?",
+    "isVideo": false
+  },
+  {
     "id": "leaked-motorola-moto-ai-pin-uses-20261223",
     "slug": "leaked-motorola-moto-ai-pin-uses",
     "headline": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",

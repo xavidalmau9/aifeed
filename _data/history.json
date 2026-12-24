@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-24T13:07:33.843Z",
+      "date": "2026-12-24",
+      "slot": 1,
+      "headline": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "canonUrl": "cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "slug": "ai-is-accelerating-cyberattacks-experts-warn",
+      "image": "aifeed_ai-is-accelerating-cyberattacks-experts-warn_20261224_am.png",
+      "photo": {
+        "dhash": "ed3336b4a76f4f0f",
+        "phash": "5996b669233e415d",
+        "hist": [
+          326,
+          229,
+          5,
+          0,
+          0,
+          80,
+          189,
+          12,
+          0,
+          0,
+          8,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          51,
+          5,
+          0,
+          0,
+          16,
+          39,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          15,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "url": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-23T22:14:10.574Z",
       "date": "2026-12-23",
       "slot": 2,
@@ -11634,68 +11716,6 @@
     }
   ],
   "rankings": {
-    "2026-12-09": [
-      {
-        "rank": 1,
-        "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-        "canonUrl": "theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
-      },
-      {
-        "rank": 2,
-        "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-        "canonUrl": "cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
-      },
-      {
-        "rank": 3,
-        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-        "canonUrl": "cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
-      },
-      {
-        "rank": 4,
-        "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
-        "canonUrl": "cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
-      },
-      {
-        "rank": 5,
-        "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-        "canonUrl": "wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded"
-      },
-      {
-        "rank": 6,
-        "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-        "canonUrl": "cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html"
-      },
-      {
-        "rank": 7,
-        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
-      },
-      {
-        "rank": 8,
-        "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-        "canonUrl": "cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
-      },
-      {
-        "rank": 9,
-        "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-        "canonUrl": "cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html"
-      },
-      {
-        "rank": 10,
-        "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-        "canonUrl": "theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
-      },
-      {
-        "rank": 11,
-        "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-        "canonUrl": "wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing"
-      },
-      {
-        "rank": 12,
-        "title": "Some businesses simply can’t stop a compromised agent, report finds",
-        "canonUrl": "zdnet.com/business/agent-security-business-risks-rsa-survey"
-      }
-    ],
     "2026-12-10": [
       {
         "rank": 1,
@@ -12390,6 +12410,68 @@
         "rank": 12,
         "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
         "canonUrl": "cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
+      }
+    ],
+    "2026-12-24": [
+      {
+        "rank": 1,
+        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      },
+      {
+        "rank": 2,
+        "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+        "canonUrl": "cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
+      },
+      {
+        "rank": 3,
+        "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+        "canonUrl": "cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+      },
+      {
+        "rank": 4,
+        "title": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+        "canonUrl": "cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
+      },
+      {
+        "rank": 5,
+        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "canonUrl": "cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+      },
+      {
+        "rank": 6,
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      },
+      {
+        "rank": 7,
+        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+        "canonUrl": "cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+      },
+      {
+        "rank": 8,
+        "title": "Claude is refusing to do a ton of math now",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      },
+      {
+        "rank": 9,
+        "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+        "canonUrl": "cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html"
+      },
+      {
+        "rank": 10,
+        "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+        "canonUrl": "cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html"
+      },
+      {
+        "rank": 11,
+        "title": "Stop Falling for AI Photos: Google’s SynthID Spots AI-Generated Slop",
+        "canonUrl": "cnet.com/tech/services-and-software/google-synthid-tool-spots-ai-fake-photos-and-video"
+      },
+      {
+        "rank": 12,
+        "title": "Friend’s AI pendant is now $999 per month",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
       }
     ]
   }
