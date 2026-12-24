@@ -1268,8 +1268,12 @@
     "2026-12-24:1": {
       "slug": "ai-is-accelerating-cyberattacks-experts-warn",
       "image": "aifeed_ai-is-accelerating-cyberattacks-experts-warn_20261224_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18364873744218002",
+      "igPermalink": "https://www.instagram.com/reel/DhVSnkSBNr2/",
       "status": "posted",
-      "at": "2026-12-24T13:13:03.976Z",
+      "at": "2026-12-24T13:18:05.814Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
