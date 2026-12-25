@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://aifeed.run/news/rabbit-r1-gets-rebirth-with-os3/) — Rabbit releases OS3 software update for R1, improving battery life and enabling R1 to manage AI agents across 20 personal devices.
 - [Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann](https://aifeed.run/news/weaponized-ai-makes-cybersecurity-my-top/) — Top VC investor Rick Heitzmann names cybersecurity his primary 2027 play as AI-driven cyberattacks increase.
 - [AI chip curbs await Trump’s call as China reportedly weighs retaliation](https://aifeed.run/news/ai-chip-curbs-await-trumps-call/) — Trump delayed deciding on AI chip export legislation as China reportedly weighs rare earth export restrictions and S&P downgraded Nvidia's credit.
 - [AI is accelerating cyberattacks — experts warn of even more damage in 2027](https://aifeed.run/news/ai-is-accelerating-cyberattacks-experts-warn/) — AI-powered cyberattacks accelerated sharply in 2026, compressing attack timelines and increasing scale; experts warn 2027 risks greater damage.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [Why You Shouldn’t Trust Meta’s Muse AI Agent to Handle Your Holiday Shopping](https://aifeed.run/news/why-you-shouldnt-trust-metas-muse/) — Meta's Muse AI agent ignores privacy settings and collects sensitive data without explicit user consent.
 - [Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China](https://aifeed.run/news/sen-kevin-cramer-says-nvidia-ceo/) — Sen. Cramer says Nvidia CEO Huang downplayed China national security risks; senators discuss subpoenaing Nvidia board.
 - [Amazon bans AI toys that taught kids about bondage and finding knives](https://aifeed.run/news/amazon-bans-ai-toys-that-taught/) — Amazon delists AI toys lacking safeguards and requires pre-approval after safety failures with children.
-- [DoorDash confirms user data was lost in AI-enabled data breach](https://aifeed.run/news/doordash-confirms-user-data-was-lost/) — DoorDash discovered unauthorized actors used AI tools to steal customer data between October and November.
