@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-25T13:07:29.512Z",
+      "date": "2026-12-25",
+      "slot": 1,
+      "headline": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "canonUrl": "cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "slug": "weaponized-ai-makes-cybersecurity-my-top",
+      "image": "aifeed_weaponized-ai-makes-cybersecurity-my-top_20261225_am.png",
+      "photo": {
+        "dhash": "a2a2f2c4a4a4a412",
+        "phash": "0352ee7d11e212fd",
+        "hist": [
+          489,
+          0,
+          0,
+          0,
+          264,
+          0,
+          0,
+          0,
+          207,
+          0,
+          0,
+          0,
+          21,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "url": "https://image.cnbcfm.com/api/v1/image/108328441-1782780337378-gettyimages-527099783-20141125034845_1245_IMG_4146JPG_149607.jpeg?v=1798062202&w=1920&h=1080",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-24T22:06:52.829Z",
       "date": "2026-12-24",
       "slot": 2,
@@ -11798,68 +11880,6 @@
     }
   ],
   "rankings": {
-    "2026-12-10": [
-      {
-        "rank": 1,
-        "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-        "canonUrl": "cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
-      },
-      {
-        "rank": 2,
-        "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-        "canonUrl": "wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded"
-      },
-      {
-        "rank": 3,
-        "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-        "canonUrl": "cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html"
-      },
-      {
-        "rank": 4,
-        "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-        "canonUrl": "cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
-      },
-      {
-        "rank": 5,
-        "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-        "canonUrl": "cnbc.com/2026/12/10/china-us-ai-race-costs.html"
-      },
-      {
-        "rank": 6,
-        "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-        "canonUrl": "cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html"
-      },
-      {
-        "rank": 7,
-        "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
-        "canonUrl": "engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction"
-      },
-      {
-        "rank": 8,
-        "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
-        "canonUrl": "cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
-      },
-      {
-        "rank": 9,
-        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-      },
-      {
-        "rank": 10,
-        "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
-        "canonUrl": "engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp"
-      },
-      {
-        "rank": 11,
-        "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-        "canonUrl": "wired.com/story/openai-power-users-water-and-energy-use"
-      },
-      {
-        "rank": 12,
-        "title": "Colossus 2 Data Center Air Pollution Is Detectable From Space, Says New Study",
-        "canonUrl": "cnet.com/tech/services-and-software/data-center-air-pollution-detected-from-space-study"
-      }
-    ],
     "2026-12-11": [
       {
         "rank": 1,
@@ -12554,6 +12574,28 @@
         "rank": 12,
         "title": "Friend’s AI pendant is now $999 per month",
         "canonUrl": "theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "rank": 1,
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      },
+      {
+        "rank": 2,
+        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+        "canonUrl": "cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+      },
+      {
+        "rank": 3,
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      },
+      {
+        "rank": 4,
+        "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+        "canonUrl": "wired.com/story/expired-tired-wired-ai-memes-fake-content"
       }
     ]
   }
