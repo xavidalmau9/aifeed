@@ -1280,8 +1280,12 @@
     "2026-12-25:1": {
       "slug": "weaponized-ai-makes-cybersecurity-my-top",
       "image": "aifeed_weaponized-ai-makes-cybersecurity-my-top_20261225_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18186518011438017",
+      "igPermalink": "https://www.instagram.com/reel/DhX3QLVgMsW/",
       "status": "posted",
-      "at": "2026-12-25T13:12:55.153Z",
+      "at": "2026-12-25T13:16:48.318Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
