@@ -1,5 +1,26 @@
 [
   {
+    "id": "rabbit-r1-gets-rebirth-with-os3-20261225",
+    "slug": "rabbit-r1-gets-rebirth-with-os3",
+    "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "summary": "Rabbit releases OS3 software update for R1, improving battery life and enabling R1 to manage AI agents across 20 personal devices.",
+    "body": "<p>Rabbit's R1 receives major software overhaul called OS3, positioning it as portal to manage AI agents across 20 devices.</p>\n<p>Rabbit has released OS3, a comprehensive software update it calls a \"rebirth\" for the R1, its poorly received dedicated AI device launched in 2024. The Verge originally gave the R1 a 3/10 review, calling it \"underpowered and undercooked.\" OS3 represents a fundamental rethinking of the hardware's role, shifting from standalone AI gadget to a voice interface managing a network of local AI agents running across multiple personal devices.</p>\n<p>The new architecture positions the R1 as a remote control for up to 20 AI agents per account, each running OS3 locally on users' computers with access to files and applications. Founder Jesse Lyu emphasizes that local agents running on personal devices are cheaper, more private, and more useful than cloud-only models. Users can plug in third-party model APIs or connect local models, with Rabbit offering hosted models starting at $20/month.</p>\n<p>OS3 introduces \"vibe-coding\" functionality allowing users to build apps and games using natural language prompts and stick figure sketches, with live preview and updates from computer to R1. Lyu demonstrated games like swimming koi and side-scrolling beat 'em ups, suggesting expanded functionality beyond the basic Spotify and Uber integrations the R1 launched with.</p>\n<p>Battery life improvements are substantial: OS3 enables 30-40 hours of standby time, a dramatic increase from the six-hour standby at launch — a major pain point for the original device.</p>\n<p>Rabbit will not manufacture new R1 hardware units, citing limited remaining inventory. Reception to OS3 will determine future production, though Lyu indicated this seems unlikely. Instead the hardware team focuses on a planned cyberdeck-style device and compact voice tool, with uncertain timeline for an R2. The company positions the R1 as a tool to access agents across devices rather than a smartphone replacement.</p>\n<p>OS3 transforms the R1 from standalone AI gadget into a voice interface managing local agents across multiple personal devices.</p>",
+    "category": "Hardware",
+    "imageUrl": "https://aifeed.run/images/aifeed_rabbit-r1-gets-rebirth-with-os3_20261225_pm.png",
+    "image": "images/aifeed_rabbit-r1-gets-rebirth-with-os3_20261225_pm.png",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "publishedAt": "2026-12-25T22:10:32.452Z",
+    "hashtags": [
+      "RabbitR1",
+      "OS3",
+      "AIagents",
+      "Hardware",
+      "Rabbithole"
+    ],
+    "igQuestion": "Would you use an R1 with this new software?",
+    "isVideo": false
+  },
+  {
     "id": "weaponized-ai-makes-cybersecurity-my-top-20261225",
     "slug": "weaponized-ai-makes-cybersecurity-my-top",
     "headline": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
