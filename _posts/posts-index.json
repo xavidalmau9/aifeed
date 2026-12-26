@@ -1,5 +1,26 @@
 [
   {
+    "id": "using-ai-every-day-these-privacy-20261226",
+    "slug": "using-ai-every-day-these-privacy",
+    "headline": "Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe",
+    "summary": "AI chatbots retain conversations to train models and monetize user data unless you disable these settings.",
+    "body": "<p>AI chatbots store your conversations unless you disable training — exposing personal data to tech monetization and surveillance.</p>\n<p>AI chatbots like ChatGPT and Gemini retain conversations to improve their models unless users opt out. Chats lack legal confidentiality and can be ordered into evidence in court, extending retention beyond user expectations.</p>\n<p>Chatbot data is treated as public, searchable by search engines. Experts warn users against sharing personally identifiable information, medical details, financial records, and business data, as this information can be monetized by data brokers and advertisers.</p>\n<p>Tech companies and data brokers profit from chatbot interactions through targeted advertising and surveillance profiles. Memory features, while seeming beneficial, function as engagement tools that deepen user data collection within attention-driven business models.</p>\n<p>Security risks include phishing attacks targeting chatbot users through fake login pages and cloned websites. Users should enable two-factor authentication, monitor account access, and avoid third-party login links to prevent credential compromise and account misuse.</p>\n<p>Best practices include disabling memory, using secondary emails, fragmenting data across different chatbots, regularly exporting stored data, and treating all AI-generated content with skepticism. Users should verify sources and enable multi-factor authentication on linked accounts.</p>\n<p>Treat AI chatbots as public platforms, disable training, and avoid sharing sensitive personal or financial information.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_using-ai-every-day-these-privacy_20261226_pm.png",
+    "image": "images/aifeed_using-ai-every-day-these-privacy_20261226_pm.png",
+    "sourceUrl": "https://www.cnet.com/tech/services-and-software/follow-these-8-tips-from-security-experts-to-stay-safe-when-using-ai-chatbots/",
+    "publishedAt": "2026-12-26T22:14:10.677Z",
+    "hashtags": [
+      "AIChatbots",
+      "DataPrivacy",
+      "CyberSecurity",
+      "ChatGPT",
+      "PrivacyTips"
+    ],
+    "igQuestion": "Do you turn off training in your AI chatbot settings?",
+    "isVideo": false
+  },
+  {
     "id": "google-gemini-ai-gems-are-becoming-20261226",
     "slug": "google-gemini-ai-gems-are-becoming",
     "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
