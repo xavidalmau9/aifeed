@@ -1290,8 +1290,10 @@
       "tried": []
     },
     "2026-12-26:1": {
-      "status": "claimed",
-      "at": "2026-12-26T13:09:09.765Z",
+      "slug": "google-gemini-ai-gems-are-becoming",
+      "image": "aifeed_google-gemini-ai-gems-are-becoming_20261226_am.png",
+      "status": "posted",
+      "at": "2026-12-26T13:15:55.696Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
