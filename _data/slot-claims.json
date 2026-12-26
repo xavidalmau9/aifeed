@@ -1292,8 +1292,12 @@
     "2026-12-26:1": {
       "slug": "google-gemini-ai-gems-are-becoming",
       "image": "aifeed_google-gemini-ai-gems-are-becoming_20261226_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18078363263604056",
+      "igPermalink": "https://www.instagram.com/reel/DhacWDrBVvY/",
       "status": "posted",
-      "at": "2026-12-26T13:15:55.696Z",
+      "at": "2026-12-26T13:19:17.718Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
