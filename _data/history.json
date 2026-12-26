@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-26T13:10:33.062Z",
+      "date": "2026-12-26",
+      "slot": 1,
+      "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "canonUrl": "wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "slug": "google-gemini-ai-gems-are-becoming",
+      "image": "aifeed_google-gemini-ai-gems-are-becoming_20261226_am.png",
+      "photo": {
+        "dhash": "919bdb5f36dabf5f",
+        "phash": "968ed5494e2f0f51",
+        "hist": [
+          633,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          11,
+          295,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          52,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Google_Gemini_in_Google_Messages_20240918.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "via": "Wikimedia Commons photo"
+      }
+    },
+    {
       "postedAt": "2026-12-25T22:10:32.452Z",
       "date": "2026-12-25",
       "slot": 2,
@@ -11962,68 +12044,6 @@
     }
   ],
   "rankings": {
-    "2026-12-11": [
-      {
-        "rank": 1,
-        "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-        "canonUrl": "wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee"
-      },
-      {
-        "rank": 2,
-        "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-        "canonUrl": "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china"
-      },
-      {
-        "rank": 3,
-        "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-        "canonUrl": "wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model"
-      },
-      {
-        "rank": 4,
-        "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-        "canonUrl": "cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
-      },
-      {
-        "rank": 5,
-        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-        "canonUrl": "theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-      },
-      {
-        "rank": 6,
-        "title": "Elizabeth Warren is sharpening her knives for AI industry",
-        "canonUrl": "theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
-      },
-      {
-        "rank": 7,
-        "title": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
-        "canonUrl": "9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music"
-      },
-      {
-        "rank": 8,
-        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-        "canonUrl": "technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping"
-      },
-      {
-        "rank": 9,
-        "title": "ChatGPT users can book doctor appointments through the app now – how it works",
-        "canonUrl": "zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration"
-      },
-      {
-        "rank": 10,
-        "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-        "canonUrl": "cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
-      },
-      {
-        "rank": 11,
-        "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-        "canonUrl": "wired.com/story/great-the-robots-are-speaking-in-tongues-now"
-      },
-      {
-        "rank": 12,
-        "title": "After outcry, Chamberlain decides it doesn’t own your data",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
-      }
-    ],
     "2026-12-12": [
       {
         "rank": 1,
@@ -12678,6 +12698,28 @@
         "rank": 4,
         "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
         "canonUrl": "wired.com/story/expired-tired-wired-ai-memes-fake-content"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "rank": 1,
+        "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "canonUrl": "cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+      },
+      {
+        "rank": 2,
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+      },
+      {
+        "rank": 3,
+        "title": "Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe",
+        "canonUrl": "cnet.com/tech/services-and-software/follow-these-8-tips-from-security-experts-to-stay-safe-when-using-ai-chatbots"
+      },
+      {
+        "rank": 4,
+        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+        "canonUrl": "cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
       }
     ]
   }

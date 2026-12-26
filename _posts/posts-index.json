@@ -1,5 +1,26 @@
 [
   {
+    "id": "google-gemini-ai-gems-are-becoming-20261226",
+    "slug": "google-gemini-ai-gems-are-becoming",
+    "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+    "summary": "Google plans to replace Gemini Gems with Skills, available free to all users, with rollout through June 2027.",
+    "body": "<p>Google plans to replace Gemini Gems with Skills, available free to all users.</p>\n<p>Google is transitioning Gemini's Gems feature to Skills, with the transition beginning in November 2026 for personal accounts, March 2027 for Workspace Business accounts, and June 2027 for Workspace Education accounts. The change happens automatically unless users manually delete their Gems first.</p>\n<p>Gems, added in August 2024, were custom versions of Gemini acting as experts or task-focused bots. Initially exclusive to paying Gemini users, they became available to free accounts in March 2025.</p>\n<p>Skills differ from Gems by operating within any Gemini chat rather than in isolated sections, enabling multiple Skills to combine. They can be invoked via backslash commands or may load automatically when Gemini detects relevance.</p>\n<p>Users can create Skills manually or use Gemini's natural-language configuration tool, specifying goals, trigger keywords, and output rules. Google says features like cross-user sharing and Google Drive integration will be transferred over in due course.</p>\n<p>Skills are live now and can be used already, though Google is still adding features that Gems had. Currently, you cannot share Skills with other people or add files from Google Drive or Gemini Notebook.</p>\n<p>Google plans to replace Gems with more flexible, free Skills that will integrate across all Gemini chats, with rollout through mid-2027.</p>",
+    "category": "Tools",
+    "imageUrl": "https://aifeed.run/images/aifeed_google-gemini-ai-gems-are-becoming_20261226_am.png",
+    "image": "images/aifeed_google-gemini-ai-gems-are-becoming_20261226_am.png",
+    "sourceUrl": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+    "publishedAt": "2026-12-26T13:10:33.062Z",
+    "hashtags": [
+      "GoogleGemini",
+      "AI",
+      "Skills",
+      "Chatbots",
+      "GoogleAI"
+    ],
+    "igQuestion": "Would you use this?",
+    "isVideo": false
+  },
+  {
     "id": "rabbit-r1-gets-rebirth-with-os3-20261225",
     "slug": "rabbit-r1-gets-rebirth-with-os3",
     "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
