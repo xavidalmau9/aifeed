@@ -1302,8 +1302,10 @@
       "tried": []
     },
     "2026-12-27:1": {
-      "status": "claimed",
-      "at": "2026-12-27T13:08:15.847Z",
+      "slug": "japans-word-of-the-year-is",
+      "image": "aifeed_japans-word-of-the-year-is_20261227_am.png",
+      "status": "posted",
+      "at": "2026-12-27T13:15:09.415Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
