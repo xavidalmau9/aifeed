@@ -1,5 +1,26 @@
 [
   {
+    "id": "powerhungry-data-centers-welcome-analog-chips-20261227",
+    "slug": "powerhungry-data-centers-welcome-analog-chips",
+    "headline": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+    "summary": "Mythic AI plans 2027 launch of Vanguard, an analog data processor designed for large language models.",
+    "body": "<p>Chipmakers explore analog computation to solve data center power crisis by computing in memory, not shuttling data between chips.</p>\n<p>Mythic AI plans to launch Vanguard in 2027, a data-processing device that uses analog computation for large language models. Analog AI performs calculations using electrical conductance stored in memory like resistive RAM and flash memory, eliminating the time and energy cost of moving data between memory and logic chips. This approach is particularly beneficial for neural networks because model weights are easy to store as resistance values.</p>\n<p>Analog AI has long been limited to edge devices like wearables and autonomous vehicles due to low accuracy. Recently, chip designers like Mythic, EnCharge AI, and others have begun exploring analog for LLMs as data centers' endless hunger for power makes low-power analog attractive by comparison. EnCharge's EN100 uses a hybrid architecture with switched capacitors and RAM to perform multiply-and-sum operations essential to neural networks.</p>\n<p>Data centers suffer from the von Neumann bottleneck: since the 1990s, interconnect bandwidth has not kept pace with processing power growth. Processors often idle waiting for data arrival; on Nvidia H100 GPUs tested with open-source LLMs, processors idled more than half the time on average. Analog in-memory computing addresses this by cutting data-movement distance to zero.</p>\n<p>The industry faces a fundamental constraint: power efficiency. Mythic and Anaflash target edge AI first, where energy efficiency is most critical, but EnCharge and others are already developing analog-digital hybrid systems for LLM workloads in data centers and workstations.</p>\n<p>Analog computing's future depends on solving its core challenge: accuracy and manufacturing consistency.</p>\n<p>Analog chips could run LLMs on fractions of today's power by computing in memory, but accuracy challenges remain.</p>",
+    "category": "Hardware",
+    "imageUrl": "https://aifeed.run/images/aifeed_powerhungry-data-centers-welcome-analog-chips_20261227_pm.png",
+    "image": "images/aifeed_powerhungry-data-centers-welcome-analog-chips_20261227_pm.png",
+    "sourceUrl": "https://spectrum.ieee.org/analog-ai-chips",
+    "publishedAt": "2026-12-27T22:08:09.091Z",
+    "hashtags": [
+      "MythicAI",
+      "AnalogAI",
+      "DataCenters",
+      "EnergyEfficiency",
+      "LLMs"
+    ],
+    "igQuestion": "Would you trust analog chips in data centers?",
+    "isVideo": false
+  },
+  {
     "id": "japans-word-of-the-year-is-20261227",
     "slug": "japans-word-of-the-year-is",
     "headline": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
