@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-27T13:09:48.175Z",
+      "date": "2026-12-27",
+      "slot": 1,
+      "headline": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "canonUrl": "nippon.com/en/articles/-/58275",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "slug": "japans-word-of-the-year-is",
+      "image": "aifeed_japans-word-of-the-year-is_20261227_am.png",
+      "photo": {
+        "dhash": "262c2e2727af3673",
+        "phash": "113ea0be72c113df",
+        "hist": [
+          32,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          31,
+          0,
+          0,
+          0,
+          46,
+          172,
+          2,
+          0,
+          0,
+          1,
+          4,
+          82,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          63,
+          104,
+          0,
+          0,
+          0,
+          19,
+          143,
+          35,
+          0,
+          0,
+          3,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          29,
+          19,
+          0,
+          0,
+          2,
+          205
+        ],
+        "url": "https://nippon.ismcdn.jp/mwimgs/7/e/562m/img_7e7c152df75c631184716fdf49c00805116772.jpg",
+        "via": "in-article image"
+      }
+    },
+    {
       "postedAt": "2026-12-26T22:14:10.677Z",
       "date": "2026-12-26",
       "slot": 2,
@@ -12126,58 +12208,6 @@
     }
   ],
   "rankings": {
-    "2026-12-12": [
-      {
-        "rank": 1,
-        "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-        "canonUrl": "cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
-      },
-      {
-        "rank": 2,
-        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-        "canonUrl": "wired.com/story/kernel-panic-jen-easterly-ai-encryption-security"
-      },
-      {
-        "rank": 3,
-        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-        "canonUrl": "cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
-      },
-      {
-        "rank": 4,
-        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-        "canonUrl": "wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on"
-      },
-      {
-        "rank": 5,
-        "title": "Meta Will Start Blocking AI Agents From WhatsApp",
-        "canonUrl": "cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp"
-      },
-      {
-        "rank": 6,
-        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-        "canonUrl": "technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping"
-      },
-      {
-        "rank": 7,
-        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-        "canonUrl": "cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
-      },
-      {
-        "rank": 8,
-        "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
-        "canonUrl": "zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit"
-      },
-      {
-        "rank": 9,
-        "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-        "canonUrl": "cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
-      },
-      {
-        "rank": 10,
-        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-      }
-    ],
     "2026-12-13": [
       {
         "rank": 1,
@@ -12802,6 +12832,33 @@
         "rank": 4,
         "title": "AI is accelerating cyberattacks. The playbook looks familiar",
         "canonUrl": "cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "rank": 1,
+        "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "canonUrl": "cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+      },
+      {
+        "rank": 2,
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "canonUrl": "nippon.com/en/articles/-/58275"
+      },
+      {
+        "rank": 3,
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+      },
+      {
+        "rank": 4,
+        "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+        "canonUrl": "spectrum.ieee.org/analog-ai-chips"
+      },
+      {
+        "rank": 5,
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "canonUrl": "epoch.ai/data-insights/laptop-open-models-eci-gap"
       }
     ]
   }
