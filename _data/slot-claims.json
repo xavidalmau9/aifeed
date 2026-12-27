@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-28:1": {
-      "slug": "uk-home-office-may-face-investigation",
-      "image": "aifeed_uk-home-office-may-face-investigation_20261028_am.png",
-      "status": "posted",
-      "at": "2026-10-28T12:30:25.845Z",
-      "by": "github-actions"
-    },
     "2026-10-29:1": {
       "slug": "xai-is-buying-out-homeowners-who",
       "image": "aifeed_xai-is-buying-out-homeowners-who_20261029_am.png",
@@ -1304,6 +1297,13 @@
       "igPermalink": "https://www.instagram.com/reel/DhbalcBhagS/",
       "status": "posted",
       "at": "2026-12-26T22:23:08.475Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-27:1": {
+      "status": "claimed",
+      "at": "2026-12-27T13:08:15.847Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
