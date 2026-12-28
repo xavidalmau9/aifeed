@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-10-29:1": {
-      "slug": "xai-is-buying-out-homeowners-who",
-      "image": "aifeed_xai-is-buying-out-homeowners-who_20261029_am.png",
-      "status": "posted",
-      "at": "2026-10-29T12:17:58.443Z",
-      "by": "github-actions"
-    },
     "2026-10-29:2": {
       "slug": "macmillan-staff-say-the-publisher-threw",
       "image": "aifeed_macmillan-staff-say-the-publisher-threw_20261029_pm.png",
@@ -1323,6 +1316,13 @@
       "igPermalink": "https://www.instagram.com/reel/Dhd-ue0O_y2/",
       "status": "posted",
       "at": "2026-12-27T22:17:10.802Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-28:1": {
+      "status": "claimed",
+      "at": "2026-12-28T13:13:23.400Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
