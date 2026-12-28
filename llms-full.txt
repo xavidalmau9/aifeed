@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon](https://aifeed.run/news/google-adding-cryptanalysis-safeguards-to-gemini/) — Google rolled out cryptanalysis safeguards to Gemini Carbon and Neon to prevent breaking cryptographic schemes.
 - [Trump says he will let export-control bill become law without his signature](https://aifeed.run/news/trump-says-he-will-let-exportcontrol/) — Trump refuses to sign the AI chip export bill but allows it to become law without his signature.
 - [Power-Hungry Data Centers Welcome Analog Chips in 2027](https://aifeed.run/news/powerhungry-data-centers-welcome-analog-chips/) — Mythic AI plans 2027 launch of Vanguard, an analog data processor designed for large language models.
 - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://aifeed.run/news/japans-word-of-the-year-is/) — Japanese dictionary publisher Sanseidō named gyurareru, meaning being overtaken by AI, as 2026's word of the year.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips](https://aifeed.run/news/former-supermicro-sales-director-sues-alleging/) — Former Supermicro sales director Joshua Brown sued the company and CEO, alleging retaliation for flagging a potential Nvidia chip export violation to China.
 - ['Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks](https://aifeed.run/news/machinespeed-defense-fbi-warns-hackers-can/) — FBI warns AI-powered cyberattacks using ARTEX now complete in under three hours, forcing organizations to adopt machine-speed defenses.
 - [DOJ links Megaspeed to alleged Nvidia chip smuggling](https://aifeed.run/news/doj-links-megaspeed-to-alleged-nvidia/) — DOJ unseals indictment alleging Megaspeed executives coordinated Nvidia GPU shipments to China, violating US export laws.
-- [Vance says Jensen Huang hearing shows Congress should strengthen export controls](https://aifeed.run/news/vance-says-jensen-huang-hearing-shows/) — VP Vance calls for Congress to strengthen export controls on advanced AI chips after Huang's testimony, citing risks of diversion to China.
