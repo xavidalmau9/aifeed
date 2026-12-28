@@ -1,5 +1,26 @@
 [
   {
+    "id": "trump-says-he-will-let-exportcontrol-20261228",
+    "slug": "trump-says-he-will-let-exportcontrol",
+    "headline": "Trump says he will let export-control bill become law without his signature",
+    "summary": "Trump refuses to sign the AI chip export bill but allows it to become law without his signature.",
+    "body": "<p>Trump refuses to sign U.S. AI chip export bill but lets it become law anyway.</p>\n<p>President Trump announced he will not sign the bipartisan Export Controls Modernization Act of 2026, stating it is 'not necessary' and 'does serious damage' to U.S.-China relations. However, he said he would allow the bill to become law without his signature. Under U.S. law, if the president neither signs nor vetoes legislation within 10 days, it automatically becomes law.</p>\n<p>The bill moved rapidly through Congress following the Nvidia scandal involving CEO Jensen Huang and Commerce Secretary Howard Lutnick's handling of how the chipmaker's technology reached China. The legislation requires exported chips to include location verification technology, increases penalties for export violations, mandates federal agencies coordinate with allies on semiconductor equipment exports, and bans sales of Nvidia's Blackwell chips to China.</p>\n<p>The measure limits Trump's administration's authority to approve advanced AI chip sales to China and pressures U.S. allies to restrict chipmaking equipment exports. Trump previously warned the bill could 'likely cause a large-scale trade war' and declined to commit to signing it.</p>\n<p>China's Commerce Ministry threatened retaliation and warned of potential disruption to global semiconductor supply chains. Beijing was reportedly weighing broader restrictions on rare-earth exports, including a possible outright ban, in response to the legislation.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_trump-says-he-will-let-exportcontrol_20261228_am.png",
+    "image": "images/aifeed_trump-says-he-will-let-exportcontrol_20261228_am.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+    "publishedAt": "2026-12-28T13:15:10.867Z",
+    "hashtags": [
+      "AIChips",
+      "ExportControls",
+      "Trump",
+      "ChinaTrade",
+      "Semiconductors"
+    ],
+    "igQuestion": "Trade war worth the chip controls?",
+    "isVideo": false
+  },
+  {
     "id": "powerhungry-data-centers-welcome-analog-chips-20261227",
     "slug": "powerhungry-data-centers-welcome-analog-chips",
     "headline": "Power-Hungry Data Centers Welcome Analog Chips in 2027",

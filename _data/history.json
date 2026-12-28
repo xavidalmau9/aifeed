@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-28T13:15:10.867Z",
+      "date": "2026-12-28",
+      "slot": 1,
+      "headline": "Trump says he will let export-control bill become law without his signature",
+      "canonUrl": "cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "slug": "trump-says-he-will-let-exportcontrol",
+      "image": "aifeed_trump-says-he-will-let-exportcontrol_20261228_am.png",
+      "photo": {
+        "dhash": "646e646436363626",
+        "phash": "7bcd3a03f82aa607",
+        "hist": [
+          37,
+          17,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          279,
+          11,
+          0,
+          0,
+          10,
+          44,
+          15,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          1,
+          0,
+          0,
+          7,
+          162,
+          30,
+          0,
+          0,
+          6,
+          204,
+          63,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          3,
+          63,
+          5,
+          0,
+          0,
+          2,
+          27
+        ],
+        "url": "https://image.cnbcfm.com/api/v1/image/108577110-1798076601136-gettyimages-2302155357-cs012566_mjqqgpzh.jpeg?v=1798115483&w=1920&h=1080",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-27T22:08:09.091Z",
       "date": "2026-12-27",
       "slot": 2,
@@ -12290,33 +12372,6 @@
     }
   ],
   "rankings": {
-    "2026-12-13": [
-      {
-        "rank": 1,
-        "title": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models",
-        "canonUrl": "spectrum.ieee.org/ai-model-forensics-chip-origins"
-      },
-      {
-        "rank": 2,
-        "title": "Researchers derailed AI cyberattacks with video games",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-      },
-      {
-        "rank": 3,
-        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-        "canonUrl": "wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on"
-      },
-      {
-        "rank": 4,
-        "title": "OpenAI’s new water and power numbers are missing the big picture",
-        "canonUrl": "theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
-      },
-      {
-        "rank": 5,
-        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-        "canonUrl": "cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
-      }
-    ],
     "2026-12-14": [
       {
         "rank": 1,
@@ -12941,6 +12996,38 @@
         "rank": 5,
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "canonUrl": "epoch.ai/data-insights/laptop-open-models-eci-gap"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "rank": 1,
+        "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+        "canonUrl": "cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      },
+      {
+        "rank": 2,
+        "title": "Trump says he will let export-control bill become law without his signature",
+        "canonUrl": "cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+      },
+      {
+        "rank": 3,
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "canonUrl": "twitter.com/addyosmani/status/2137276318526148657"
+      },
+      {
+        "rank": 4,
+        "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+        "canonUrl": "9to5google.com/2026/12/27/gemini-neon-carbon-safeguards"
+      },
+      {
+        "rank": 5,
+        "title": "2026 was the year that AI changed security forever",
+        "canonUrl": "arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever"
+      },
+      {
+        "rank": 6,
+        "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+        "canonUrl": "cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
       }
     ]
   }
