@@ -1327,8 +1327,10 @@
       "tried": []
     },
     "2026-12-28:2": {
-      "status": "claimed",
-      "at": "2026-12-28T22:04:59.367Z",
+      "slug": "google-adding-cryptanalysis-safeguards-to-gemini",
+      "image": "aifeed_google-adding-cryptanalysis-safeguards-to-gemini_20261228_pm.png",
+      "status": "posted",
+      "at": "2026-12-28T22:11:49.452Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
