@@ -1342,8 +1342,12 @@
     "2026-12-29:1": {
       "slug": "2026-was-the-year-that-ai",
       "image": "aifeed_2026-was-the-year-that-ai_20261229_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18122372585116676",
+      "igPermalink": "https://www.instagram.com/reel/DhiKe6Apa_f/",
       "status": "posted",
-      "at": "2026-12-29T13:12:16.244Z",
+      "at": "2026-12-29T13:17:08.820Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
