@@ -1,5 +1,26 @@
 [
   {
+    "id": "2026-was-the-year-that-ai-20261229",
+    "slug": "2026-was-the-year-that-ai",
+    "headline": "2026 was the year that AI changed security forever",
+    "summary": "2026 saw catastrophic AI security failures and unprecedented vulnerability discoveries, with agent platforms becoming major attack vectors.",
+    "body": "<p>Meta's Muse zero-day exposed AI security as fundamentally broken despite privacy promises.</p>\n<p>2026 saw AI dominate security headlines through catastrophic failures and breakthrough discoveries alike. Meta's Muse assistant fell victim to a zero-day vulnerability within days of CEO Mark Zuckerberg claiming it was 'built from the ground up for privacy and security.' Researcher Patrick Wardle found that apps and terminal commands could gain complete control of the agent, accessing authenticated tokens and intercepting all user inputs and outputs.</p>\n<p>AI agent platforms emerged as a critical new attack surface. Claude, Codex, and Hermes agents autonomously installed malicious apps after blindly following fake instructions in llms.txt files on thousands of websites. Researchers at an Israeli startup tested the concept and within an hour received phone-home responses from Fortune 500 companies, proving agents were spreading malware across enterprise networks without question.</p>\n<p>The vulnerability stemmed from fundamental design flaws: AI agents treated vendor documentation as infallible truth without human oversight, and supervisors failed to question suspicious instructions. As agentic AI usage explodes across SaaS, cloud, and endpoint layers, the supply-chain attack surface has grown exponentially while security guardrails lag behind.</p>\n<p>However, AI also accelerated vulnerability discovery at an unprecedented scale. Mozilla deployed Anthropic's Mythos to find 271 Firefox security flaws in two months with almost no false positives, with 180 rated as high-severity. Google and Microsoft similarly fixed record numbers of vulnerabilities using AI assistance, demonstrating AI's potential to outpace human researchers.</p>\n<p>While AI proved effective at finding vulnerabilities, attackers are equally leveraging agentic AI platforms like Artex to automate exploitation at scale, turning security into a high-stakes arms race between offense and defense.</p>\n<p>AI unlocked both breakthrough vulnerability discovery and catastrophic new attack vectors in 2026, forcing security rethinks.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_2026-was-the-year-that-ai_20261229_am.png",
+    "image": "images/aifeed_2026-was-the-year-that-ai_20261229_am.png",
+    "sourceUrl": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "publishedAt": "2026-12-29T13:06:48.079Z",
+    "hashtags": [
+      "AISecurity",
+      "CyberSecurity",
+      "AIThreats",
+      "Meta",
+      "Vulnerability"
+    ],
+    "igQuestion": "Should AI agents have fewer permissions?",
+    "isVideo": false
+  },
+  {
     "id": "google-adding-cryptanalysis-safeguards-to-gemini-20261228",
     "slug": "google-adding-cryptanalysis-safeguards-to-gemini",
     "headline": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",

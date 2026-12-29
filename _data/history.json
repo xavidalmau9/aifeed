@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-29T13:06:48.079Z",
+      "date": "2026-12-29",
+      "slot": 1,
+      "headline": "2026 was the year that AI changed security forever",
+      "canonUrl": "arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "slug": "2026-was-the-year-that-ai",
+      "image": "aifeed_2026-was-the-year-that-ai_20261229_am.png",
+      "photo": {
+        "dhash": "cbe661b33b5bfc9c",
+        "phash": "6a45d2d9cd36a18d",
+        "hist": [
+          157,
+          21,
+          0,
+          0,
+          0,
+          64,
+          135,
+          0,
+          0,
+          0,
+          26,
+          21,
+          0,
+          0,
+          0,
+          0,
+          43,
+          4,
+          0,
+          0,
+          21,
+          88,
+          39,
+          0,
+          0,
+          2,
+          53,
+          27,
+          0,
+          0,
+          0,
+          4,
+          15,
+          1,
+          0,
+          0,
+          5,
+          23,
+          15,
+          0,
+          2,
+          13,
+          35,
+          19,
+          0,
+          0,
+          0,
+          10,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          8,
+          1,
+          0,
+          1,
+          10,
+          133
+        ],
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-28T22:06:38.625Z",
       "date": "2026-12-28",
       "slot": 2,
@@ -12454,48 +12536,6 @@
     }
   ],
   "rankings": {
-    "2026-12-14": [
-      {
-        "rank": 1,
-        "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
-        "canonUrl": "spectrum.ieee.org/agentic-ai-in-banking-finance"
-      },
-      {
-        "rank": 2,
-        "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-        "canonUrl": "arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
-      },
-      {
-        "rank": 3,
-        "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-        "canonUrl": "cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
-      },
-      {
-        "rank": 4,
-        "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-        "canonUrl": "cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html"
-      },
-      {
-        "rank": 5,
-        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-        "canonUrl": "technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"
-      },
-      {
-        "rank": 6,
-        "title": "AI is changing how shoppers find gifts this holiday season",
-        "canonUrl": "cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html"
-      },
-      {
-        "rank": 7,
-        "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-        "canonUrl": "wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you"
-      },
-      {
-        "rank": 8,
-        "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-        "canonUrl": "wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store"
-      }
-    ],
     "2026-12-15": [
       {
         "rank": 1,
@@ -13110,6 +13150,48 @@
         "rank": 6,
         "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "canonUrl": "cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "rank": 1,
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+        "rank": 2,
+        "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+        "canonUrl": "cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+      },
+      {
+        "rank": 3,
+        "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+        "canonUrl": "cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      },
+      {
+        "rank": 4,
+        "title": "2026 was the year that AI changed security forever",
+        "canonUrl": "arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever"
+      },
+      {
+        "rank": 5,
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "canonUrl": "notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html"
+      },
+      {
+        "rank": 6,
+        "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+        "canonUrl": "spectrum.ieee.org/neuromorphic-gadgets"
+      },
+      {
+        "rank": 7,
+        "title": "Get Ready for AI in Your Brain",
+        "canonUrl": "wired.com/story/expired-tired-wired-brain-computer-interfaces-ai"
+      },
+      {
+        "rank": 8,
+        "title": "I’m ready to hand my inbox over to AI",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
       }
     ]
   }
