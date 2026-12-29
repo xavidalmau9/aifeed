@@ -1340,8 +1340,10 @@
       "tried": []
     },
     "2026-12-29:1": {
-      "status": "claimed",
-      "at": "2026-12-29T13:04:59.615Z",
+      "slug": "2026-was-the-year-that-ai",
+      "image": "aifeed_2026-was-the-year-that-ai_20261229_am.png",
+      "status": "posted",
+      "at": "2026-12-29T13:12:16.244Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
