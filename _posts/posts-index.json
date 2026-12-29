@@ -1,5 +1,26 @@
 [
   {
+    "id": "brainlike-computing-is-coming-to-consumers-20261229",
+    "slug": "brainlike-computing-is-coming-to-consumers",
+    "headline": "Brain-Like Computing Is Coming to Consumers in 2027",
+    "summary": "Neuromorphic chip companies plan consumer devices like smart baby monitors and medical wearables starting in 2027.",
+    "body": "<p>Neuromorphic chip companies plan to bring brain-inspired devices to consumers in 2027 through smart monitors, smoke detectors, and medical wearables.</p>\n<p>Neuromorphic computers draw inspiration from the brain's wiring and its knack for doing a lot with just a little energy. They could process data and run AI locally on devices rather than relying on cloud computing, according to industry experts.</p>\n<p>Joya Design plans to release BabyCry, a smart baby monitor, in 2027 that will identify causes of baby cries using Innatera's Pulsar microcontroller. Aaroh Labs is developing a smart smoke detector with radar to locate humans during fires and advertises a five-year battery life. Onsor Technologies is developing smart glasses with EEG capabilities for predicting seizures in epileptic patients; the device is currently in clinical trials.</p>\n<p>Neuromorphic chips offer two potential advantages: event-based computation that processes only when sensors detect changes, and spiking neural networks that can be smaller than standard AI algorithms. Vendors claim energy reductions between a factor of 100 and 500. The low power draw could enable long battery life and on-device processing that keeps sensitive data off the cloud.</p>\n<p>BrainChip and Innatera have worked to make their technology more accessible by supporting standard AI software like TensorFlow and PyTorch and creating developer partnerships. BrainChip released a development card for desktop computers; Innatera announced a partnership with Byte Lab and is developing an online platform called Synfire for spiking neural-network models.</p>\n<p>Industry experts say the first successful commercial deployment could trigger wider adoption. Innatera's CEO says the goal is to bring AI to a billion devices by 2030. Neuromorphic computing may be relevant for robotics, physical AI, and always-on sensor applications.</p>",
+    "category": "Hardware",
+    "imageUrl": "https://aifeed.run/images/aifeed_brainlike-computing-is-coming-to-consumers_20261229_pm.png",
+    "image": "images/aifeed_brainlike-computing-is-coming-to-consumers_20261229_pm.png",
+    "sourceUrl": "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "publishedAt": "2026-12-29T22:07:46.784Z",
+    "hashtags": [
+      "Neuromorphic",
+      "EdgeAI",
+      "BrainComputing",
+      "AI2027",
+      "PowerEfficiency"
+    ],
+    "igQuestion": "Would you buy a brain-inspired smart device?",
+    "isVideo": false
+  },
+  {
     "id": "2026-was-the-year-that-ai-20261229",
     "slug": "2026-was-the-year-that-ai",
     "headline": "2026 was the year that AI changed security forever",
