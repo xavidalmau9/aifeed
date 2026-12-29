@@ -1336,8 +1336,10 @@
       "tried": []
     },
     "2026-12-29:2": {
-      "status": "claimed",
-      "at": "2026-12-29T22:05:31.926Z",
+      "slug": "brainlike-computing-is-coming-to-consumers",
+      "image": "aifeed_brainlike-computing-is-coming-to-consumers_20261229_pm.png",
+      "status": "posted",
+      "at": "2026-12-29T22:13:10.553Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
