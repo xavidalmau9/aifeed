@@ -1,22 +1,5 @@
 {
   "claims": {
-    "2026-10-30:1": {
-      "slug": "google-launches-gemini-carbon-with-significant",
-      "image": "aifeed_google-launches-gemini-carbon-with-significant_20261030_am.png",
-      "igReelId": "18170403889482594",
-      "igStoryId": "18384811573231326",
-      "fbPostId": "1152737327273873",
-      "status": "posted",
-      "at": "2026-10-30T14:44:15.121Z",
-      "by": "github-actions"
-    },
-    "2026-10-30:2": {
-      "slug": "defense-contractor-gave-their-personal-ai",
-      "image": "aifeed_defense-contractor-gave-their-personal-ai_20261030_pm.png",
-      "status": "posted",
-      "at": "2026-10-30T21:25:33.887Z",
-      "by": "github-actions"
-    },
     "2026-10-31:1": {
       "slug": "spooky-new-infostealer-malware-uses-ai",
       "image": "aifeed_spooky-new-infostealer-malware-uses-ai_20261031_am.png",
@@ -1348,6 +1331,13 @@
       "igPermalink": "https://www.instagram.com/reel/DhiKe6Apa_f/",
       "status": "posted",
       "at": "2026-12-29T13:17:08.820Z",
+      "by": "github-actions",
+      "attempts": 1,
+      "tried": []
+    },
+    "2026-12-29:2": {
+      "status": "claimed",
+      "at": "2026-12-29T22:05:31.926Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
