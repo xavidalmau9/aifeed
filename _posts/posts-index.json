@@ -1,5 +1,26 @@
 [
   {
+    "id": "gemini-code-stolen-in-christmas-cyberattack-20261230",
+    "slug": "gemini-code-stolen-in-christmas-cyberattack",
+    "headline": "Gemini 4 Code Stolen in Christmas Cyberattack",
+    "summary": "An attacker stole Gemini 4 code using an employee credential in a cloud testing environment on Dec. 24-25.",
+    "body": "<p>Google announced the breach in a Tuesday blog post and filed an SEC disclosure.</p>\n<p>Gemini 4 Hydrogen is built for speed at lower cost and was recently replaced in the Gemini app by the more powerful Helium model. Gemini 4 Carbon is Google's frontier model, built for intensive coding and maximum reasoning skills, and was initially restricted to cybersecurity experts before expanding access in November.</p>\n<p>Access to AI model code allows attackers to test different attacks, identify blind spots, and bypass safety guardrails by finding backdoors and vulnerabilities. This information could potentially be sold on the dark web.</p>\n<p>As AI models have grown more sophisticated, cyberattacks targeting their internal code have increased significantly. Google has seen numerous attempts to access, distill, or exfiltrate AI model code from Gemini and other companies' models.</p>\n<p>Google's security team blocked the attacker and found no evidence of model tampering, insider involvement, or access to other models, customer data, or training data. Google is working with law enforcement to investigate and identify the attacker.</p>\n<p>Google disclosed a Christmas cyberattack that stole Gemini 4 model code but found no evidence of tampering or customer data access.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_gemini-code-stolen-in-christmas-cyberattack_20261230_am.png",
+    "image": "images/aifeed_gemini-code-stolen-in-christmas-cyberattack_20261230_am.png",
+    "sourceUrl": "https://www.cnet.com/tech/services-and-software/gemini-4-code-stolen/",
+    "publishedAt": "2026-12-30T13:14:04.187Z",
+    "hashtags": [
+      "Google",
+      "Gemini",
+      "Cybersecurity",
+      "AIModels",
+      "DataBreach"
+    ],
+    "igQuestion": "How serious is stolen AI model code?",
+    "isVideo": false
+  },
+  {
     "id": "brainlike-computing-is-coming-to-consumers-20261229",
     "slug": "brainlike-computing-is-coming-to-consumers",
     "headline": "Brain-Like Computing Is Coming to Consumers in 2027",

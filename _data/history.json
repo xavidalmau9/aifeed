@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-30T13:14:04.187Z",
+      "date": "2026-12-30",
+      "slot": 1,
+      "headline": "Gemini 4 Code Stolen in Christmas Cyberattack",
+      "canonUrl": "cnet.com/tech/services-and-software/gemini-4-code-stolen",
+      "url": "https://www.cnet.com/tech/services-and-software/gemini-4-code-stolen/",
+      "slug": "gemini-code-stolen-in-christmas-cyberattack",
+      "image": "aifeed_gemini-code-stolen-in-christmas-cyberattack_20261230_am.png",
+      "photo": {
+        "dhash": "c8c9b1b1c9c9f1b1",
+        "phash": "cba3abab54545455",
+        "hist": [
+          220,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          12,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          76,
+          1,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          64,
+          0,
+          11,
+          594
+        ],
+        "url": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+        "via": "in-article image"
+      }
+    },
+    {
       "postedAt": "2026-12-29T22:07:46.784Z",
       "date": "2026-12-29",
       "slot": 2,
@@ -12618,68 +12700,6 @@
     }
   ],
   "rankings": {
-    "2026-12-15": [
-      {
-        "rank": 1,
-        "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
-        "canonUrl": "zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa"
-      },
-      {
-        "rank": 2,
-        "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-        "canonUrl": "cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
-      },
-      {
-        "rank": 3,
-        "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-        "canonUrl": "cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
-      },
-      {
-        "rank": 4,
-        "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-        "canonUrl": "theverge.com/tech/1055677/meta-project-vellum-book-scanning"
-      },
-      {
-        "rank": 5,
-        "title": "Meta Destroys Books in Project Vellum, Citing ‘Fair Use’ to Train Its AI Models",
-        "canonUrl": "cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use"
-      },
-      {
-        "rank": 6,
-        "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-        "canonUrl": "wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down"
-      },
-      {
-        "rank": 7,
-        "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-        "canonUrl": "wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store"
-      },
-      {
-        "rank": 8,
-        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
-      },
-      {
-        "rank": 9,
-        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-        "canonUrl": "technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"
-      },
-      {
-        "rank": 10,
-        "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-        "canonUrl": "cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html"
-      },
-      {
-        "rank": 11,
-        "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-        "canonUrl": "cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html"
-      },
-      {
-        "rank": 12,
-        "title": "We might be easier to clone than we think",
-        "canonUrl": "technologyreview.com/2026/12/14/1152838/the-ai-clone-economy"
-      }
-    ],
     "2026-12-16": [
       {
         "rank": 1,
@@ -13274,6 +13294,68 @@
         "rank": 8,
         "title": "I’m ready to hand my inbox over to AI",
         "canonUrl": "theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "rank": 1,
+        "title": "Gemini 4 Code Stolen in Christmas Cyberattack",
+        "canonUrl": "cnet.com/tech/services-and-software/gemini-4-code-stolen"
+      },
+      {
+        "rank": 2,
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      },
+      {
+        "rank": 3,
+        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+        "canonUrl": "cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+      },
+      {
+        "rank": 4,
+        "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+        "canonUrl": "cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
+      },
+      {
+        "rank": 5,
+        "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+        "canonUrl": "cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+      },
+      {
+        "rank": 6,
+        "title": "PlayStation has been training AI on your personal data for months",
+        "canonUrl": "theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      },
+      {
+        "rank": 7,
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "canonUrl": "theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      },
+      {
+        "rank": 8,
+        "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+        "canonUrl": "wired.com/story/expired-tired-wired-ai-agents-privacy"
+      },
+      {
+        "rank": 9,
+        "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+        "canonUrl": "cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+      },
+      {
+        "rank": 10,
+        "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+        "canonUrl": "engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety"
+      },
+      {
+        "rank": 11,
+        "title": "Four predictions for cybersecurity in 2027",
+        "canonUrl": "technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027"
+      },
+      {
+        "rank": 12,
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "canonUrl": "theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
       }
     ]
   }
