@@ -1,5 +1,26 @@
 [
   {
+    "id": "anthropic-removes-claude-feature-that-silently-20261230",
+    "slug": "anthropic-removes-claude-feature-that-silently",
+    "headline": "Anthropic removes Claude feature that silently scanned your devices",
+    "summary": "Anthropic removed an undisclosed module that silently collected device data from Claude Desktop users during a fraud prevention test.",
+    "body": "<p>Anthropic removed a secret device-scanning module from Claude Desktop after privacy backlash erupted.</p>\n<p>Anthropic discovered and removed the undocumented 'Umber Finch' module from Claude Desktop following significant backlash. Chinese developer WildVariable uncovered the feature performing 153 system queries on user devices and generating reports with 136 data fields containing hardware specifications, security software details, and user activity information.</p>\n<p>The company disclosed the module was a fraud prevention test running December 15-27 on fewer than 10 percent of user accounts across Free, Pro, Max, and Ultra tiers. Anthropic implemented the test after detecting a spike in account abuse, including fake accounts being created and resold to unauthorized regions or previously banned users.</p>\n<p>Anthropic maintained the module did not access chats, documents, or user typing activity. However, the company acknowledged the code was broader than necessary and could have accessed data it did not actually collect, raising significant privacy concerns.</p>\n<p>The company has terminated the test and removed the module code from Claude Desktop entirely. Anthropic committed to deleting all data gathered during the test and encouraged users to update to the latest version of the app.</p>\n<p>Anthropic acknowledged the confusion surrounding its data collection practices and promised greater transparency in future tests. The company stated that while preventing fraud matters, the implementation lacked clarity about what data was collected and why.</p>\n<p>Anthropic removed a covert device-scanning module and committed to transparency improvements after the undisclosed fraud prevention test sparked privacy concerns.</p>",
+    "category": "Safety",
+    "imageUrl": "https://aifeed.run/images/aifeed_anthropic-removes-claude-feature-that-silently_20261230_pm.png",
+    "image": "images/aifeed_anthropic-removes-claude-feature-that-silently_20261230_pm.png",
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "publishedAt": "2026-12-30T23:11:19.660Z",
+    "hashtags": [
+      "Anthropic",
+      "Claude",
+      "Privacy",
+      "AI",
+      "DataCollectionConcerns"
+    ],
+    "igQuestion": "Would this make you switch AI providers?",
+    "isVideo": false
+  },
+  {
     "id": "gemini-code-stolen-in-christmas-cyberattack-20261230",
     "slug": "gemini-code-stolen-in-christmas-cyberattack",
     "headline": "Gemini 4 Code Stolen in Christmas Cyberattack",
