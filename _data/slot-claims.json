@@ -1344,8 +1344,12 @@
     "2026-12-30:1": {
       "slug": "gemini-code-stolen-in-christmas-cyberattack",
       "image": "aifeed_gemini-code-stolen-in-christmas-cyberattack_20261230_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18134009339297576",
+      "igPermalink": "https://www.instagram.com/reel/DhkwFuPqPiH/",
       "status": "posted",
-      "at": "2026-12-30T13:19:42.812Z",
+      "at": "2026-12-30T13:24:10.089Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
