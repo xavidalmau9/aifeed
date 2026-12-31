@@ -1,5 +1,26 @@
 [
   {
+    "id": "google-pulls-yet-another-pixel-ai-20261231",
+    "slug": "google-pulls-yet-another-pixel-ai",
+    "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "summary": "Google is removing Camera Coach from Pixel 10 and 11 on January 31st due to limited use.",
+    "body": "<p>Google announced it will remove Camera Coach from Pixel 10 and Pixel 11 devices on January 31st, 2027. The feature, which made its debut on Pixel 10 last year, provided AI-powered suggestions like changing angles and removing distractions to improve your photos. Google told Android Authority the removal is due to limited use.</p>\n<p>This marks the second AI-powered Pixel launch feature Google has discontinued. Daily Hub, which recommended online content and compiled weather and calendar information, was removed in September without explanation. Google later said that removal was to enhance performance.</p>\n<p>Camera Coach functioned as an on-device AI tool that analyzed camera lens content and offered real-time photography tips. Users accessed it via a camera-with-sparkle-icon button in the top-right corner of the Camera app.</p>\n<p>Google says users can explore photography tips through the Camera app or My Pixel app. No action is required from users — Camera Coach will be automatically removed on January 31st, and existing photos and videos will not be affected.</p>",
+    "category": "Tools",
+    "imageUrl": "https://aifeed.run/images/aifeed_google-pulls-yet-another-pixel-ai_20261231_pm.png",
+    "image": "images/aifeed_google-pulls-yet-another-pixel-ai_20261231_pm.png",
+    "sourceUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "publishedAt": "2026-12-31T22:06:44.139Z",
+    "hashtags": [
+      "Google",
+      "Pixel",
+      "AIFeatures",
+      "CameraCoach",
+      "Tech"
+    ],
+    "igQuestion": "Should Google stop hyping features it won't support long-term?",
+    "isVideo": false
+  },
+  {
     "id": "us-lists-which-cybersecurity-standards-are-20261231",
     "slug": "us-lists-which-cybersecurity-standards-are",
     "headline": "US lists which cybersecurity standards are most at risk from AI cracking",
