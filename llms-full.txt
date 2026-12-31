@@ -33,6 +33,7 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - LinkedIn: https://www.linkedin.com/company/aifeed-run
 
 ## Recent stories
+- [US lists which cybersecurity standards are most at risk from AI cracking](https://aifeed.run/news/us-lists-which-cybersecurity-standards-are/) — NSA urges companies to upgrade encryption standards to Post-Quantum Cryptography as frontier AI models threaten current protocols.
 - [Anthropic removes Claude feature that silently scanned your devices](https://aifeed.run/news/anthropic-removes-claude-feature-that-silently/) — Anthropic removed an undisclosed module that silently collected device data from Claude Desktop users during a fraud prevention test.
 - [Gemini 4 Code Stolen in Christmas Cyberattack](https://aifeed.run/news/gemini-code-stolen-in-christmas-cyberattack/) — An attacker stole Gemini 4 code using an employee credential in a cloud testing environment on Dec. 24-25.
 - [Brain-Like Computing Is Coming to Consumers in 2027](https://aifeed.run/news/brainlike-computing-is-coming-to-consumers/) — Neuromorphic chip companies plan consumer devices like smart baby monitors and medical wearables starting in 2027.
@@ -72,4 +73,3 @@ AIFeed.run (display name: AIFeed.run AI News) publishes short, source-linked AI 
 - [AI Security Risks Have Created a ‘Closing Window of Peril’](https://aifeed.run/news/ai-security-risks-have-created-closing/) — Former CISA director warns AI has democratized cyberattacks and created an urgent need for government regulation.
 - [Elizabeth Warren is sharpening her knives for the AI industry](https://aifeed.run/news/elizabeth-warren-is-sharpening-her-knives/) — Warren pledges criminal accountability and jail time for AI executives whose models harm people.
 - [YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection](https://aifeed.run/news/youtube-is-making-aigenerated-music-ineligible/) — YouTube is demonetizing AI-generated music from subscription payouts and rolling out voice detection to prevent artist deepfakes.
-- [Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds](https://aifeed.run/news/border-cybersecurity-flaws-exposed-passport-data/) — Security researcher found flaws in six nations' border systems exposing passport data of Altman, Gates and royals.
