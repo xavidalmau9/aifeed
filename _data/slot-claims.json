@@ -1356,8 +1356,12 @@
     "2026-12-31:1": {
       "slug": "us-lists-which-cybersecurity-standards-are",
       "image": "aifeed_us-lists-which-cybersecurity-standards-are_20261231_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18142552204791508",
+      "igPermalink": "https://www.instagram.com/reel/DhnUcH0tS4O/",
       "status": "posted",
-      "at": "2026-12-31T13:16:55.604Z",
+      "at": "2026-12-31T13:20:19.529Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
