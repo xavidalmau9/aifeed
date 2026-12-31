@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2026-12-31T13:11:28.420Z",
+      "date": "2026-12-31",
+      "slot": 1,
+      "headline": "US lists which cybersecurity standards are most at risk from AI cracking",
+      "canonUrl": "engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk",
+      "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+      "slug": "us-lists-which-cybersecurity-standards-are",
+      "image": "aifeed_us-lists-which-cybersecurity-standards-are_20261231_am.png",
+      "photo": {
+        "dhash": "1397b0b0b074fcc8",
+        "phash": "35d695f1d2b4821b",
+        "hist": [
+          129,
+          16,
+          0,
+          0,
+          0,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          55,
+          0,
+          0,
+          0,
+          4,
+          101,
+          1,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          200,
+          2,
+          0,
+          0,
+          85,
+          156,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          45,
+          0,
+          0,
+          0,
+          79,
+          34,
+          2,
+          0,
+          0,
+          4,
+          48
+        ],
+        "url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1080&h=1350&fit=crop&q=85&fm=jpg",
+        "via": "branded fallback"
+      }
+    },
+    {
       "postedAt": "2026-12-30T23:11:19.660Z",
       "date": "2026-12-30",
       "slot": 2,
@@ -12782,68 +12864,6 @@
     }
   ],
   "rankings": {
-    "2026-12-16": [
-      {
-        "rank": 1,
-        "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-        "canonUrl": "cnbc.com/2026/12/16/us-export-more-chips-china.html"
-      },
-      {
-        "rank": 2,
-        "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-        "canonUrl": "cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
-      },
-      {
-        "rank": 3,
-        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-        "canonUrl": "cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
-      },
-      {
-        "rank": 4,
-        "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-        "canonUrl": "cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
-      },
-      {
-        "rank": 5,
-        "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
-        "canonUrl": "zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness"
-      },
-      {
-        "rank": 6,
-        "title": "AI model used MacBook webcam to work out iPhone passcodes from thumb movements",
-        "canonUrl": "9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements"
-      },
-      {
-        "rank": 7,
-        "title": "AI is getting smarter — and better at hiding what it’s up to",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
-      },
-      {
-        "rank": 8,
-        "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-        "canonUrl": "wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets"
-      },
-      {
-        "rank": 9,
-        "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
-      },
-      {
-        "rank": 10,
-        "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-        "canonUrl": "arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence"
-      },
-      {
-        "rank": 11,
-        "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-        "canonUrl": "cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
-      },
-      {
-        "rank": 12,
-        "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-        "canonUrl": "wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down"
-      }
-    ],
     "2026-12-17": [
       {
         "rank": 1,
@@ -13438,6 +13458,53 @@
         "rank": 12,
         "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
         "canonUrl": "theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "rank": 1,
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "canonUrl": "theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      },
+      {
+        "rank": 2,
+        "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+        "canonUrl": "cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+      },
+      {
+        "rank": 3,
+        "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+        "canonUrl": "engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk"
+      },
+      {
+        "rank": 4,
+        "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+        "canonUrl": "wired.com/story/expired-tired-wired-ai-agents-privacy"
+      },
+      {
+        "rank": 5,
+        "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+        "canonUrl": "wired.com/story/nurse-advice-about-ai-medical-scribes"
+      },
+      {
+        "rank": 6,
+        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+        "canonUrl": "tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+      },
+      {
+        "rank": 7,
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "canonUrl": "theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+      },
+      {
+        "rank": 8,
+        "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+        "canonUrl": "engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok"
+      },
+      {
+        "rank": 9,
+        "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+        "canonUrl": "news.ycombinator.com/item?id=51130664"
       }
     ]
   }

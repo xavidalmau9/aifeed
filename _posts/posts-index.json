@@ -1,5 +1,26 @@
 [
   {
+    "id": "us-lists-which-cybersecurity-standards-are-20261231",
+    "slug": "us-lists-which-cybersecurity-standards-are",
+    "headline": "US lists which cybersecurity standards are most at risk from AI cracking",
+    "summary": "NSA urges companies to upgrade encryption standards to Post-Quantum Cryptography as frontier AI models threaten current protocols.",
+    "body": "<p>The National Security Agency has issued follow-up guidance to its early December announcement about AI threats to cybersecurity. The NSA is urging companies to upgrade their encryption standards to Post-Quantum Cryptography (PQC) with increased urgency and prioritization, posting a list of which cryptographic standards are at highest risk of being cracked by AI. The National Institute of Standards and Technology (NIST) simultaneously posted a timeline for when these standards will be deprecated.</p>\n<p>The initial NSA and CISA statement in early December pointed to the power of frontier AI models, which are now capable of easily smashing mathematical tasks that underpin many older security protocols.</p>\n<p>According to Reuters, an unnamed U.S. official stated the new announcement was not a sign of panic but instead designed to help less well-resourced organizations who would need a more explicit roadmap to tackle the upgrade. Financial Times quoted another unnamed U.S. official who expressed concern that some of these at-risk standards are used within the critical infrastructure community.</p>\n<p>Post-Quantum Cryptography uses algorithms designed to be resistant to threats posed by quantum computing.</p>\n<p>IT departments are expected to prioritize cryptography upgrades in coming weeks and months.</p>\n<p>NSA and NIST urgently recommend upgrading to quantum-resistant encryption as frontier AI models threaten current cryptographic standards.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_us-lists-which-cybersecurity-standards-are_20261231_am.png",
+    "image": "images/aifeed_us-lists-which-cybersecurity-standards-are_20261231_am.png",
+    "sourceUrl": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+    "publishedAt": "2026-12-31T13:11:28.420Z",
+    "hashtags": [
+      "Cybersecurity",
+      "Encryption",
+      "NSA",
+      "QuantumComputing",
+      "AIThreats"
+    ],
+    "igQuestion": "How urgent is this upgrade?",
+    "isVideo": false
+  },
+  {
     "id": "anthropic-removes-claude-feature-that-silently-20261230",
     "slug": "anthropic-removes-claude-feature-that-silently",
     "headline": "Anthropic removes Claude feature that silently scanned your devices",
