@@ -1369,8 +1369,12 @@
     "2026-12-31:2": {
       "slug": "google-pulls-yet-another-pixel-ai",
       "image": "aifeed_google-pulls-yet-another-pixel-ai_20261231_pm.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18113954858339066",
+      "igPermalink": "https://www.instagram.com/reel/DhoRxcgAyDj/",
       "status": "posted",
-      "at": "2026-12-31T22:12:52.766Z",
+      "at": "2026-12-31T22:16:15.546Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
