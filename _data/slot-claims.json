@@ -1,12 +1,5 @@
 {
   "claims": {
-    "2026-11-01:1": {
-      "slug": "chatbots-are-leading-hikers-astray-with",
-      "image": "aifeed_chatbots-are-leading-hikers-astray-with_20261101_am.png",
-      "status": "posted",
-      "at": "2026-11-01T13:15:35.308Z",
-      "by": "github-actions"
-    },
     "2026-11-01:2": {
       "slug": "judge-says-xai-must-face-naacp",
       "image": "aifeed_judge-says-xai-must-face-naacp_20261101_pm.png",
@@ -1361,8 +1354,10 @@
       "tried": []
     },
     "2026-12-31:1": {
-      "status": "claimed",
-      "at": "2026-12-31T13:09:26.213Z",
+      "slug": "us-lists-which-cybersecurity-standards-are",
+      "image": "aifeed_us-lists-which-cybersecurity-standards-are_20261231_am.png",
+      "status": "posted",
+      "at": "2026-12-31T13:16:55.604Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
