@@ -1,5 +1,14 @@
 [
   {
+    "filename": "google-pulls-yet-another-pixel-ai.mp4",
+    "url": "https://aifeed.run/videos/reels/google-pulls-yet-another-pixel-ai.mp4",
+    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "caption": "Google is removing Camera Coach from Pixel 10 and 11 on January 31st due to limited use.",
+    "source": "",
+    "sourceUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "date": "2026-12-31T22:06:44.139Z"
+  },
+  {
     "filename": "us-lists-which-cybersecurity-standards-are.mp4",
     "url": "https://aifeed.run/videos/reels/us-lists-which-cybersecurity-standards-are.mp4",
     "title": "US lists which cybersecurity standards are most at risk from AI cracking",
@@ -43,14 +52,5 @@
     "source": "",
     "sourceUrl": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
     "date": "2026-12-29T13:06:48.079Z"
-  },
-  {
-    "filename": "google-adding-cryptanalysis-safeguards-to-gemini.mp4",
-    "url": "https://aifeed.run/videos/reels/google-adding-cryptanalysis-safeguards-to-gemini.mp4",
-    "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-    "caption": "Google rolled out cryptanalysis safeguards to Gemini Carbon and Neon to prevent breaking cryptographic schemes.",
-    "source": "",
-    "sourceUrl": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-    "date": "2026-12-28T22:06:38.625Z"
   }
 ]
