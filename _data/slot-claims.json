@@ -1375,8 +1375,12 @@
     "2027-01-01:1": {
       "slug": "new-yorks-ai-safety-law-takes",
       "image": "aifeed_new-yorks-ai-safety-law-takes_20270101_am.png",
+      "reelTemplate": "v3",
+      "hookStyle": "",
+      "igReelId": "18114971858353806",
+      "igPermalink": "https://www.instagram.com/reel/Dhp48nBhdq2/",
       "status": "posted",
-      "at": "2027-01-01T13:14:26.916Z",
+      "at": "2027-01-01T13:17:49.870Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
