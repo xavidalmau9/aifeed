@@ -1,5 +1,26 @@
 [
   {
+    "id": "hassett-says-cyber-risks-have-dropped-20270101",
+    "slug": "hassett-says-cyber-risks-have-dropped",
+    "headline": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+    "summary": "NSA warns businesses to accelerate post-quantum cryptography migration after AI discovers encryption weaknesses.",
+    "body": "<p>NSA urges accelerated post-quantum cryptography migration after AI discovers encryption weaknesses.</p>\n<p>The National Security Agency has warned businesses to upgrade to post-quantum cryptography standards after artificial intelligence models discovered weaknesses in current encryption methods. This follows a significant breakthrough revealed earlier by Anthropic, which found that AI models could identify vulnerabilities in math problems critical to cryptography.</p>\n<p>The NSA identified three types of algorithms as most vulnerable and requiring immediate mitigation. The agency stated that old public key encryption relying on prime number factorization may no longer provide adequate security. Attacks targeting state governments, financial institutions and Google have already begun.</p>\n<p>Kevin Hassett, National Economic Council Director, stated that cyber risks have decreased in recent weeks since the NSA pushed for upgrades. He noted that a government security effort is managing the transition and that firms are investing heavily in cybersecurity.</p>\n<p>The NSA's warning comes with increased urgency compared to its initial guidance. Matthew Prince, Cloudflare CEO, characterized the statement as 'Not a drill,' signaling the seriousness of the threat. Jay Clayton, director of national intelligence, is managing a commission to determine further security improvements.</p>\n<p>NSA urges immediate migration to post-quantum cryptography after AI discovers vulnerabilities in current encryption standards.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_hassett-says-cyber-risks-have-dropped_20270101_pm.png",
+    "image": "images/aifeed_hassett-says-cyber-risks-have-dropped_20270101_pm.png",
+    "sourceUrl": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+    "publishedAt": "2027-01-01T22:12:18.067Z",
+    "hashtags": [
+      "Cybersecurity",
+      "PostQuantumCryptography",
+      "NSA",
+      "AI",
+      "Encryption"
+    ],
+    "igQuestion": "Should companies prioritize post-quantum encryption now?",
+    "isVideo": false
+  },
+  {
     "id": "new-yorks-ai-safety-law-takes-20270101",
     "slug": "new-yorks-ai-safety-law-takes",
     "headline": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
