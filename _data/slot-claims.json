@@ -1373,8 +1373,10 @@
       "tried": []
     },
     "2027-01-01:1": {
-      "status": "claimed",
-      "at": "2027-01-01T13:08:28.292Z",
+      "slug": "new-yorks-ai-safety-law-takes",
+      "image": "aifeed_new-yorks-ai-safety-law-takes_20270101_am.png",
+      "status": "posted",
+      "at": "2027-01-01T13:14:26.916Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
