@@ -1,5 +1,26 @@
 [
   {
+    "id": "new-yorks-ai-safety-law-takes-20270101",
+    "slug": "new-yorks-ai-safety-law-takes",
+    "headline": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+    "summary": "New York's RAISE Act takes effect Jan. 1, requiring AI companies to report safety incidents within 72 hours or face up to $3M fines.",
+    "body": "<p>New York's AI safety law mandates $3M fines and 72-hour incident reporting starting Jan. 1.</p>\n<p>The law lifts the fine ceiling to $3 million after a company's first violation, compared to California's SB 53 law which caps fines at $1 million.</p>\n<p>The RAISE Act mandates companies specify reasonable protections and procedures to reduce critical harm risk, defined as death or serious injury to 100+ people or $1 billion+ in property or rights damages caused by a frontier model. Requirements include cybersecurity protections, detailed testing, and thorough disclosures on model misuse potential.</p>\n<p>Accompanying the law is the New York Center for AI Responsibility and Research, a public-private partnership based at SUNY Binghamton that will develop scientific tools, measurements and standards to evaluate increasingly powerful AI systems and inform policy decisions.</p>\n<p>The law applies only to companies with $500 million or more in annual revenue, exempting smaller startups from reporting and documentation mandates despite data protection experts noting that leaner models from smaller companies can still be powerful enough to warrant oversight.</p>\n<p>While the RAISE Act represents a significant state-level regulatory step, experts note it doesn't account for incidents relevant to safety research below the critical-harm threshold and lacks mandatory third-party safety evaluators, though some AI companies have begun voluntarily adopting external reviewers.</p>",
+    "category": "Policy",
+    "imageUrl": "https://aifeed.run/images/aifeed_new-yorks-ai-safety-law-takes_20270101_am.png",
+    "image": "images/aifeed_new-yorks-ai-safety-law-takes_20270101_am.png",
+    "sourceUrl": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+    "publishedAt": "2027-01-01T13:10:17.415Z",
+    "hashtags": [
+      "RAISEAct",
+      "AIRegulation",
+      "NewYork",
+      "AISafety",
+      "CyberSecurity"
+    ],
+    "igQuestion": "Should all AI companies face this?",
+    "isVideo": false
+  },
+  {
     "id": "google-pulls-yet-another-pixel-ai-20261231",
     "slug": "google-pulls-yet-another-pixel-ai",
     "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",

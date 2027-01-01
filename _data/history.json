@@ -1,6 +1,88 @@
 {
   "posted": [
     {
+      "postedAt": "2027-01-01T13:10:17.415Z",
+      "date": "2027-01-01",
+      "slot": 1,
+      "headline": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "canonUrl": "zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect",
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "slug": "new-yorks-ai-safety-law-takes",
+      "image": "aifeed_new-yorks-ai-safety-law-takes_20270101_am.png",
+      "photo": {
+        "dhash": "58595b7a62656be3",
+        "phash": "e6810c1f3b726b4b",
+        "hist": [
+          411,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          37,
+          0,
+          0,
+          0,
+          46,
+          105,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          5,
+          164,
+          2,
+          0,
+          0,
+          154,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          10,
+          53,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "url": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
+        "via": "og:image"
+      }
+    },
+    {
       "postedAt": "2026-12-31T22:06:44.139Z",
       "date": "2026-12-31",
       "slot": 2,
@@ -12946,68 +13028,6 @@
     }
   ],
   "rankings": {
-    "2026-12-17": [
-      {
-        "rank": 1,
-        "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-        "canonUrl": "cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
-      },
-      {
-        "rank": 2,
-        "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-        "canonUrl": "cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
-      },
-      {
-        "rank": 3,
-        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-        "canonUrl": "theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-      },
-      {
-        "rank": 4,
-        "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-        "canonUrl": "wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks"
-      },
-      {
-        "rank": 5,
-        "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
-        "canonUrl": "zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026"
-      },
-      {
-        "rank": 6,
-        "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-        "canonUrl": "cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html"
-      },
-      {
-        "rank": 7,
-        "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-        "canonUrl": "cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
-      },
-      {
-        "rank": 8,
-        "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-        "canonUrl": "wired.com/story/my-ai-agents-are-anticipating-my-needs-help"
-      },
-      {
-        "rank": 9,
-        "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
-        "canonUrl": "zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude"
-      },
-      {
-        "rank": 10,
-        "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-        "canonUrl": "wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets"
-      },
-      {
-        "rank": 11,
-        "title": "Bots have taken over the internet. The data confirms it",
-        "canonUrl": "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it"
-      },
-      {
-        "rank": 12,
-        "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-        "canonUrl": "cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
-      }
-    ],
     "2026-12-19": [
       {
         "rank": 1,
@@ -13587,6 +13607,38 @@
         "rank": 9,
         "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
         "canonUrl": "news.ycombinator.com/item?id=51130664"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "rank": 1,
+        "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+        "canonUrl": "zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect"
+      },
+      {
+        "rank": 2,
+        "title": "What Will AI Break in 2027?",
+        "canonUrl": "cnet.com/tech/services-and-software/what-will-ai-break-in-2027"
+      },
+      {
+        "rank": 3,
+        "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+        "canonUrl": "cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
+      },
+      {
+        "rank": 4,
+        "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+        "canonUrl": "wired.com/story/nurse-advice-about-ai-medical-scribes"
+      },
+      {
+        "rank": 5,
+        "title": "From OpenClaw to Muse, 2026 Was the Year of the AI Agent",
+        "canonUrl": "cnet.com/tech/services-and-software/from-openclaw-to-muse-2026-was-the-year-of-the-ai-agent"
+      },
+      {
+        "rank": 6,
+        "title": "FCC grants second approval for an orbital AI data center",
+        "canonUrl": "engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center"
       }
     ]
   }
