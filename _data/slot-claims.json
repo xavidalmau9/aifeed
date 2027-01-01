@@ -1378,8 +1378,10 @@
       "tried": []
     },
     "2027-01-01:2": {
-      "status": "claimed",
-      "at": "2027-01-01T22:10:55.355Z",
+      "slug": "hassett-says-cyber-risks-have-dropped",
+      "image": "aifeed_hassett-says-cyber-risks-have-dropped_20270101_pm.png",
+      "status": "posted",
+      "at": "2027-01-01T22:17:45.738Z",
       "by": "github-actions",
       "attempts": 1,
       "tried": []
